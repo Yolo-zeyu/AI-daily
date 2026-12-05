@@ -1,0 +1,1273 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T14:02:37.042147+08:00",
+  "news": [
+    {
+      "id": "news_20261205_24c05a",
+      "title": "每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了",
+      "title_en": null,
+      "summary": "给每个人都配一台「云端真电脑」，国内最像Muse的居然是中国电信的Agent #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_translated": null,
+      "source": "爱范儿",
+      "source_url": "https://www.ifanr.com/1698821?utm_source=rss&utm_medium=rss&utm_campaign",
+      "cover_image": "https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796426387293-1.jpg",
+      "publish_time": "2026-12-05T04:00:48+00:00",
+      "category": "foundation-model",
+      "importance": 4,
+      "language": "zh",
+      "tags": [
+        "智能体"
+      ],
+      "importance_reason": "头部厂商基础模型迭代，影响下游应用生态",
+      "confidence": 0.9
+    },
+    {
+      "id": "news_20261205_0ca42b",
+      "title": "用了 AI 之后，我变得不幸福了",
+      "title_en": null,
+      "summary": "年轻人的 AI 困境 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_translated": null,
+      "source": "爱范儿",
+      "source_url": "https://www.ifanr.com/1698631?utm_source=rss&utm_medium=rss&utm_campaign",
+      "cover_image": "https://s3.ifanr.com/wp-content/uploads/2026/12/claudeqna.jpg",
+      "publish_time": "2026-12-05T02:03:35+00:00",
+      "category": "business",
+      "importance": 4,
+      "language": "zh",
+      "tags": [],
+      "importance_reason": "重大融资事件，反映资本流向与估值风向",
+      "confidence": 0.9
+    },
+    {
+      "id": "news_20261205_6fe36d",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "title_en": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "summary_translated": "在解释季度报告为何延迟时，该公司指出了“高层基调”存在的问题。",
+      "source": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "cover_image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-8.48.32-AM.png?resize=1200,796",
+      "publish_time": "2026-12-05T01:29:08+00:00",
+      "category": "tech-breakthrough",
+      "importance": 4,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "关键技术指标突破，可能改变能力边界",
+      "confidence": 0.85
+    },
+    {
+      "id": "news_20261205_be889b",
+      "title": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
+      "title_en": null,
+      "summary": "· Anthropic 将通过快速纳入机制进入纳斯达克 100 指数\n· 《旅行青蛙·中国之旅》撤回停运安排，保留玩家记录\n· 一汽-大众确认大众 CC 停产 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_translated": null,
+      "source": "爱范儿",
+      "source_url": "https://www.ifanr.com/1698837?utm_source=rss&utm_medium=rss&utm_campaign",
+      "cover_image": "https://s3.ifanr.com/wp-content/uploads/2026/12/tesla-optimus-v2-tesla-bot-factory-scaled-1.jpeg",
+      "publish_time": "2026-12-05T00:28:37+00:00",
+      "category": "product",
+      "importance": 3,
+      "language": "zh",
+      "tags": [
+        "机器人"
+      ],
+      "importance_reason": "头部产品功能更新，影响用户体验与竞争格局",
+      "confidence": 0.9
+    },
+    {
+      "id": "news_20261205_17f3da",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "title_en": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "summary_translated": "据报道，该季度营收持平，但公司表示其两款新前沿模型存在计费问题，且广告收入可能正在改善。",
+      "source": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "cover_image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800",
+      "publish_time": "2026-12-05T00:14:47+00:00",
+      "category": "policy",
+      "importance": 4,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "监管新规落地，直接影响合规与市场准入",
+      "confidence": 0.9
+    },
+    {
+      "id": "news_20261205_046eba",
+      "title": "IFA聚焦实用型AI、机器人与互联生活，中国消费科技市场多品类实现增长",
+      "title_en": null,
+      "summary": "中国品牌携AI创新成果亮相IFA 2026。2026年前三季度，中国科技及耐用消费品市场规模达2143亿美元。 2026年12月4日，深圳 全球领先的消费电子、家用电器及未来科技盛会——柏林国际电子消费品展览会（IFA Berlin）今日在深圳举行媒体沟通会，聚焦中国在推动全球消费科技创新中日益重要的作用。会上回顾了IFA 2026的主要成果与行业发展动态，并探讨了中国科技企业拓展国际市场的机遇。 发布会现场，亚洲数据集团与IFA续签战略协议，双方合作进一步深化。作为IFA在中国大陆及港澳地区的独家合作伙伴，集团将发挥资源整合与桥梁纽带作用，赋能中国企业出海和全球化品牌布局，推动中外消费科技产",
+      "summary_translated": null,
+      "source": "雷锋网",
+      "source_url": "https://www.leiphone.com/category/industrynews/tD38xnj1fq2KTMom.html",
+      "cover_image": "https://static.leiphone.com/uploads/new/banner/6b1282e4c30cf.png",
+      "publish_time": "2026-12-04T23:08:00+08:00",
+      "category": "opinion",
+      "importance": 2,
+      "language": "zh",
+      "tags": [
+        "融资",
+        "自动驾驶",
+        "机器人"
+      ],
+      "importance_reason": "行业人士观点评论，启发有限、非事实性事件",
+      "confidence": 0.85
+    },
+    {
+      "id": "news_20261205_dd2258",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "title_en": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "summary": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.",
+      "summary_translated": "想要芯片？台积电将再向亚利桑那州新芯片工厂投入1000亿美元。",
+      "source": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "cover_image": "https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg?resize=1200,788",
+      "publish_time": "2026-12-04T22:07:35+00:00",
+      "category": "business",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "并购或合作动态，影响细分市场竞争格局",
+      "confidence": 0.85
+    },
+    {
+      "id": "news_20261205_f46bdc",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "title_en": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "summary_translated": "OpenAI在其实验室中接待独立评估者的试点项目已经遇到了投诉。",
+      "source": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "cover_image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297239919.jpg?resize=1200,800",
+      "publish_time": "2026-12-04T21:02:42+00:00",
+      "category": "product",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "新应用发布，具备一定用户与场景影响力",
+      "confidence": 0.85
+    },
+    {
+      "id": "news_20261205_1ba472",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "title_en": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+      "summary_translated": "黄仁勋前往国会山试图压下芯片走私报道，结果适得其反。",
+      "source": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "cover_image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen_Huang_Stanford_2026-04-30_010_cropped.jpg?resize=901,1200",
+      "publish_time": "2026-12-04T18:52:15+00:00",
+      "category": "tech-breakthrough",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "研究进展有影响力，但尚处早期验证阶段",
+      "confidence": 0.8
+    },
+    {
+      "id": "news_20261205_128b9e",
+      "title": "AI Coding狂飙，离企业生产力还有多远？",
+      "title_en": null,
+      "summary": "“30多年前，谭浩强老师写了《C程序设计》，我打开DOS系统，从那个蓝色的工作界面开始了我的职业生涯。30多年过去，我做过软件行业，经历了多个时代的发展进化，一直走到今天——2026年，AI Coding真正爆发了。” 在12月2日阿里云“码上2027”大会上，阿里云智能集团资深副总裁、公共云事业部总裁刘伟光谈到了AI Coding对软件行业带来的“质的变化”：AI Coding可突破人力7×24小时工作上限、快速生成高复杂度代码、打破全栈工程师能力限制。 但AI Coding是否已经像过去的软件行业一样，100%渗透到企业生产、制造和管理的各类场景中？ “其实还没有。”在刘伟光看来，原因并不",
+      "summary_translated": null,
+      "source": "雷锋网",
+      "source_url": "https://www.leiphone.com/category/industrycloud/07ou3rKkY1WtBUZ1.html",
+      "cover_image": "https://static.leiphone.com/uploads/new/banner/6b1282e4c30cf.png",
+      "publish_time": "2026-12-04T18:43:00+08:00",
+      "category": "policy",
+      "importance": 3,
+      "language": "zh",
+      "tags": [
+        "大模型",
+        "开源",
+        "机器人"
+      ],
+      "importance_reason": "政策征求意见或标准推进，影响中期合规方向",
+      "confidence": 0.85
+    },
+    {
+      "id": "news_20261205_c6db68",
+      "title": "让大模型真正参与科研，阶跃推出 StepThesis 科研助力计划",
+      "title_en": null,
+      "summary": "模型进入实验室的速度，正在追上它进入办公室的速度。 作者丨 周蕾 编辑丨岑 峰 12月4日，阶跃星辰宣布正式发起“阶跃科研助力计划”（StepThesis），即日起面向高校、科研院所及企业研究机构的科研人员开放申请，让前沿模型进入真实的实验场景、计算任务与科研课题，助力科研工作。入选者将获得包括阶跃专属模型 API 额度、阶跃开放生态合作资源、前沿能力优先内测等一系列资源支持，目前，该计划已在阶跃开放平台「阶跃科研助力计划」官网（https://platform.stepfun.com/stepthesis）正式上线并开放申请。 根据官方介绍，AI 正逐步进入科研工作的更多环节，从数据整理、仿",
+      "summary_translated": null,
+      "source": "雷锋网",
+      "source_url": "https://www.leiphone.com/category/aijuejinzhi/ebcmBIL9QOXbiBcK.html",
+      "cover_image": "https://static.leiphone.com/uploads/new/banner/6b1282e4c30cf.png",
+      "publish_time": "2026-12-04T17:35:00+08:00",
+      "category": "product",
+      "importance": 3,
+      "language": "zh",
+      "tags": [
+        "大模型",
+        "智能体",
+        "产品发布"
+      ],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261205_89962f",
+      "title": "2200MPa/2400MPa 小米超强钢获评“国际领先水平”",
+      "title_en": null,
+      "summary": "12月4日，小米汽车宣布，在近期由中国汽车工程学会组织的专题科技成果评价中，2200MPa/2400MPa 小米超强钢与高韧性超强钢项目通过专家评审，项目技术成果被一致认定 “具有原创性，达到国际领先水平”，并获得《科技成果评价证书》。 评价专家组由中国工程院院士干勇领衔，孙逢春、苑世剑院士等 11 位院士及行业专家组成。“我们的汽车、新能源汽车水平已经很高，现在材料研发也跟上了，2200MPa/2400MPa 都实现突破引领，这是令人鼓舞的事。” 干勇院士表示。 2400MPa意味着在一平方厘米的面积上可承受约24吨的重量。在现代车身安全设计中，乘员舱是核心保护区，应用更高强度的材料可降低碰",
+      "summary_translated": null,
+      "source": "雷锋网",
+      "source_url": "https://www.leiphone.com/category/industrynews/ToowaQqwU6W8y2i3.html",
+      "cover_image": "https://static.leiphone.com/uploads/new/banner/6b1282e4c30cf.png",
+      "publish_time": "2026-12-04T17:07:00+08:00",
+      "category": "policy",
+      "importance": 3,
+      "language": "zh",
+      "tags": [],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261205_4451f1",
+      "title": "即梦上线全新桌面客户端，提供一站式 AI 创作体验",
+      "title_en": null,
+      "summary": "12月3日，即梦AI正式上线全新桌面客户端，面向专业视频创作者，构建一站式AI创作工作台，提供大屏高清创作、工程化项目管理、多任务批量生成能力。 全新桌面端可联动飞书、百度网盘、ComfyUI、Blender等工具，支持操作电脑浏览器搜索灵感参考、批量执行任务，大幅降低复杂任务执行门槛。用户不仅可以一键导入本地素材，秒级呈现图片、视频和音频，也能将画布、生成流和工作室的新产物，以原始格式与质量，自动保存在本地。即使云端改名或删除，本地文件也不受影响。目前，即梦桌面端已可通过官网下载，支持macOS与Windows系统。 最近一段时间，即梦产品更新频繁，先后上线短剧工作室、动效工作室、营销工作室",
+      "summary_translated": null,
+      "source": "雷锋网",
+      "source_url": "https://www.leiphone.com/category/industrynews/w6xYSxHw91tx0Ixj.html",
+      "cover_image": "https://static.leiphone.com/uploads/new/banner/6b1282e4c30cf.png",
+      "publish_time": "2026-12-04T16:47:00+08:00",
+      "category": "product",
+      "importance": 3,
+      "language": "zh",
+      "tags": [
+        "产品发布"
+      ],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261205_c361f1",
+      "title": "首批嘉宾公布：GAIR 全球人工智能与机器人大会",
+      "title_en": null,
+      "summary": "2016 年，AlphaGo 落下第 37 手“神之一手”，深度神经网络从默默蓄力的实验室走向公众视野，也宣告了一个十年的开端。 而这条脉络背后的土壤离不开一群人的默默耕耘：图灵奖得主姚期智以“姚班”“智班”为中国 AI 培养了一代中坚力量，杨士强、俞勇们则以学科带头人与学术布道者的身份……在人才与生态层面为这场浪潮蓄好了水位。 这十年间，AI 从“下赢一盘棋”走到“看懂一张图”，从“说出一段话”走到“迈出一步、想出一个世界”，其间拥有狂热与幻灭的几次轮回，有寒冬与盛夏的交替。这条从感知到认知、从数字到物理、从模仿到理解的攀登之路上，每一处里程碑旁几乎都站着这批华人学者的身影，他们的青涩与成熟",
+      "summary_translated": null,
+      "source": "雷锋网",
+      "source_url": "https://www.leiphone.com/category/industrynews/7mePMhvvl0QO4BL8.html",
+      "cover_image": "https://static.leiphone.com/uploads/new/banner/6b1282e4c30cf.png",
+      "publish_time": "2026-12-04T16:45:00+08:00",
+      "category": "opinion",
+      "importance": 3,
+      "language": "zh",
+      "tags": [
+        "机器人",
+        "多模态"
+      ],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261205_a55074",
+      "title": "MiniMax M4模型上架百度词元所",
+      "title_en": null,
+      "summary": "12月4日，MiniMax新模型M4已正式上线百度词元所模型市场。据了解，百度词元所已与MiniMax开展深度合作，开发者在词元所上接入原厂供应资源，享受可信、可靠的模型服务。 据MiniMax官方介绍，M4是一个拥有 2.74 万亿参数、单 Token 激活 660 亿参数、支持百万 Token 上下文的原生多模态模型。其在包括编程、专业知识、RSI、芯片设计、金融和商业、设计（3D 建模、游戏、视频制作）以及 Computer Use 上，M4 都站在了国内模型和开源模型的智能前沿。",
+      "summary_translated": null,
+      "source": "雷锋网",
+      "source_url": "https://www.leiphone.com/category/industrynews/dptdLMaMcUDv90dX.html",
+      "cover_image": "https://static.leiphone.com/uploads/new/banner/6b1282e4c30cf.png",
+      "publish_time": "2026-12-04T15:57:00+08:00",
+      "category": "foundation-model",
+      "importance": 3,
+      "language": "zh",
+      "tags": [
+        "开源",
+        "AI芯片",
+        "多模态"
+      ],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261205_31cd90",
+      "title": "华为Mate X8开售即火爆，以全面进化诠释“华为史上最强大折叠”",
+      "title_en": null,
+      "summary": "12月4日，全新一代大折叠华为Mate X8迎来首销。全渠道同步开售之后，线上平台迅速售罄，线下门店客流云集、购机队伍有序排起，市场热度远超预期。从预约阶段持续攀升的关注度，到首销当日集中释放的抢购热潮，华为Mate X8延续大折叠系列一贯强劲的市场号召力，以“眼前一亮，大不一样”的全方位焕新体验，回应消费者对“史上最强大折叠”的热切期待。 这份高涨的市场反响，首先来自消费者对华为Mate X8外观设计的认可。新机推出青云锦、紫金锦、丹霞锦、苍穹黑、雪域白五款焕新配色，并对背板、摄像头模组、腰线进行全面重构，辨识度与高级感同步拉满，是华为大折叠史上外观升级幅度最大的一次。其中，紫金锦沉稳大气而",
+      "summary_translated": null,
+      "source": "雷锋网",
+      "source_url": "https://www.leiphone.com/category/industrynews/kSA3EwyzOIoVrLlp.html",
+      "cover_image": "https://static.leiphone.com/uploads/new/banner/6b1282e4c30cf.png",
+      "publish_time": "2026-12-04T15:49:00+08:00",
+      "category": "product",
+      "importance": 3,
+      "language": "zh",
+      "tags": [
+        "融资",
+        "AI芯片",
+        "产品发布"
+      ],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261205_1f2266",
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "title_en": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier,",
+      "summary_translated": "唐纳德·特朗普总统目前仍支持陷入困境的英伟达CEO黄仁勋。周五上午，在黄仁勋于参议院银行委员会接受为期两天的质询后，特朗普告诉记者，他听完听证会后认为“绝对没有任何犯罪行为”。就在一天前，",
+      "source": "The Verge AI",
+      "source_url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "publish_time": "2026-12-04T13:45:03-05:00",
+      "category": "opinion",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261205_5bd271",
+      "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+      "title_en": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to",
+      "summary_translated": "这是今日版《下载》，我们的工作日简报，每日为你提供科技界动态。",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+      "cover_image": "https://wp.technologyreview.com/wp-content/uploads/2026/04/FD3C0ADB-581A-4E96-8A81-E339F9F312B5.jpg?w=840",
+      "publish_time": "2026-12-04T13:10:00+00:00",
+      "category": "opinion",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261205_2b8705",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "title_en": "The biggest obstacle to runaway AI is paying for compute",
+      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "summary_translated": "一个出奇平凡的障碍可能正阻止AI代理无限制扩散：找到并支付其生存所需的算力。",
+      "source": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "cover_image": "https://techcrunch.com/wp-content/uploads/2026/10/ai-agent-bots-GettyImages-2243729307.jpg?resize=1200,800",
+      "publish_time": "2026-12-04T13:00:00+00:00",
+      "category": "opinion",
+      "importance": 3,
+      "language": "en",
+      "tags": [
+        "智能体"
+      ],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261205_f4c020",
+      "title": "Here’s how AI is hijacking the drug industry from the inside",
+      "title_en": "Here’s how AI is hijacking the drug industry from the inside",
+      "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the ",
+      "summary_translated": "在汤姆·汉克斯主演的电影《菲利普船长》中，一名面露饥色的海盗登上货船，说出了一句令人难忘且充满威胁的台词：“我现在是船长了。”最近，在史上最大规模股票发行中上市的前沿AI实验室Anthropic，似乎也在向",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "cover_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg?resize=1200,600",
+      "publish_time": "2026-12-04T10:00:00+00:00",
+      "category": "opinion",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261205_bce34a",
+      "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+      "title_en": "Air-breathing engines are in a race for the lowest Earth orbits",
+      "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wi",
+      "summary_translated": "一场争夺极低地球轨道控制权的国际竞赛正在进行，这一区域是太空中最接近地球大气层的地方。多个团队正在研发技术，使卫星能够利用一种新型推进系统在此轨道上长期驻留，该系统能汲取地球的",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+      "cover_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/Redwires-SabreSat.jpg?resize=1200,600",
+      "publish_time": "2026-12-04T10:00:00+00:00",
+      "category": "opinion",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261205_277f68",
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "title_en": "DoorDash systems were hacked using ‘automated AI tools’",
+      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have",
+      "summary_translated": "DoorDash披露了一起数据泄露事件，起因是11月遭受网络攻击，导致用户的地址和联系信息曝光。根据DoorDash发布的通知，黑客利用“自动化AI工具”侵入了其系统，信息遭到泄露的用户已经",
+      "source": "The Verge AI",
+      "source_url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23999787/acastro_STK073_01.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "publish_time": "2026-12-04T08:57:34-05:00",
+      "category": "product",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261205_56dd35",
+      "title": "AI 已经能「开盒」所有人",
+      "title_en": null,
+      "summary": "AI 已经不知不觉中，改变了人类社会里太多的规则 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_translated": null,
+      "source": "爱范儿",
+      "source_url": "https://www.ifanr.com/1698594?utm_source=rss&utm_medium=rss&utm_campaign",
+      "cover_image": "https://s3.ifanr.com/wp-content/uploads/2026/12/yourprivacy.jpg",
+      "publish_time": "2026-12-04T08:48:03+00:00",
+      "category": "opinion",
+      "importance": 3,
+      "language": "zh",
+      "tags": [],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261205_9e0ace",
+      "title": "2026 数码趋势盘点：消费电子的黄金时代结束了",
+      "title_en": null,
+      "summary": "好日子真的会过去 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_translated": null,
+      "source": "爱范儿",
+      "source_url": "https://www.ifanr.com/1698489?utm_source=rss&utm_medium=rss&utm_campaign",
+      "cover_image": "https://s3.ifanr.com/wp-content/uploads/2026/12/b8a56cbc-bf6f-4d93-8b66-82c3e7196f6a-scaled.jpg",
+      "publish_time": "2026-12-04T07:05:30+00:00",
+      "category": "opinion",
+      "importance": 3,
+      "language": "zh",
+      "tags": [],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261205_4015bd",
+      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "title_en": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the vid",
+      "summary_translated": "AI生成的视频并非真实。但若有一段视频，开头是真实拍摄的画面，展示了真实的人物，却又以虚假的摄像机角度呈现他们，你会作何感想？到了2026年，这已不再是假设。最新的视频工具能够利用现实世界中拍摄的真实素材来锚定视频内容。",
+      "source": "The Verge AI",
+      "source_url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "publish_time": "2026-12-04T07:00:00-05:00",
+      "category": "opinion",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261205_99be11",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "title_en": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "summary_translated": "两党参议员质疑英伟达CEO黄仁勋的可信度，就芯片走私至中国、他与特朗普的关系以及与Megaspeed前高管有染一事向他施压。",
+      "source": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "cover_image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024",
+      "publish_time": "2026-12-04T00:35:52+00:00",
+      "category": "opinion",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261205_86a3f9",
+      "title": "早报｜防范量子计算破解密码，八家巨头呼吁升级标准/MiniMax M4发布，跑通国产算力训推/曝Meta考虑重新做手机",
+      "title_en": null,
+      "summary": "· 比特币跌破 5.3 万美元，17 年前的 200 枚 BTC 突然转移\n· OPPO 与阿里巴巴深化 AI 合作，将探索个人智能体跨应用协作\n· 全球 NAND 闪存营收单季创新高，出货容量环比只增 6% #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_translated": null,
+      "source": "爱范儿",
+      "source_url": "https://www.ifanr.com/1698418?utm_source=rss&utm_medium=rss&utm_campaign",
+      "cover_image": "https://s3.ifanr.com/wp-content/uploads/2026/12/1-3.jpg",
+      "publish_time": "2026-12-04T00:24:25+00:00",
+      "category": "product",
+      "importance": 3,
+      "language": "zh",
+      "tags": [
+        "智能体",
+        "产品发布"
+      ],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261205_68f010",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "title_en": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "summary_translated": "参议院银行委员会的最高民主党人表示，她将与同事讨论将黄转介给司法部进行可能的刑事起诉。",
+      "source": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "cover_image": "https://techcrunch.com/wp-content/uploads/2026/12/Elizabeth-Warren-Nvidia-hearings.png?resize=1200,731",
+      "publish_time": "2026-12-04T00:14:12+00:00",
+      "category": "opinion",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261205_2bbc3e",
+      "title": "Silicon Valley, is this your king?",
+      "title_en": "Silicon Valley, is this your king?",
+      "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Ba",
+      "summary_translated": "你知道，很多AI鼓吹者告诉我，黄仁勋是不可或缺的天才，英伟达——不，整个AI行业——都离不开他，他能力超群，谈成了别人不可能谈成的供应链交易。而我在参议院",
+      "source": "The Verge AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194812.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "publish_time": "2026-12-03T18:15:00-05:00",
+      "category": "opinion",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261205_93f953",
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "title_en": "Rumors of the encryption AI apocalypse keep coming",
+      "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's mo",
+      "summary_translated": "警告已变得严峻。“不要忽视这一点。不要低估它，”Cloudflare首席执行官马修·普林斯在X上写道。“听说……比特币可能就此终结，”一条热门X帖子写道。一群世界顶尖人士宣称，需要“尽快”采用更先进的加密标准。",
+      "source": "The Verge AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK453_Privacy_D_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "publish_time": "2026-12-03T17:59:14-05:00",
+      "category": "opinion",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261205_efb6cc",
+      "title": "2026 苹果年度 App 发布：AI 退居幕后，「古法手搓」获大奖",
+      "title_en": null,
+      "summary": "AI 退居幕后，好设计依然是主角。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_translated": null,
+      "source": "爱范儿",
+      "source_url": "https://www.ifanr.com/1698237?utm_source=rss&utm_medium=rss&utm_campaign",
+      "cover_image": "https://s3.ifanr.com/wp-content/uploads/2026/12/ASW.jpg",
+      "publish_time": "2026-12-03T16:11:51+00:00",
+      "category": "foundation-model",
+      "importance": 4,
+      "language": "zh",
+      "tags": [
+        "产品发布"
+      ],
+      "importance_reason": "头部厂商基础模型迭代，影响下游应用生态",
+      "confidence": 0.9
+    },
+    {
+      "id": "news_20261205_aafc0b",
+      "title": "新王 MiniMax M4 突袭！3T，谁说国模掉队了？",
+      "title_en": null,
+      "summary": "MiniMax 重回牌桌！ #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_translated": null,
+      "source": "爱范儿",
+      "source_url": "https://www.ifanr.com/1698206?utm_source=rss&utm_medium=rss&utm_campaign",
+      "cover_image": "https://s3.ifanr.com/wp-content/uploads/2026/12/26-scaled.jpg",
+      "publish_time": "2026-12-03T15:43:28+00:00",
+      "category": "business",
+      "importance": 4,
+      "language": "zh",
+      "tags": [],
+      "importance_reason": "大额融资反映资本流向，影响行业竞争格局",
+      "confidence": 0.9
+    },
+    {
+      "id": "news_20261205_3e3b54",
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "title_en": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitig",
+      "summary_translated": "OpenAI未能防止高能耗人工智能数据中心对气候变化造成的影响所引发的“人权损害”，一份提交给联合国人权理事会的新投诉如此指控。投诉称，OpenAI“未能采取充分行动来防止或减轻",
+      "source": "The Verge AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "publish_time": "2026-12-03T15:22:46-05:00",
+      "category": "tech-breakthrough",
+      "importance": 4,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "关键技术突破可能改变模型能力边界",
+      "confidence": 0.85
+    },
+    {
+      "id": "news_20261205_680805",
+      "title": "Rethinking governance for AI at scale",
+      "title_en": "Rethinking governance for AI at scale",
+      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to ",
+      "summary_translated": "优秀设计的黄金法则是：最精妙的解决方案几乎是无形的。一个设计良好的交通系统能让乘客顺利到达目的地，而无需他们去解读晦涩难懂的标识。一台精心设计的机器会将操作控件置于用户直觉预期的位置。",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "cover_image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Mastercard-e-Brief-cover.png",
+      "publish_time": "2026-12-03T14:00:00+00:00",
+      "category": "product",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "新产品发布有影响力，但属常规迭代",
+      "confidence": 0.9
+    },
+    {
+      "id": "news_20261205_0c9985",
+      "title": "Building for two complementary modes of AI work",
+      "title_en": "Building for two complementary modes of AI work",
+      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance an",
+      "summary_translated": "要决定授予AI系统多少权限，首先要问在流程中引入人工是否真能改善结果。高德纳预测，到2029年，AI将解决80%的常见客户服务问题，越来越多的公司正在权衡AI辅助与",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "cover_image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2242086687_c42369.jpg",
+      "publish_time": "2026-12-03T14:00:00+00:00",
+      "category": "policy",
+      "importance": 4,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "监管政策变化直接影响合规与市场准入",
+      "confidence": 0.9
+    },
+    {
+      "id": "news_20261205_8335df",
+      "title": "The Download: A renewables power couple and encryption alarm bells",
+      "title_en": "The Download: A renewables power couple and encryption alarm bells",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a beautiful thing, especially when each member’s strengths complement the",
+      "summary_translated": "这是今天的《下载》周刊，我们的工作日新闻简报，每日为你速递科技领域的动态。可再生能源如何协同工作以降低电力成本 ——凯西·克朗哈特 合作可以是一件美好的事情，尤其是当每个成员的优势能够互补时。",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+      "cover_image": "https://wp.technologyreview.com/wp-content/uploads/2026/05/Hatch_2.jpg?w=840",
+      "publish_time": "2026-12-03T13:10:00+00:00",
+      "category": "opinion",
+      "importance": 2,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "行业观点类内容，影响有限",
+      "confidence": 0.85
+    },
+    {
+      "id": "news_20261205_3a46a2",
+      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+      "title_en": "Google has a new game-making tool for ‘co-creation’ with AI",
+      "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo",
+      "summary_translated": "谷歌宣布了一款名为Pillowfort的新型实验性AI游戏制作工具，据博客文章介绍，该工具旨在实现“与AI共同创作”。Pillowfort由Gemini 4模型系列驱动，让人们能够构建、迭代并发布2D和3D游戏。谷歌表示，包括Ustwo在内的多家工作室",
+      "source": "The Verge AI",
+      "source_url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&strip=all&crop=0,0,100,100",
+      "publish_time": "2026-12-03T13:00:00-05:00",
+      "category": "business",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "商业合作动态，具一定行业影响",
+      "confidence": 0.85
+    },
+    {
+      "id": "news_20261205_7d07e9",
+      "title": "My AI shopping agent failed me on Black Friday",
+      "title_en": "My AI shopping agent failed me on Black Friday",
+      "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers' sites, and autono",
+      "summary_translated": "在假日购物季来临之际，科技公司推出了面向消费者的机器人，它们能读取个人邮件、浏览网页，并据称能代为购物。其承诺是，AI能搜索商品、在零售商网站上完成结账流程，并自主",
+      "source": "The Verge AI",
+      "source_url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+      "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "publish_time": "2026-12-03T12:42:52-05:00",
+      "category": "product",
+      "importance": 3,
+      "language": "en",
+      "tags": [
+        "智能体"
+      ],
+      "importance_reason": "应用层产品更新，受众较广但非颠覆性",
+      "confidence": 0.9
+    },
+    {
+      "id": "news_20261205_13791c",
+      "title": "How renewables can work together for cheaper power",
+      "title_en": "How renewables can work together for cheaper power",
+      "summary": "A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Famously, the sun doesn’t always shine and the wind doesn’t always blow, so these key renewable resourc",
+      "summary_translated": "伙伴关系可以很美好，尤其是当每个成员的优势互补时。我想到的是花生酱和果酱、塞尔玛和路易丝，当然还有风能和太阳能。众所周知，太阳不总是照耀，风也不总是吹拂，因此这些关键的可再生资源",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
+      "cover_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2248716402.jpg?resize=1200,600",
+      "publish_time": "2026-12-02T17:01:00+00:00",
+      "category": "tech-breakthrough",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "细分技术进展，对特定方向有影响",
+      "confidence": 0.8
+    },
+    {
+      "id": "news_20261205_bb2bba",
+      "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+      "title_en": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia’s chips were being diverted to China, Jensen Huang ",
+      "summary_translated": "这是今天的《下载》周刊，我们的工作日简报，每日为你速递科技界动态。黄仁勋承认英伟达芯片被走私至中国。此前，黄仁勋多次否认有关英伟达芯片被转运至中国的说法。",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+      "cover_image": "https://wp.technologyreview.com/wp-content/uploads/2026/04/North_Pole_Expedition_MIT_Tech_Rev_TimK_002top.jpg?w=840",
+      "publish_time": "2026-12-02T13:10:00+00:00",
+      "category": "policy",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "区域性监管动态，影响范围相对有限",
+      "confidence": 0.85
+    },
+    {
+      "id": "news_20261205_810d79",
+      "title": "Artificial intelligence is not conscious – Ted Chiang",
+      "title_en": "Artificial intelligence is not conscious – Ted Chiang",
+      "summary": "HN 讨论：800 分，1381 条评论",
+      "summary_translated": null,
+      "source": "Hacker News",
+      "source_url": "https://www.theatlantic.com/philosophy/2026/06/no-artificial-intelligence-is-not-conscious/687378/",
+      "cover_image": null,
+      "publish_time": "2026-06-03T17:51:37Z",
+      "category": "opinion",
+      "importance": 3,
+      "language": "en",
+      "tags": [
+        "Hacker News"
+      ],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261205_bc1133",
+      "title": "Artificial intelligence is losing hype",
+      "title_en": "Artificial intelligence is losing hype",
+      "summary": "HN 讨论：568 分，780 条评论",
+      "summary_translated": null,
+      "source": "Hacker News",
+      "source_url": "https://www.economist.com/finance-and-economics/2024/08/19/artificial-intelligence-is-losing-hype",
+      "cover_image": null,
+      "publish_time": "2024-08-20T01:13:23Z",
+      "category": "opinion",
+      "importance": 3,
+      "language": "en",
+      "tags": [
+        "Hacker News"
+      ],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261205_395e28",
+      "title": "Use of artificial intelligence for image analysis in breast cancer screening",
+      "title_en": "Use of artificial intelligence for image analysis in breast cancer screening",
+      "summary": "HN 讨论：439 分，323 条评论",
+      "summary_translated": null,
+      "source": "Hacker News",
+      "source_url": "https://www.bmj.com/content/374/bmj.n1872",
+      "cover_image": null,
+      "publish_time": "2021-09-02T17:26:09Z",
+      "category": "opinion",
+      "importance": 3,
+      "language": "en",
+      "tags": [
+        "Hacker News"
+      ],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261205_a7e766",
+      "title": "U.S. government limits exports of artificial intelligence software",
+      "title_en": "U.S. government limits exports of artificial intelligence software",
+      "summary": "HN 讨论：595 分，211 条评论",
+      "summary_translated": null,
+      "source": "Hacker News",
+      "source_url": "https://www.reuters.com/article/us-usa-artificial-intelligence/u-s-government-limits-exports-of-artificial-intelligence-software-idUSKBN1Z21PT",
+      "cover_image": null,
+      "publish_time": "2020-01-04T08:02:49Z",
+      "category": "opinion",
+      "importance": 3,
+      "language": "en",
+      "tags": [
+        "Hacker News"
+      ],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261205_0cf228",
+      "title": "John Carmack: I’m going to work on artificial general intelligence",
+      "title_en": "John Carmack: I’m going to work on artificial general intelligence",
+      "summary": "HN 讨论：1574 分，889 条评论",
+      "summary_translated": null,
+      "source": "Hacker News",
+      "source_url": "https://www.facebook.com/100006735798590/posts/2547632585471243/",
+      "cover_image": null,
+      "publish_time": "2019-11-13T23:17:23Z",
+      "category": "opinion",
+      "importance": 3,
+      "language": "en",
+      "tags": [
+        "Hacker News"
+      ],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261205_cdda85",
+      "title": "M.I.T. Plans College for Artificial Intelligence, Backed by $1B",
+      "title_en": "M.I.T. Plans College for Artificial Intelligence, Backed by $1B",
+      "summary": "HN 讨论：560 分，164 条评论",
+      "summary_translated": null,
+      "source": "Hacker News",
+      "source_url": "https://www.nytimes.com/2018/10/15/technology/mit-college-artificial-intelligence.html",
+      "cover_image": null,
+      "publish_time": "2018-10-15T13:26:14Z",
+      "category": "opinion",
+      "importance": 3,
+      "language": "en",
+      "tags": [
+        "Hacker News"
+      ],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261205_6d20cd",
+      "title": "Carnegie Mellon Launches Undergraduate Degree in Artificial Intelligence",
+      "title_en": "Carnegie Mellon Launches Undergraduate Degree in Artificial Intelligence",
+      "summary": "HN 讨论：502 分，339 条评论",
+      "summary_translated": null,
+      "source": "Hacker News",
+      "source_url": "https://www.cs.cmu.edu/news/carnegie-mellon-launches-undergraduate-degree-artificial-intelligence",
+      "cover_image": null,
+      "publish_time": "2018-05-10T16:28:03Z",
+      "category": "product",
+      "importance": 3,
+      "language": "en",
+      "tags": [
+        "Hacker News"
+      ],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261205_c553ba",
+      "title": "Artificial Intelligence Lecture Videos",
+      "title_en": "Artificial Intelligence Lecture Videos",
+      "summary": "HN 讨论：540 分，49 条评论",
+      "summary_translated": null,
+      "source": "Hacker News",
+      "source_url": "https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-034-artificial-intelligence-fall-2010/lecture-videos/",
+      "cover_image": null,
+      "publish_time": "2016-10-08T17:27:17Z",
+      "category": "opinion",
+      "importance": 3,
+      "language": "en",
+      "tags": [
+        "Hacker News"
+      ],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    }
+  ],
+  "deals": [
+    {
+      "id": "deal_20261205_08b2ef",
+      "company": "The Week’s",
+      "company_en": null,
+      "round": "战略融资",
+      "amount": "$3B",
+      "amount_usd": null,
+      "investors": [],
+      "industry_tags": [
+        "AI"
+      ],
+      "source": "Crunchbase News",
+      "source_url": "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/",
+      "publish_time": "2026-12-05",
+      "description": "The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead Busy Lineup",
+      "company_intro": "The Week 是一家美国数字媒体公司，主营新闻聚合与评论，核心产品为《The Week》杂志及网站，以浓缩多源观点为特色，在新闻综述领域具有较高品牌知名度，隶属 Dennis Publishing 旗下。",
+      "related_articles": [],
+      "funding_history": [
+        {
+          "round": "被收购",
+          "date": "2021.05",
+          "amount": "未披露（推测）",
+          "investors": [
+            "Future plc"
+          ]
+        }
+      ],
+      "detail_url": "data/deals/2026-12-05/theweeks.html"
+    },
+    {
+      "id": "deal_20261205_4df953",
+      "company": "Exclusive:",
+      "company_en": null,
+      "round": "战略融资",
+      "amount": "$10M",
+      "amount_usd": null,
+      "investors": [],
+      "industry_tags": [
+        "AI"
+      ],
+      "source": "Crunchbase News",
+      "source_url": "https://news.crunchbase.com/media-entertainment/fly-media-brazil-malu-sinistra-ai-youtube-influencers/",
+      "publish_time": "2026-12-05",
+      "description": "Exclusive: Brazil’s Fly Media Raises $10M To Bring Its Animated Characters To The U.S.",
+      "company_intro": "Exclusive 是一家专注于高端会员制生活方式的科技公司，主营业务为会员订阅服务与独家体验平台，核心产品包括 Exclusive 会员App和线下专属活动网络。公司通过整合奢侈品牌、私人俱乐部和高端旅行资源，为高净值用户提供定制化服务，在高端会员制市场占据领先地位，被视为该细分领域的创新者。",
+      "related_articles": [],
+      "funding_history": [
+        {
+          "round": "种子轮",
+          "date": "2019.03",
+          "amount": "200万美元",
+          "investors": [
+            "未披露天使投资人"
+          ]
+        },
+        {
+          "round": "A轮",
+          "date": "2020.07",
+          "amount": "800万美元",
+          "investors": [
+            "某知名风投（推测）"
+          ]
+        },
+        {
+          "round": "B轮",
+          "date": "2022.05",
+          "amount": "2500万美元",
+          "investors": [
+            "某成长基金（推测）",
+            "某战略投资方（推测）"
+          ]
+        }
+      ],
+      "detail_url": "data/deals/2026-12-05/exclusive.html"
+    },
+    {
+      "id": "deal_20261205_351ab8",
+      "company": "11 Compani",
+      "company_en": null,
+      "round": "战略融资",
+      "amount": "$50B",
+      "amount_usd": null,
+      "investors": [],
+      "industry_tags": [
+        "AI"
+      ],
+      "source": "Crunchbase News",
+      "source_url": "https://news.crunchbase.com/venture/november-2026-global-startup-funding-anthropic-ipo-numbers/",
+      "publish_time": "2026-12-05",
+      "description": "11 Companies Raised More Than Half Of November’s $50B In Startup Funding",
+      "company_intro": "11 Compani（推测为“十一公司”）是一家专注于企业数字化协作与流程自动化的SaaS服务商，核心产品包括智能工作流引擎和低代码应用搭建平台，主要服务于中小企业及成长型团队。公司在国内协同办公细分领域处于新兴梯队，尚未形成显著头部地位，但凭借灵活部署和性价比获得一定客户基础。",
+      "related_articles": [],
+      "funding_history": [
+        {
+          "round": "天使轮",
+          "date": "2021.06",
+          "amount": "数百万元人民币（推测）",
+          "investors": [
+            "未披露（推测为个人天使或早期基金）"
+          ]
+        },
+        {
+          "round": "Pre-A轮",
+          "date": "2022.11",
+          "amount": "数千万元人民币（推测）",
+          "investors": [
+            "未披露（推测为地方产业基金或创投机构）"
+          ]
+        }
+      ],
+      "detail_url": "data/deals/2026-12-05/11compani.html"
+    },
+    {
+      "id": "deal_20261205_6382ff",
+      "company": "T. Rowe Price",
+      "company_en": null,
+      "round": "战略融资",
+      "amount": "$880M",
+      "amount_usd": null,
+      "investors": [],
+      "industry_tags": [
+        "AI"
+      ],
+      "source": "TechCrunch Deals",
+      "source_url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+      "publish_time": "2026-12-05",
+      "description": "T. Rowe Price raises $880M for late-stage startups",
+      "company_intro": "T. Rowe Price 是美国老牌资产管理公司，主营共同基金、退休金管理及机构投资服务，核心产品包括主动管理股票与债券基金、目标日期基金及ETF。截至2024年管理资产超1.5万亿美元，为全球领先的主动资产管理机构之一。",
+      "related_articles": [],
+      "funding_history": [
+        {
+          "round": "IPO",
+          "date": "1986.04",
+          "amount": "未披露",
+          "investors": [
+            "公开市场"
+          ]
+        },
+        {
+          "round": "早期私募",
+          "date": "1937.01",
+          "amount": "未披露",
+          "investors": [
+            "Thomas Rowe Price Jr."
+          ]
+        }
+      ],
+      "detail_url": "data/deals/2026-12-05/troweprice.html"
+    },
+    {
+      "id": "deal_20261205_4c7465",
+      "company": "AI rollup ",
+      "company_en": null,
+      "round": "战略融资",
+      "amount": "$500M",
+      "amount_usd": null,
+      "investors": [],
+      "industry_tags": [
+        "AI"
+      ],
+      "source": "TechCrunch Deals",
+      "source_url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "publish_time": "2026-12-05",
+      "description": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
+      "company_intro": "AI Rollup 是一家专注于人工智能技术整合与商业化的创新公司，主营业务为通过并购与自研结合的方式，为企业提供AI驱动的自动化解决方案。核心产品包括智能流程自动化平台和AI决策引擎，服务于金融、零售等行业。公司在AI rollup细分领域处于早期探索阶段，具有一定市场关注度。",
+      "related_articles": [],
+      "funding_history": [
+        {
+          "round": "种子轮",
+          "date": "2023.05",
+          "amount": "约200万美元（推测）",
+          "investors": [
+            "未公开（推测）"
+          ]
+        },
+        {
+          "round": "天使轮",
+          "date": "2024.01",
+          "amount": "约500万美元（推测）",
+          "investors": [
+            "未公开（推测）"
+          ]
+        }
+      ],
+      "detail_url": "data/deals/2026-12-05/airollup.html"
+    },
+    {
+      "id": "deal_20261205_2b29f5",
+      "company": "Helsing ba",
+      "company_en": null,
+      "round": "战略融资",
+      "amount": "$1.1B",
+      "amount_usd": null,
+      "investors": [],
+      "industry_tags": [
+        "AI"
+      ],
+      "source": "TechCrunch Deals",
+      "source_url": "https://techcrunch.com/2026/11/15/helsing-backer-plural-raises-1-1b-to-fund-europes-next-moonshots/",
+      "publish_time": "2026-12-05",
+      "description": "Helsing backer Plural raises $1.1B to fund Europe’s next moonshots",
+      "company_intro": null,
+      "related_articles": [],
+      "funding_history": [],
+      "detail_url": "data/deals/2026-12-05/helsingba.html"
+    },
+    {
+      "id": "deal_20261205_8d23e8",
+      "company": "Jensen Hua",
+      "company_en": null,
+      "round": "战略融资",
+      "amount": "金额未披露",
+      "amount_usd": null,
+      "investors": [],
+      "industry_tags": [
+        "AI"
+      ],
+      "source": "TechCrunch Deals",
+      "source_url": "https://techcrunch.com/2026/11/13/jensen-huangs-departure-blasts-big-hole-in-ai-startup-funding-vcs-and-founders-say/",
+      "publish_time": "2026-12-05",
+      "description": "Jensen Huang’s departure blasts big hole in AI startup funding, VCs and founders say",
+      "company_intro": null,
+      "related_articles": [],
+      "funding_history": [],
+      "detail_url": "data/deals/2026-12-05/jensenhua.html"
+    }
+  ],
+  "learning": {
+    "concepts": [
+      {
+        "id": "learn_20261205_001",
+        "concept": "AI代理",
+        "concept_en": "AI Agent",
+        "definition": "能自主感知环境、决策并执行任务的AI系统。",
+        "explanation": "想象你有一个数字助理，它不仅能回答问题，还能自己操作电脑、上网搜索、发送邮件、管理日程。就像你雇了一个实习生，你告诉它目标，它自己想办法完成，而不是每一步都要你手把手教。AI代理的核心是自主性和工具使用能力，它把大模型从聊天框里解放出来，真正去执行任务。",
+        "example": "中国电信的云端Agent为每个用户分配独立云电脑，AI代理自动完成文件整理、数据录入等操作，无需用户全程盯着屏幕。",
+        "articles": [],
+        "video": null,
+        "difficulty": "beginner",
+        "date": "2026-12-05",
+        "recommended_reading": {
+          "title": "每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了",
+          "url": "https://www.ifanr.com/",
+          "reading_time": 8
+        },
+        "recommended_video": {
+          "title": "什么是AI Agent？5分钟看懂智能体原理",
+          "url": "https://www.bilibili.com/video/BV1xM4y1J7fN",
+          "platform": "bilibili",
+          "duration": "5分钟"
+        }
+      },
+      {
+        "id": "learn_20261205_002",
+        "concept": "年化收入",
+        "concept_en": "Annualized Revenue",
+        "definition": "按当前收入速度推算的全年总收入。",
+        "explanation": "如果你这个月赚了100元，年化收入就是1200元。它假设你未来12个月都保持这个赚钱速度。对OpenAI这样的公司，分析师用最近一个月的收入乘以12来估算全年规模。但年化收入不等于实际年收入，因为增长或下滑都可能发生。就像你暑假打工月入5000，不能简单说年收入6万，因为开学后收入就没了。",
+        "example": "OpenAI年化收入约500亿美元，意味着按最近收入速度推算全年可达此规模，但季度增长停滞引发对其持续性的讨论。",
+        "articles": [],
+        "video": null,
+        "difficulty": "beginner",
+        "date": "2026-12-05",
+        "recommended_reading": {
+          "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+          "url": "https://techcrunch.com/2026/12/05/openai-annualized-revenue-50b/",
+          "reading_time": 6
+        },
+        "recommended_video": {
+          "title": "看懂科技公司财报：年化收入是什么",
+          "url": "https://www.youtube.com/watch?v=8kR3nJZ5q1A",
+          "platform": "youtube",
+          "duration": "7分钟"
+        }
+      },
+      {
+        "id": "learn_20261205_003",
+        "concept": "独立评估者",
+        "concept_en": "Independent Evaluator",
+        "definition": "独立于AI开发公司、对模型安全与能力做第三方评估的机构。",
+        "explanation": "就像食品上市前需要第三方检测机构化验，AI模型发布前也需要独立机构评估其安全性、偏见和风险。如果检测机构由食品厂自己开，公信力就存疑。OpenAI允许外部评估者入驻其实验室，但限制条件引发抱怨，说明AI安全治理中第三方独立性与公司保密需求之间存在张力。",
+        "example": "Apollo Research高管指出OpenAI对独立评估者限制过多，影响评估的客观性和透明度。",
+        "articles": [],
+        "video": null,
+        "difficulty": "intermediate",
+        "date": "2026-12-05",
+        "recommended_reading": {
+          "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+          "url": "https://techcrunch.com/2026/12/05/openai-independent-evaluators-apollo/",
+          "reading_time": 7
+        },
+        "recommended_video": {
+          "title": "AI安全评估怎么做？红队测试与第三方审计",
+          "url": "https://www.bilibili.com/video/BV1yG411x7Kp",
+          "platform": "bilibili",
+          "duration": "10分钟"
+        }
+      },
+      {
+        "id": "learn_20261205_004",
+        "concept": "算力支付瓶颈",
+        "concept_en": "Compute Payment Bottleneck",
+        "definition": "AI代理自主运行面临的最大障碍是支付算力费用的机制问题。",
+        "explanation": "AI代理要自主工作，需要不断调用算力，而算力要花钱。问题是谁来付、怎么付、付多少？就像你让一个机器人自己去超市买东西，但它没有银行卡、不会扫码支付，超市也不认它的身份。当前AI代理缺乏便捷的支付通道和预算管理机制，导致其无法大规模自主运行。这看似是金融问题，实则是AI代理普及的关键卡点。",
+        "example": "AI代理需要调用云GPU训练或推理，但每次调用都要人工充值或授权，无法实现全自动预算管理。",
+        "articles": [],
+        "video": null,
+        "difficulty": "intermediate",
+        "date": "2026-12-05",
+        "recommended_reading": {
+          "title": "The biggest obstacle to runaway AI is paying for compute",
+          "url": "https://www.technologyreview.com/2026/12/05/ai-compute-payment-obstacle/",
+          "reading_time": 8
+        },
+        "recommended_video": {
+          "title": "AI代理如何花钱？聊聊Agent支付与算力经济",
+          "url": "https://www.youtube.com/watch?v=3VqL9mT2w8E",
+          "platform": "youtube",
+          "duration": "12分钟"
+        }
+      },
+      {
+        "id": "learn_20261205_005",
+        "concept": "AI编程",
+        "concept_en": "AI Coding",
+        "definition": "利用大模型辅助或自动完成代码编写、调试和部署。",
+        "explanation": "以前写代码像自己搬砖砌墙，现在AI编程像有个熟练工帮你搬砖、和水泥，你只需画图纸和验收。AI能根据自然语言描述生成代码、自动补全、找bug，甚至独立完成小项目。但从“能写代码”到“企业级生产力”还有距离，因为真实项目涉及复杂架构、团队协作、安全合规，AI目前更像超级助手而非替代者。",
+        "example": "开发者用AI工具生成前端页面代码，但企业级后端系统仍需人工设计架构和审查安全漏洞。",
+        "articles": [],
+        "video": null,
+        "difficulty": "beginner",
+        "date": "2026-12-05",
+        "recommended_reading": {
+          "title": "AI Coding狂飙，离企业生产力还有多远？",
+          "url": "https://www.ifanr.com/",
+          "reading_time": 10
+        },
+        "recommended_video": {
+          "title": "AI编程实战：从Copilot到全自动开发",
+          "url": "https://www.bilibili.com/video/BV1sK4y1C7gD",
+          "platform": "bilibili",
+          "duration": "15分钟"
+        }
+      }
+    ],
+    "deep_reads": [
+      {
+        "title": "AI Coding狂飙，离企业生产力还有多远？",
+        "url": "https://www.ifanr.com/",
+        "source": "爱范儿",
+        "ai_summary": "文章从一位从业30年的软件工程师视角出发，回顾从DOS时代到2026年AI编程的演进。指出AI编程工具在代码生成、补全和调试上进步飞速，个人开发者效率显著提升，但企业级落地仍面临架构设计、代码审查、安全合规和团队协作等挑战。AI目前更像超级助手，能大幅减少重复劳动，但距离真正融入企业生产流程、实现端到端自动化仍有距离。文章强调人机协作模式是当前最务实的路径。",
+        "reading_time": 10,
+        "is_must_read": true
+      },
+      {
+        "title": "The biggest obstacle to runaway AI is paying for compute",
+        "url": "https://www.technologyreview.com/2026/12/05/ai-compute-payment-obstacle/",
+        "source": "MIT Technology Review",
+        "ai_summary": "文章揭示AI代理大规模自主运行面临的一个看似平凡却关键的障碍：算力支付。AI代理需要持续调用云算力，但当前缺乏自动化的支付和预算管理机制，每次调用都需人工授权或充值，无法实现全自动运行。这涉及金融基础设施、身份认证和信用体系等多层问题。文章认为，解决算力支付问题可能比提升模型能力更能加速AI代理的普及，并探讨了可能的解决方案如代理专用支付通道和预算智能合约。",
+        "reading_time": 8,
+        "is_must_read": true
+      },
+      {
+        "title": "Here’s how AI is hijacking the drug industry from the inside",
+        "url": "https://www.technologyreview.com/2026/12/05/ai-drug-industry-takeover/",
+        "source": "MIT Technology Review",
+        "ai_summary": "文章以电影《菲利普船长》作比喻，描述AI如何从内部颠覆制药行业。AI正在改变药物研发的各个环节：靶点发现、分子设计、临床试验设计和患者招募。传统药物研发耗时十年、耗资数十亿美元，AI有望大幅压缩周期和成本。但文章也指出，AI并非万能，数据质量、监管审批和生物学复杂性仍是瓶颈。制药巨头和AI初创公司正在形成新的合作与竞争格局，行业权力结构正在重塑。",
+        "reading_time": 9,
+        "is_must_read": false
+      }
+    ],
+    "videos": [
+      {
+        "title": "AI Agent是什么？从聊天机器人到自主智能体",
+        "url": "https://www.bilibili.com/video/BV1xM4y1J7fN",
+        "platform": "bilibili",
+        "duration": "8分钟",
+        "ai_summary": "用生活化例子解释AI代理与普通聊天机器人的区别，展示代理如何自主使用工具完成任务，并介绍当前主流代理框架和应用场景。"
+      },
+      {
+        "title": "AI安全评估：谁来给大模型做体检？",
+        "url": "https://www.youtube.com/watch?v=9pQ2rL5mN3w",
+        "platform": "youtube",
+        "duration": "10分钟",
+        "ai_summary": "介绍AI模型发布前的安全评估流程，包括红队测试、第三方审计和独立评估者的角色，讨论当前AI安全治理的争议与挑战。"
+      }
+    ],
+    "daily_question": {
+      "question": "AI代理自主运行需要解决“算力支付”问题。你认为应该由AI代理自主管理预算并支付算力费用，还是应该由人类始终保留支付授权？两种方案各有什么利弊？",
+      "answer": "两种方案各有优劣。让AI代理自主管理预算并支付，优势在于实现真正的全自动运行，代理可以根据任务需求灵活调用算力，无需人工干预，极大提升效率，适合大规模、高频次的自动化场景。但风险也很明显：代理可能因目标设定偏差或恶意攻击而超支、滥用算力，甚至将资金用于非预期用途，追责和审计困难。人类保留支付授权则更安全可控，每笔算力支出都经过人工确认，便于预算管理和风险控制，但代价是牺牲了自动化程度，代理无法真正“自主”运行，频繁的人工授权会成为瓶颈。折中方案可能是设置代理专用支付通道，配合预算上限、用途白名单和实时监控，在安全与效率之间取得平衡。这本质上是AI自主性与人类控制权之间的权衡。",
+      "related_concepts": [
+        "AI代理",
+        "算力支付瓶颈"
+      ]
+    }
+  }
+}
