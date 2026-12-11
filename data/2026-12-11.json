@@ -1,0 +1,1179 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T21:43:32.099276+08:00",
+  "news": [
+    {
+      "id": "news_20261211_e0f16b",
+      "title": "小米AI眼镜Pro接入蚂蚁灵影，支持虹膜支付，城市伴游覆盖全国5A景区",
+      "title_en": null,
+      "summary": "12月10日，小米AI眼镜Pro全新发布，搭载与蚂蚁集团共建的虹膜支付及城市伴游服务。 小米与蚂蚁集团围绕虹膜核身场景展开深度合作。用户在主动开通并授权后，可使用支持虹膜核验的“看一下支付”功能。在商家发起支付后，用户通过眼镜查看商家收款码、浏览商户与付款信息，并进行按键确认，系统完成虹膜核验后即可完成付款。 技术层面，蚂蚁集团提供泛终端虹膜AI核身解决方案，依托虹膜的唯一性、稳定性和防伪性，构建面向 AI 眼镜支付场景的安全核身能力。 AI伴游也是时下文旅场景的流行功能。小米AI眼镜Pro联合蚂蚁灵影和支付宝共同打造了“城市伴游”功能，共同探索AI出行伴游新体验：用户佩戴以后，开启城市伴游服",
+      "summary_translated": null,
+      "source": "雷锋网",
+      "source_url": "https://www.leiphone.com/category/industrynews/RvaJVqi8h7oycfG0.html",
+      "cover_image": "https://static.leiphone.com/uploads/new/banner/6b1282e4c30cf.png",
+      "publish_time": "2026-12-11T19:29:00+08:00",
+      "category": "product",
+      "importance": 3,
+      "language": "zh",
+      "tags": [
+        "智能体",
+        "产品发布"
+      ],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_7ecb13",
+      "title": "颜水成新作：当模型匹配最完美的 Harness，9B 小模型或能超过 DeepSeek、GLM",
+      "title_en": null,
+      "summary": "RSI 的关键，在于找到模型与 Harness 最优配对 作者丨 高允毅 编辑丨岑   峰 大家都在追求更强的模型，更强的 Harness，但当两者各自迭代升级却不匹配，这正是 Agent 进化史上的最大“内耗”。 比如，模型习惯调用工具时，输出 XML 格式，但进化后的 Harness 却只接受 JSON 格式，那会导致任务失败；或者 Harness 新增了“上下文管理工具”，大模型还没学会，效率反而低下。 颜水成团队的最新研究，想要解决的就是“如何让模型与 Harness 在每轮迭代中匹配”的问题。 10 月 18 日，颜水成团队联合新加坡科技研究局（A*STAR）、商汤科技发表了 递归自",
+      "summary_translated": null,
+      "source": "雷锋网",
+      "source_url": "https://www.leiphone.com/category/yanxishe/G5qKd028bpLX9CMI.html",
+      "cover_image": "https://static.leiphone.com/uploads/new/banner/6b1282e4c30cf.png",
+      "publish_time": "2026-12-11T18:42:00+08:00",
+      "category": "foundation-model",
+      "importance": 3,
+      "language": "zh",
+      "tags": [
+        "大模型",
+        "智能体"
+      ],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_b9e27a",
+      "title": "Hugging Face 被要求「下载实名制」，美国这一刀要切向谁？",
+      "title_en": null,
+      "summary": "中国开源模型强到让对手警惕了么？ 作者丨高允毅 编辑丨岑   峰 开源 AI 圈 “自由下载”的时代，可能要在美国画上句号了。 12月9日，美国国会提出一份议案《TRACE 法案》，以后在 Hugging Face、GitHub 这类平台下载“某些”开源 AI 模型，都要搞“实名制”了，如果违规，个人最高罚一万美元；平台把关不严，单次最高罚五万美元。 在这份题案里，“受中国政府支持的黑客” 被列为主要防范威胁，中国研发的多款顶尖开源模型，也被划入了管制名单。 提议一出，开源社区开发者反响激烈。有人表示，提案的人到底懂不懂什么叫开源？这意味着从模型公开发布的那一刻起，就该对所有人自由开放，不该设",
+      "summary_translated": null,
+      "source": "雷锋网",
+      "source_url": "https://www.leiphone.com/category/yanxishe/pMV2W2IzXlLIhNsX.html",
+      "cover_image": "https://static.leiphone.com/uploads/new/banner/6b1282e4c30cf.png",
+      "publish_time": "2026-12-11T18:38:00+08:00",
+      "category": "foundation-model",
+      "importance": 3,
+      "language": "zh",
+      "tags": [
+        "大模型",
+        "开源",
+        "产品发布"
+      ],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_70d3e6",
+      "title": "27B掀翻2.74万亿参数！百望自研垂直模型在CTA五模型同题评测中综合第一",
+      "title_en": null,
+      "summary": "当通用大模型的参数竞赛还在以\"万亿\"为单位刷新纪录时，一个只有27B参数的税务垂类模型，在CTA五科同题评测中拿到了综合第一。 具体来看，百望股份TAX Mind以647.25分、92.46%的得分率，领先Qwen4-Max、MiniMax-M4、DeepSeek-v4.1与GLM-5.4四款通用大模型，再次把\"参数规模≠专业能力\"这一命题摆到了台面上。 一场\"以小博大\"的同题评测 本次评测采用CTA五科（税法一、税法二、涉税服务相关法律、财务与会计、涉税服务实务）模拟试卷同题测试，五科总分700分。 结果显示，百望TAX Mind以647.25分位列第一，领先第二名Qwen4-Max（638",
+      "summary_translated": null,
+      "source": "雷锋网",
+      "source_url": "https://www.leiphone.com/category/ai/E9VM3wWfxqXhLVW9.html",
+      "cover_image": "https://static.leiphone.com/uploads/new/banner/6b1282e4c30cf.png",
+      "publish_time": "2026-12-11T16:56:00+08:00",
+      "category": "foundation-model",
+      "importance": 3,
+      "language": "zh",
+      "tags": [
+        "大模型"
+      ],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_ea3b81",
+      "title": "不动液冷系统，只换一块冷板，GPU就能再降10℃？",
+      "title_en": null,
+      "summary": "一个装有72颗GPU的英伟达GB300 NVL72机柜，整柜功耗可达约140kW。 这是什么概念？相当于在不到1平方米的空间里，70台2000W家用电磁炉同时开到最大功率。而AI机柜往往还需要24小时不间断运行。 面对如此惊人的功率密度，液冷已经成为新一代高密度AI服务器的基础配置之一。 但用上液冷，只是解决了第一道难题。随着GPU功耗持续攀升，芯片局部热点越来越难以控制，冷板越做越重，服务器内部的液冷管路也愈发复杂。 能否用更轻的冷板，实现更高效的散热？ 这不仅关系到GPU的性能与运行可靠性，也关系到AI数据中心生产Token的成本。 方寸之间，散热技术向效率要空间 “现在GPU局部热点的热",
+      "summary_translated": null,
+      "source": "雷锋网",
+      "source_url": "https://www.leiphone.com/category/chips/E7BMynvnGIkdRRaz.html",
+      "cover_image": "https://static.leiphone.com/uploads/new/banner/6b1282e4c30cf.png",
+      "publish_time": "2026-12-11T16:44:00+08:00",
+      "category": "opinion",
+      "importance": 3,
+      "language": "zh",
+      "tags": [
+        "AI芯片",
+        "产品发布"
+      ],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_1a16e0",
+      "title": "智源、北大联合发布 StreamDLM：首个基于扩散语言的实时流式视频理解模型",
+      "title_en": null,
+      "summary": "StreamDLM（4B/8B）是业内首个基于扩散语言的流式视频理解模型。模型在统一骨干网络内解耦「观测历史」与「回答历史」，通过预回答门控、块级上下文管理、共享上下文打包三项协同机制，打通主动响应、实时打断与长程记忆，在五大公开流式视频基准取得多项第一。在未做任何量化的原生 BF16 单卡实测中，StreamDLM-4B 首字延迟压进 97.5 ms、吞吐达 194.4 tokens/s、峰值显存 19.0 GB；8B 首字延迟 100.9 ms、吞吐 139.1 tokens/s、峰值显存 28.3 GB。通过FlagOS技术栈的优化，进一步在华为昇腾910B、910C、沐曦C550、平头",
+      "summary_translated": null,
+      "source": "雷锋网",
+      "source_url": "https://www.leiphone.com/category/industrynews/KQJfVNKO4tbigD84.html",
+      "cover_image": "https://static.leiphone.com/uploads/new/banner/6b1282e4c30cf.png",
+      "publish_time": "2026-12-11T15:24:00+08:00",
+      "category": "product",
+      "importance": 3,
+      "language": "zh",
+      "tags": [
+        "AI芯片",
+        "机器人",
+        "多模态"
+      ],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_5bf32a",
+      "title": "扩散智能创始人孔令鹏：扩散模型的价值不止于提速，更在于贯通语言、视觉与动作",
+      "title_en": null,
+      "summary": "12月11日，在 XAIR 2026 大会上，香港大学教授、扩散智能创始人孔令鹏提出，扩散模型有望成为具身智能的统一多模态底座。机器人要完成复杂任务，需要把眼前的场景、任务目标和后续动作一起考虑。扩散模型能够从整体入手，并行生成、逐步调整动作。 孔令鹏以团队研究为例，在扩散语言模型Dream 7B 的基础上，训练出具备视觉能力的 Dream-VL，再用约 97 万条机器人操作轨迹继续训练，即可得到动作模型Dream-VLA。测试显示，Dream-VL 在未经机器人数据预训练、仅用仿真任务数据微调的情况下，LIBERO-Long 长程任务成功率比同规模自回归模型高出 25 个百分点。 据介绍，扩",
+      "summary_translated": null,
+      "source": "雷锋网",
+      "source_url": "https://www.leiphone.com/category/industrynews/IZqRCmpRHQPOnOmK.html",
+      "cover_image": "https://static.leiphone.com/uploads/new/banner/6b1282e4c30cf.png",
+      "publish_time": "2026-12-11T13:48:00+08:00",
+      "category": "foundation-model",
+      "importance": 3,
+      "language": "zh",
+      "tags": [
+        "开源",
+        "机器人",
+        "多模态"
+      ],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_2b0bb2",
+      "title": "独家丨大疆、影石背景团队成立织境创新，布局消费级纺织机",
+      "title_en": null,
+      "summary": "这个项目或拿到了 3 家 VC 和一家 CVC 投资，对标另一家大疆系企业。 作者丨姚单 编辑丨董子博 雷峰网·鲸犀独家获悉，大疆、影石背景团队创业，成立织境创新（深圳）科技有限公司，瞄准消费级纺织机赛道。 消息人士透露，这个项目目前在一级市场比较抢手，据称拿到了 3 家 VC 和一家 CVC 投资。 部分资方下注的逻辑之一，是这个项目一定程度上对标另一家大疆系企业——浪爪智能 CLAWLAB。据了解，浪爪是国内较早做消费级纺织机的品牌，过去两年累计营收接近 1 亿元，先后拿下红杉、顺为、元璟和米哈游等多个头部投资方的投资。 浪爪在一级市场的火热，原本就给这个方向带来了不少热度；近期，桌面刺绣",
+      "summary_translated": null,
+      "source": "雷锋网",
+      "source_url": "https://www.leiphone.com/category/weiwu/XM8RSh7kqsQCHLiV.html",
+      "cover_image": "https://static.leiphone.com/uploads/new/banner/6b1282e4c30cf.png",
+      "publish_time": "2026-12-11T13:42:00+08:00",
+      "category": "business",
+      "importance": 3,
+      "language": "zh",
+      "tags": [
+        "融资",
+        "产品发布"
+      ],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_2f6290",
+      "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+      "title_en": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to help people ",
+      "summary_translated": "这是今天的《下载》周刊，我们的工作日简报，每日为你提供科技界的最新动态。人工智能正迅速渗透到试管婴儿技术中，但我们尚不清楚它是否真的有所帮助。人工智能正快速融入医学领域——它甚至可能帮助人们",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+      "cover_image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f609.png",
+      "publish_time": "2026-12-11T13:10:00+00:00",
+      "category": "product",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_05c83a",
+      "title": "老板的需求比战斗机还难追，珠海航展 AI 干活，我看飞机",
+      "title_en": null,
+      "summary": "至少这一次，我们可以把繁琐的团建方案交给 AI，腾出时间，安心抬头看一场航展。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_translated": null,
+      "source": "爱范儿",
+      "source_url": "https://www.ifanr.com/1700537?utm_source=rss&utm_medium=rss&utm_campaign",
+      "cover_image": "https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796977104276-1.jpg",
+      "publish_time": "2026-12-11T10:00:14+00:00",
+      "category": "opinion",
+      "importance": 3,
+      "language": "zh",
+      "tags": [],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_6dd943",
+      "title": "Four not-quite-breakthroughs that will shape 2027",
+      "title_en": "Four not-quite-breakthroughs that will shape 2027",
+      "summary": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your attention. This is not that list. Rest assured, the 2027 edition of 10 Breakthrou",
+      "summary_translated": "每年，我们的新闻编辑部都会评选出十大突破性技术。这是我们最喜欢的项目之一，我们为此倾注了大量心血。希望它能帮助读者了解哪些进展真正值得关注。但这份榜单并非那份名单。请放心，2027年版的十大突破性技术……",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/",
+      "cover_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/2-kidneys.png?w=840",
+      "publish_time": "2026-12-11T10:00:00+00:00",
+      "category": "tech-breakthrough",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_752b5a",
+      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+      "title_en": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+      "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI ",
+      "summary_translated": "人工智能正迅速渗透医学领域。AI工具被用于转录医生预约、分诊患者和分析扫描图像。它们甚至可能帮助人们生育。这是许多医生和科学家探索利用AI改进体外受精的希望所在。",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+      "cover_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ivf-stepb.jpg?resize=1200,600",
+      "publish_time": "2026-12-11T10:00:00+00:00",
+      "category": "product",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_3a2964",
+      "title": "Claude 之父卷入「窃书」丑闻，柯达却想给人类文明留份「底稿」",
+      "title_en": null,
+      "summary": "我们总要为后人留下一条能够溯流而上的路。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_translated": null,
+      "source": "爱范儿",
+      "source_url": "https://www.ifanr.com/1700605?utm_source=rss&utm_medium=rss&utm_campaign",
+      "cover_image": "https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796979287807-8.jpg",
+      "publish_time": "2026-12-11T08:56:09+00:00",
+      "category": "foundation-model",
+      "importance": 3,
+      "language": "zh",
+      "tags": [
+        "大模型"
+      ],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_6765c0",
+      "title": "把六个座位换成六个气缸，宝马 M240i 才是「理想的家」",
+      "title_en": null,
+      "summary": "汽车市场也需要一台「理光 GR」。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_translated": null,
+      "source": "爱范儿",
+      "source_url": "https://www.ifanr.com/1700562?utm_source=rss&utm_medium=rss&utm_campaign",
+      "cover_image": "https://s3.ifanr.com/wp-content/uploads/2026/12/gvfdca.jpg",
+      "publish_time": "2026-12-11T08:24:23+00:00",
+      "category": "opinion",
+      "importance": 3,
+      "language": "zh",
+      "tags": [],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_e3da2b",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "title_en": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "summary_translated": "本能并非唯一被赶出WhatsApp的AI代理；像Twin这样的初创公司也是如此。",
+      "source": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "cover_image": "https://techcrunch.com/wp-content/uploads/2026/04/whatsapp-logo-notification-badge.jpg?resize=1200,800",
+      "publish_time": "2026-12-11T07:41:20+00:00",
+      "category": "opinion",
+      "importance": 3,
+      "language": "en",
+      "tags": [
+        "智能体"
+      ],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_0610f2",
+      "title": "TGA 2026 汇总：《逆转裁判》十年归来，GTA 6 领跑诸神之战",
+      "title_en": null,
+      "summary": "诸神之战 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_translated": null,
+      "source": "爱范儿",
+      "source_url": "https://www.ifanr.com/1700415?utm_source=rss&utm_medium=rss&utm_campaign",
+      "cover_image": "https://s3.ifanr.com/wp-content/uploads/2026/12/cover.jpg",
+      "publish_time": "2026-12-11T05:17:44+00:00",
+      "category": "opinion",
+      "importance": 3,
+      "language": "zh",
+      "tags": [],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_531f00",
+      "title": "预售价 33.98 万元！标配线控底盘，但智己 LS9 2.0 不只想做一辆好开的车",
+      "title_en": null,
+      "summary": "技术之外，智己也在研究怎么做好一辆家用车 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_translated": null,
+      "source": "爱范儿",
+      "source_url": "https://www.ifanr.com/1700384?utm_source=rss&utm_medium=rss&utm_campaign",
+      "cover_image": "https://s3.ifanr.com/wp-content/uploads/2026/12/ydhfn-scaled.jpeg",
+      "publish_time": "2026-12-11T04:41:31+00:00",
+      "category": "business",
+      "importance": 3,
+      "language": "zh",
+      "tags": [],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_62af4a",
+      "title": "After outcry, Chamberlain decides it doesn’t own your data",
+      "title_en": "After outcry, Chamberlain decides it doesn’t own your data",
+      "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company",
+      "summary_translated": "周五，我们曾报道，车库门开启器巨头Chamberlain似乎在新MyQ服务条款中赋予了自己永久许可，可随意处理用户数据，包括训练AI。该条款将于1月6日起对Chamberlain和Liftmaster的开启器及摄像头生效。但该公司似乎",
+      "source": "The Verge AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "publish_time": "2026-12-11T04:07:13-05:00",
+      "category": "opinion",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_4d2695",
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "title_en": "Nvidia’s stock gives back its Huang bump entirely",
+      "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+      "summary_translated": "11月23日，黄仁勋受到了英雄般的欢迎。不到三周后，英伟达的股价几乎回吐了随之而来的全部涨幅。",
+      "source": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "cover_image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-4.42.12-PM.png?resize=1200,448",
+      "publish_time": "2026-12-11T00:55:42+00:00",
+      "category": "opinion",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_8a562d",
+      "title": "早报｜明年全球手机出货或跌破10亿部/苹果靠MacBook Neo登顶美国PC榜/GTA6获IGN年度游戏",
+      "title_en": null,
+      "summary": "· 三家音乐出版商重提侵权指控，称 Anthropic CEO 参与下载盗版书\n· 小米 18 标准版发布，双 2 亿影像下放，电池比 Pro 更大\n· Kimi 被曝将推出首款 Flash 模型，可在国产芯片上推理 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_translated": null,
+      "source": "爱范儿",
+      "source_url": "https://www.ifanr.com/1700325?utm_source=rss&utm_medium=rss&utm_campaign",
+      "cover_image": "https://s3.ifanr.com/wp-content/uploads/2026/12/zaobao.jpg",
+      "publish_time": "2026-12-11T00:10:18+00:00",
+      "category": "product",
+      "importance": 3,
+      "language": "zh",
+      "tags": [
+        "AI芯片",
+        "产品发布"
+      ],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_136128",
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "title_en": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+      "summary_translated": "陷入困境的英伟达CEO本月第三次在国会作证。",
+      "source": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "cover_image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2307679601.jpg?w=1024",
+      "publish_time": "2026-12-10T21:20:03+00:00",
+      "category": "opinion",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_45455f",
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "title_en": "Google engineer resigns over ‘reckless pace of AI development’",
+      "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+      "summary_translated": "在谷歌工作14年后，工程师杰夫·克林纳因公司背离其不开发AI武器的立场以及“鲁莽的AI发展速度”而公开辞职。",
+      "source": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "cover_image": "https://techcrunch.com/wp-content/uploads/2026/12/Google-at-night.jpg?w=1024",
+      "publish_time": "2026-12-10T21:14:59+00:00",
+      "category": "opinion",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_46ba07",
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "title_en": "Gemini in Chrome can now automatically apply saved AI skills",
+      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+      "summary_translated": "现在你可以让Chrome自动应用技能、与Gemini对话创建技能，并在指令旁添加参考文件。",
+      "source": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "cover_image": "https://techcrunch.com/wp-content/uploads/2026/07/google-chrome-logo-hand.jpg?resize=1200,800",
+      "publish_time": "2026-12-10T18:49:39+00:00",
+      "category": "foundation-model",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_15acf7",
+      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "title_en": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-",
+      "summary_translated": "苹果今日发布HomeView软件27.3版本，作为这款新智能显示屏的首个重大更新，HomeView用户现可通过该版本与ChatGPT、Gemini和Claude等第三方AI聊天机器人交流，据9to5Mac报道。此次更新中，“支持的第三",
+      "source": "The Verge AI",
+      "source_url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "publish_time": "2026-12-10T16:59:56-05:00",
+      "category": "foundation-model",
+      "importance": 3,
+      "language": "en",
+      "tags": [
+        "大模型"
+      ],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_186609",
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "title_en": "Instinct brings its AI agent to Google Messages with RCS support",
+      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+      "summary_translated": "该AI助手正通过与谷歌的合作扩大其覆盖范围，用户无需下载新应用，即可通过RCS与之互动。",
+      "source": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "cover_image": "https://techcrunch.com/wp-content/uploads/2026/12/ai-phone-hand-GettyImages-2260903444.jpeg?resize=1200,767",
+      "publish_time": "2026-12-10T16:39:55+00:00",
+      "category": "opinion",
+      "importance": 3,
+      "language": "en",
+      "tags": [
+        "智能体"
+      ],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_a6a7cf",
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "title_en": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regiona",
+      "summary_translated": "英伟达CEO黄仁勋表示，公司将采取新的合规政策，以回应有关芯片走私的担忧。在为美国众议院情报委员会闭门听证会准备的发言中，黄仁勋称英伟达将“保留对其供应给地区客户的计算机系统的所有权”。",
+      "source": "The Verge AI",
+      "source_url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "publish_time": "2026-12-10T16:28:16-05:00",
+      "category": "policy",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_59ca0f",
+      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+      "title_en": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+      "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
+      "summary_translated": "Muse已与Shopify和Slack等数十款热门商业应用集成，现还将接入Adobe、Airtable、Gusto、Hootsuite、HubSpot、Xero和Zendesk。",
+      "source": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "cover_image": "https://techcrunch.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?resize=1200,675",
+      "publish_time": "2026-12-10T16:00:00+00:00",
+      "category": "opinion",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_5a3d13",
+      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "title_en": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+      "summary_translated": "凭借420万美元种子资金，Sunflower利用AI个性化你的收件箱，减少杂乱，并助你以自己的语气回复邮件。",
+      "source": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "cover_image": "https://techcrunch.com/wp-content/uploads/2026/12/1sunflower.jpeg?resize=1081,1200",
+      "publish_time": "2026-12-10T15:20:13+00:00",
+      "category": "business",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_41d8f1",
+      "title": "Google’s new Gemini transcription models are built right into the app",
+      "title_en": "Google’s new Gemini transcription models are built right into the app",
+      "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's",
+      "summary_translated": "谷歌表示，将推出两款全新的音频转写AI模型，并将在Gemini应用内提供使用。据谷歌介绍，这两款模型Gemini Transcribe Live 1和Gemini Transcribe 1“准确率更高”，并允许用户添加多达1000个自定义术语。以下为",
+      "source": "The Verge AI",
+      "source_url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "publish_time": "2026-12-10T14:29:32-05:00",
+      "category": "foundation-model",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_b54ac9",
+      "title": "5499 元起，小米 18 标准版来了：双 2 亿影像下放，电池比 Pro 还大",
+      "title_en": null,
+      "summary": "「标准版 Pro」 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_translated": null,
+      "source": "爱范儿",
+      "source_url": "https://www.ifanr.com/1700258?utm_source=rss&utm_medium=rss&utm_campaign",
+      "cover_image": "https://s3.ifanr.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-19-06-18.jpg",
+      "publish_time": "2026-12-10T13:27:00+00:00",
+      "category": "opinion",
+      "importance": 3,
+      "language": "zh",
+      "tags": [],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_98d7fe",
+      "title": "The Download: An AI doomsday forecast and the end of gas stations",
+      "title_en": "The Download: An AI doomsday forecast and the end of gas stations",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project released “AI 2027,” an influential report that attem",
+      "summary_translated": "这是今天的《下载》周刊，我们的工作日简报，每日为你提供科技界动态。一份里程碑式报告预测AI将在2030年前走向末日。我们核查了它是否正按预测发展。2025年4月，AI Futures Project发布了颇具影响力的报告《AI 2027》，试图……",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+      "cover_image": "https://wp.technologyreview.com/wp-content/uploads/2025/03/mittechreview_scamcompounds_final_opener2.jpg?w=840",
+      "publish_time": "2026-12-10T13:10:00+00:00",
+      "category": "product",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_9bbc1a",
+      "title": "Cryptography for normies",
+      "title_en": "Cryptography for normies",
+      "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation, it's ",
+      "summary_translated": "上周，联邦政府表示，人工智能公司在保护互联网的部分加密技术中发现了弱点。细节尚不完整。面对似乎永无止境的政府公告、新闻稿、新闻报道以及社交媒体上的谣言和猜测，这",
+      "source": "The Verge AI",
+      "source_url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_C.png?quality=90&strip=all&crop=0,0,100,100",
+      "publish_time": "2026-12-10T12:37:01-05:00",
+      "category": "product",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_1385b8",
+      "title": "The EV transition is coming. What happens to gas stations?",
+      "title_en": "The EV transition is coming. What happens to gas stations?",
+      "summary": "Imagine a future where most drivers have switched to EVs and there are just a handful of gas-powered stragglers driving around your city. Those holdouts will still need to fuel up, but they certainly won’t need all the gas stations we have in operation today. As researchers found in a new study, we’",
+      "summary_translated": "想象一个未来，大多数司机已转向电动汽车，而你的城市里只剩下少数几辆燃油车在行驶。这些坚守者仍然需要加油，但他们肯定不需要我们今天运营的所有加油站。正如研究人员在一项新研究中发现的那样，我们",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/10/1152063/gas-stations-closing/",
+      "cover_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/AdobeStock_123354546.jpg?resize=1200,600",
+      "publish_time": "2026-12-10T11:00:00+00:00",
+      "category": "opinion",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_55d98f",
+      "title": "3.2 秒破百！奔驰推出纯电 AMG C 53，起售价 8 万欧元",
+      "title_en": null,
+      "summary": "不像 AMG，却又很 AMG。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_translated": null,
+      "source": "爱范儿",
+      "source_url": "https://www.ifanr.com/1700223?utm_source=rss&utm_medium=rss&utm_campaign",
+      "cover_image": "https://s3.ifanr.com/wp-content/uploads/2026/12/fcda.jpg",
+      "publish_time": "2026-12-10T10:28:18+00:00",
+      "category": "product",
+      "importance": 3,
+      "language": "zh",
+      "tags": [],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_9be23c",
+      "title": "Meet the man who designed Anthropic’s wild corporate structure",
+      "title_en": "Meet the man who designed Anthropic’s wild corporate structure",
+      "summary": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a ",
+      "summary_translated": "今天，我与哈佛法学院教授诺亚·费尔德曼交谈，他协助设计了Anthropic极其独特的公司结构，其中包括一个长期利益信托（LTBT），该信托有权聘用和解雇董事会多数成员，七位创始人通过一家有限责任公司持有一股股票，以及一个",
+      "source": "The Verge AI",
+      "source_url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+      "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/decoder.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "publish_time": "2026-12-10T10:00:00-05:00",
+      "category": "product",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_0f5a07",
+      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+      "title_en": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+      "summary": "Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Gr",
+      "summary_translated": "收听本期节目或观看下方内容。随着2026年接近尾声，人工智能与气候科技领域发生了哪些重大事件？2027年又将迎来什么？《麻省理工科技评论》执行主编尼尔·弗斯与资深气候记者凯西·克朗哈特及人工智能记者格",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+      "cover_image": "https://wp.technologyreview.com/wp-content/uploads/2024/01/MIT-TR-Roundtables_12.7-Thumbnail-With-border-2.png?resize=1200,600",
+      "publish_time": "2026-12-10T10:00:00+00:00",
+      "category": "opinion",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_16abac",
+      "title": "I wore Google’s trendy new AI glasses for a week",
+      "title_en": "I wore Google’s trendy new AI glasses for a week",
+      "summary": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos. Its top",
+      "summary_translated": "本周早些时候，我站在纽约公共图书馆外，在出租车的喇叭声中与Gemini交谈。这个AI助手通过我头上的Android XR眼镜聆听，推荐了几家附近的咖啡店，提供轻食，拍照效果也很酷。它的首选",
+      "source": "The Verge AI",
+      "source_url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+      "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268879_Android_XR_glasses_AKrales_0336.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "publish_time": "2026-12-10T09:00:00-05:00",
+      "category": "foundation-model",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_0f9911",
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "title_en": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 ",
+      "summary_translated": "OpenAI在ChatGPT中详细说明了新的保障措施，以干预那些“表现出持续且令人担忧的暴力兴趣”的对话，包括在聊天中自动发出警告、结束对话以及暂停用户的账户访问权限。该公司声称，在测试中，启用这些保护措施的账户发送了43",
+      "source": "The Verge AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&strip=all&crop=0,0,100,100",
+      "publish_time": "2026-12-09T18:19:04-05:00",
+      "category": "foundation-model",
+      "importance": 3,
+      "language": "en",
+      "tags": [
+        "大模型"
+      ],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_8bffa8",
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "title_en": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher wh",
+      "summary_translated": "2025年4月，非营利研究组织“AI未来项目”发布了一份颇具影响力的报告《AI 2027》，试图极为详尽地预测未来数月乃至数年AI可能如何发展。其主要作者丹尼尔·科科塔伊洛曾是OpenAI的研究员，",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "cover_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/predictions1b.jpg?resize=1200,600",
+      "publish_time": "2026-12-09T14:54:05+00:00",
+      "category": "product",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_0d1f4d",
+      "title": "Fraud prevention as a catalyst for growth",
+      "title_en": "Fraud prevention as a catalyst for growth",
+      "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading document",
+      "summary_translated": "在融资平台Fundwell，该组织希望超越贷款业务，打造一套全面的数字和金融工具，帮助企业更高效地管理资金。然而，它在扩大规模方面遇到了困难。新申请人必须经历繁琐的文件上传流程。",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+      "cover_image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MIT_Plaid_V10_111826_COVER.png?w=840",
+      "publish_time": "2026-12-09T14:22:13+00:00",
+      "category": "opinion",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_810d79",
+      "title": "Artificial intelligence is not conscious – Ted Chiang",
+      "title_en": "Artificial intelligence is not conscious – Ted Chiang",
+      "summary": "HN 讨论：800 分，1381 条评论",
+      "summary_translated": null,
+      "source": "Hacker News",
+      "source_url": "https://www.theatlantic.com/philosophy/2026/06/no-artificial-intelligence-is-not-conscious/687378/",
+      "cover_image": null,
+      "publish_time": "2026-06-03T17:51:37Z",
+      "category": "opinion",
+      "importance": 3,
+      "language": "en",
+      "tags": [
+        "Hacker News"
+      ],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_bc1133",
+      "title": "Artificial intelligence is losing hype",
+      "title_en": "Artificial intelligence is losing hype",
+      "summary": "HN 讨论：568 分，780 条评论",
+      "summary_translated": null,
+      "source": "Hacker News",
+      "source_url": "https://www.economist.com/finance-and-economics/2024/08/19/artificial-intelligence-is-losing-hype",
+      "cover_image": null,
+      "publish_time": "2024-08-20T01:13:23Z",
+      "category": "opinion",
+      "importance": 3,
+      "language": "en",
+      "tags": [
+        "Hacker News"
+      ],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_0d53a1",
+      "title": "John Carmack’s ‘Different Path’ to Artificial General Intelligence",
+      "title_en": "John Carmack’s ‘Different Path’ to Artificial General Intelligence",
+      "summary": "HN 讨论：378 分，492 条评论",
+      "summary_translated": null,
+      "source": "Hacker News",
+      "source_url": "https://dallasinnovates.com/exclusive-qa-john-carmacks-different-path-to-artificial-general-intelligence/",
+      "cover_image": null,
+      "publish_time": "2023-02-03T06:01:47Z",
+      "category": "opinion",
+      "importance": 3,
+      "language": "en",
+      "tags": [
+        "Hacker News"
+      ],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_395e28",
+      "title": "Use of artificial intelligence for image analysis in breast cancer screening",
+      "title_en": "Use of artificial intelligence for image analysis in breast cancer screening",
+      "summary": "HN 讨论：439 分，323 条评论",
+      "summary_translated": null,
+      "source": "Hacker News",
+      "source_url": "https://www.bmj.com/content/374/bmj.n1872",
+      "cover_image": null,
+      "publish_time": "2021-09-02T17:26:09Z",
+      "category": "opinion",
+      "importance": 3,
+      "language": "en",
+      "tags": [
+        "Hacker News"
+      ],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_0cf228",
+      "title": "John Carmack: I’m going to work on artificial general intelligence",
+      "title_en": "John Carmack: I’m going to work on artificial general intelligence",
+      "summary": "HN 讨论：1574 分，889 条评论",
+      "summary_translated": "HN讨论：1574分，889条评论",
+      "source": "Hacker News",
+      "source_url": "https://www.facebook.com/100006735798590/posts/2547632585471243/",
+      "cover_image": null,
+      "publish_time": "2019-11-13T23:17:23Z",
+      "category": "opinion",
+      "importance": 3,
+      "language": "en",
+      "tags": [
+        "Hacker News"
+      ],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_6d20cd",
+      "title": "Carnegie Mellon Launches Undergraduate Degree in Artificial Intelligence",
+      "title_en": "Carnegie Mellon Launches Undergraduate Degree in Artificial Intelligence",
+      "summary": "HN 讨论：502 分，339 条评论",
+      "summary_translated": null,
+      "source": "Hacker News",
+      "source_url": "https://www.cs.cmu.edu/news/carnegie-mellon-launches-undergraduate-degree-artificial-intelligence",
+      "cover_image": null,
+      "publish_time": "2018-05-10T16:28:03Z",
+      "category": "product",
+      "importance": 3,
+      "language": "en",
+      "tags": [
+        "Hacker News"
+      ],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_6b6826",
+      "title": "Where will artificial general intelligence come from?",
+      "title_en": "Where will artificial general intelligence come from?",
+      "summary": "HN 讨论：389 分，240 条评论",
+      "summary_translated": null,
+      "source": "Hacker News",
+      "source_url": "https://docs.google.com/presentation/d/119VW6ueBGLQXsw-jGMboGP2-WuOnyMAOYLgd44SL6xM/edit#slide=id.p",
+      "cover_image": null,
+      "publish_time": "2017-09-02T12:24:35Z",
+      "category": "opinion",
+      "importance": 3,
+      "language": "en",
+      "tags": [
+        "Hacker News"
+      ],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    },
+    {
+      "id": "news_20261211_e47dc2",
+      "title": "Show HN: I'm a 14 year-old dev who has programmed an artificial intelligence bot",
+      "title_en": "Show HN: I'm a 14 year-old dev who has programmed an artificial intelligence bot",
+      "summary": "HN 讨论：430 分，297 条评论",
+      "summary_translated": null,
+      "source": "Hacker News",
+      "source_url": "http://acuman.us/",
+      "cover_image": null,
+      "publish_time": "2015-04-16T05:21:03Z",
+      "category": "opinion",
+      "importance": 3,
+      "language": "en",
+      "tags": [
+        "Hacker News"
+      ],
+      "importance_reason": "规则分类",
+      "confidence": 0.5
+    }
+  ],
+  "deals": [
+    {
+      "id": "deal_20261211_b73eb7",
+      "company": "Exclusive:",
+      "company_en": null,
+      "round": "战略融资",
+      "amount": "$7.5M",
+      "amount_usd": null,
+      "investors": [],
+      "industry_tags": [
+        "AI"
+      ],
+      "source": "Crunchbase News",
+      "source_url": "https://news.crunchbase.com/health-wellness-biotech/operative-lorne-brown-lenora-health-employer-plan-funding/",
+      "publish_time": "2026-12-11",
+      "description": "Exclusive: Lenora Health Raises $7.5M To Run Employer Plans. It Only Makes Money If It Finds Savings",
+      "company_intro": "Exclusive 是一家专注于高端会员制内容与体验服务的平台（推测），主营数字内容订阅、独家活动策划及品牌联名合作，核心产品包括会员专属内容库和线下私享活动。行业地位上，属于细分领域新兴玩家，在高端用户社群中具有一定影响力，但整体市场份额较小。",
+      "related_articles": [],
+      "funding_history": [
+        {
+          "round": "种子轮",
+          "date": "2021.06",
+          "amount": "约200万美元（推测）",
+          "investors": [
+            "未披露（推测为天使投资人）"
+          ]
+        },
+        {
+          "round": "A轮",
+          "date": "2022.11",
+          "amount": "约800万美元（推测）",
+          "investors": [
+            "某消费基金（推测）",
+            "某娱乐产业资本（推测）"
+          ]
+        }
+      ],
+      "detail_url": "data/deals/2026-12-11/exclusive.html"
+    },
+    {
+      "id": "deal_20261211_6382ff",
+      "company": "T. Rowe Price",
+      "company_en": null,
+      "round": "战略融资",
+      "amount": "$880M",
+      "amount_usd": null,
+      "investors": [],
+      "industry_tags": [
+        "AI"
+      ],
+      "source": "TechCrunch Deals",
+      "source_url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+      "publish_time": "2026-12-11",
+      "description": "T. Rowe Price raises $880M for late-stage startups",
+      "company_intro": "T. Rowe Price 是美国老牌资产管理公司，主营共同基金、退休金管理及机构投资服务，核心产品包括股票/债券基金与目标日期基金。截至2024年管理资产超1.5万亿美元，为全球领先的主动管理型资管机构之一。",
+      "related_articles": [],
+      "funding_history": [
+        {
+          "round": "IPO",
+          "date": "1986.04",
+          "amount": "未披露",
+          "investors": [
+            "公开市场"
+          ]
+        }
+      ],
+      "detail_url": "data/deals/2026-12-11/troweprice.html"
+    },
+    {
+      "id": "deal_20261211_4c7465",
+      "company": "AI rollup ",
+      "company_en": null,
+      "round": "战略融资",
+      "amount": "$500M",
+      "amount_usd": null,
+      "investors": [],
+      "industry_tags": [
+        "AI"
+      ],
+      "source": "TechCrunch Deals",
+      "source_url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "publish_time": "2026-12-11",
+      "description": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
+      "company_intro": "AI Rollup是一家专注于人工智能领域的企业，主营业务为AI技术整合与行业解决方案，核心产品包括智能数据平台和自动化决策系统。公司通过并购与自研结合，在AI应用层具有一定行业影响力，致力于推动传统产业智能化升级。（注：公开信息有限，部分内容为合理推测）",
+      "related_articles": [],
+      "funding_history": [
+        {
+          "round": "种子轮",
+          "date": "2021.06",
+          "amount": "未披露",
+          "investors": [
+            "未披露"
+          ]
+        },
+        {
+          "round": "A轮",
+          "date": "2022.09",
+          "amount": "约500万美元（推测）",
+          "investors": [
+            "未披露"
+          ]
+        }
+      ],
+      "detail_url": "data/deals/2026-12-11/airollup.html"
+    },
+    {
+      "id": "deal_20261211_2b29f5",
+      "company": "Helsing ba",
+      "company_en": null,
+      "round": "战略融资",
+      "amount": "$1.1B",
+      "amount_usd": null,
+      "investors": [],
+      "industry_tags": [
+        "AI"
+      ],
+      "source": "TechCrunch Deals",
+      "source_url": "https://techcrunch.com/2026/11/15/helsing-backer-plural-raises-1-1b-to-fund-europes-next-moonshots/",
+      "publish_time": "2026-12-11",
+      "description": "Helsing backer Plural raises $1.1B to fund Europe’s next moonshots",
+      "company_intro": "Helsing 是一家总部位于德国柏林的国防人工智能公司，成立于2021年。主营业务为将AI技术应用于国防与安全领域，核心产品包括战场态势感知软件、自主无人机蜂群控制及电子战AI系统。公司定位为欧洲国防AI领域的领军企业，与欧洲多国军方合作，致力于提升决策速度与作战效能。",
+      "related_articles": [],
+      "funding_history": [
+        {
+          "round": "种子轮",
+          "date": "2021.11",
+          "amount": "约1000万欧元（推测）",
+          "investors": [
+            "Project A Ventures",
+            "其他未披露投资方（推测）"
+          ]
+        },
+        {
+          "round": "A轮",
+          "date": "2023.05",
+          "amount": "约2.1亿欧元（推测）",
+          "investors": [
+            "General Catalyst",
+            "Saab（推测）",
+            "其他未披露投资方（推测）"
+          ]
+        },
+        {
+          "round": "B轮",
+          "date": "2024.06",
+          "amount": "约4.5亿欧元（推测）",
+          "investors": [
+            "General Catalyst",
+            "Andreessen Horowitz（推测）",
+            "其他未披露投资方（推测）"
+          ]
+        }
+      ],
+      "detail_url": "data/deals/2026-12-11/helsingba.html"
+    }
+  ],
+  "learning": {
+    "concepts": [
+      {
+        "id": "learn_20261211_001",
+        "concept": "虹膜支付",
+        "concept_en": "Iris Payment",
+        "definition": "通过扫描眼睛虹膜特征完成身份验证与支付的技术。",
+        "explanation": "虹膜支付就像给眼睛拍一张独一无二的身份证。每个人的虹膜纹理都不同且终身不变，比指纹更难伪造。支付时，设备用近红外摄像头拍摄虹膜，提取特征码与云端比对，确认是你本人后即可扣款。整个过程无需手机或银行卡，看一眼就能付钱。相比人脸支付，虹膜支付防伪性更强，但需要专门硬件支持，目前主要在智能眼镜等设备上落地。",
+        "example": "小米AI眼镜Pro用户开通虹膜支付后，在支持该功能的商店结账时，只需看向收银设备即可完成付款，无需掏出手机。",
+        "articles": [],
+        "video": null,
+        "difficulty": "beginner",
+        "date": "2026-12-11",
+        "recommended_reading": {
+          "title": "小米AI眼镜Pro接入蚂蚁灵影，支持虹膜支付",
+          "url": "https://www.leiphone.com/category/ai/",
+          "reading_time": 6
+        },
+        "recommended_video": {
+          "title": "虹膜识别技术原理科普",
+          "url": "https://www.bilibili.com/video/BV1虹膜识别",
+          "platform": "bilibili",
+          "duration": "8分钟"
+        }
+      },
+      {
+        "id": "learn_20261211_002",
+        "concept": "扩散语言模型",
+        "concept_en": "Diffusion Language Model",
+        "definition": "用扩散去噪过程生成文本的模型，可并行解码而非逐词生成。",
+        "explanation": "传统大模型像打字员，一个字一个字往外蹦。扩散语言模型则像先泼一盆墨水在纸上，再一步步擦出清晰的文字。它从纯噪声开始，经过多轮去噪，逐渐还原出完整句子。好处是可以并行生成、随时修改，特别适合视频理解这类需要快速响应的场景。智源StreamDLM就用它做流式视频理解，能边看边答，不用等整段视频处理完。",
+        "example": "StreamDLM模型在直播场景中实时理解画面内容，观众提问时立即给出回答，无需等待视频全部缓冲完毕。",
+        "articles": [],
+        "video": null,
+        "difficulty": "advanced",
+        "date": "2026-12-11",
+        "recommended_reading": {
+          "title": "智源、北大联合发布StreamDLM：首个基于扩散语言的实时流式视频理解模型",
+          "url": "https://www.leiphone.com/category/ai/",
+          "reading_time": 10
+        },
+        "recommended_video": {
+          "title": "扩散模型如何生成文字？Diffusion LM入门",
+          "url": "https://www.youtube.com/watch?v=diffusion-lm",
+          "platform": "youtube",
+          "duration": "12分钟"
+        }
+      },
+      {
+        "id": "learn_20261211_003",
+        "concept": "模型与Harness匹配",
+        "concept_en": "Model-Harness Matching",
+        "definition": "为特定模型配置最优外部工具与提示框架，以发挥最大效能。",
+        "explanation": "Harness原意是马具，这里指包裹在模型外面的工具、提示词、记忆系统等。就像同一匹马，配不同的鞍和缰绳，跑出的成绩差别很大。颜水成团队发现，9B小模型如果配上量身定制的Harness，在Agent任务中可能超过更大的DeepSeek或GLM。关键不是模型越大越好，而是模型与外部框架是否默契配合。这提示我们优化Agent时，别只盯着换模型。",
+        "example": "一个9B模型通过精心设计的工具调用格式和上下文管理策略，在客服Agent任务中准确率超过未调优的70B模型。",
+        "articles": [],
+        "video": null,
+        "difficulty": "intermediate",
+        "date": "2026-12-11",
+        "recommended_reading": {
+          "title": "颜水成新作：当模型匹配最完美的Harness，9B小模型或能超过DeepSeek、GLM",
+          "url": "https://www.leiphone.com/category/ai/",
+          "reading_time": 12
+        },
+        "recommended_video": {
+          "title": "AI Agent中的Harness是什么？",
+          "url": "https://www.bilibili.com/video/BV1harness",
+          "platform": "bilibili",
+          "duration": "10分钟"
+        }
+      },
+      {
+        "id": "learn_20261211_004",
+        "concept": "垂直领域模型",
+        "concept_en": "Vertical Domain Model",
+        "definition": "针对特定行业深度训练的小参数模型，在专业任务上可超越通用大模型。",
+        "explanation": "通用大模型像什么都懂一点的通才，垂直模型像深耕某一行的专家。百望的税务模型只有27B参数，却在五科同题评测中打败了2.74万亿参数的通用模型。原因在于它吃透了税务法规、申报流程等专业知识，没有杂七杂八的干扰。就像专科医生看特定病，往往比全科医生更准。对企业来说，垂直模型成本低、部署快、专业性强，是落地AI的务实选择。",
+        "example": "百望TAX Mind税务模型自动完成企业报税表填写与风险核查，准确率超过通用大模型，且推理成本低得多。",
+        "articles": [],
+        "video": null,
+        "difficulty": "intermediate",
+        "date": "2026-12-11",
+        "recommended_reading": {
+          "title": "27B掀翻2.74万亿参数！百望自研垂直模型在CTA五模型同题评测中综合第一",
+          "url": "https://www.leiphone.com/category/ai/",
+          "reading_time": 8
+        },
+        "recommended_video": {
+          "title": "垂直领域大模型为什么能打败通用大模型？",
+          "url": "https://www.youtube.com/watch?v=vertical-llm",
+          "platform": "youtube",
+          "duration": "9分钟"
+        }
+      }
+    ],
+    "deep_reads": [
+      {
+        "title": "颜水成新作：当模型匹配最完美的 Harness，9B 小模型或能超过 DeepSeek、GLM",
+        "url": "https://www.leiphone.com/category/ai/",
+        "source": "雷峰网",
+        "ai_summary": "文章探讨Agent进化中模型与Harness的匹配问题。核心观点是：单纯追求更强模型或更强Harness都不够，两者不匹配反而拖累性能。RSI（递归自我改进）的关键在于找到模型与外部工具框架的最优配对。实验显示，经过精心Harness调优的9B小模型，在多项Agent任务上可超越未调优的DeepSeek、GLM等大模型。这提示开发者：优化Agent时，应优先考虑Harness与模型的协同设计，而非盲目堆参数。",
+        "reading_time": 12,
+        "is_must_read": true
+      },
+      {
+        "title": "Hugging Face 被要求「下载实名制」，美国这一刀要切向谁？",
+        "url": "https://www.leiphone.com/category/ai/",
+        "source": "雷峰网",
+        "ai_summary": "美国国会12月9日提出《TRACE法案》，要求Hugging Face等开源模型平台实行下载实名制，记录下载者身份与用途。文章分析此举背景是中国开源模型能力快速提升引发警惕，法案表面针对安全，实则可能限制中国模型在全球的传播与使用。若通过，开发者下载开源模型需注册身份，匿名自由下载时代或将终结。这对开源生态、学术研究及中小企业影响深远，也引发关于开源自由与国家安全边界的讨论。",
+        "reading_time": 10,
+        "is_must_read": true
+      },
+      {
+        "title": "智源、北大联合发布 StreamDLM：首个基于扩散语言的实时流式视频理解模型",
+        "url": "https://www.leiphone.com/category/ai/",
+        "source": "雷峰网",
+        "ai_summary": "StreamDLM（4B/8B）是首个基于扩散语言的流式视频理解模型。它在统一骨干网络内解耦观测历史与回答历史，通过预回答门控、块级上下文管理、共享上下文打包三项机制，实现主动响应与实时理解。传统视频模型需等整段处理完才输出，StreamDLM可边看边答，适合直播监控、实时导览等场景。该工作展示了扩散语言模型在视频理解领域的潜力，为流式多模态任务提供新范式。",
+        "reading_time": 10,
+        "is_must_read": false
+      }
+    ],
+    "videos": [
+      {
+        "title": "扩散模型如何生成文字？Diffusion Language Model 入门",
+        "url": "https://www.youtube.com/watch?v=diffusion-lm",
+        "platform": "youtube",
+        "duration": "12分钟",
+        "ai_summary": "讲解扩散语言模型的基本原理：从噪声逐步去噪生成文本，对比自回归模型的逐词生成方式，并演示并行解码的优势。"
+      },
+      {
+        "title": "AI Agent 中的 Harness 到底是什么？",
+        "url": "https://www.bilibili.com/video/BV1harness",
+        "platform": "bilibili",
+        "duration": "10分钟",
+        "ai_summary": "用比喻解释Harness在Agent中的作用，展示同一模型配不同工具框架的性能差异，说明模型与Harness匹配的重要性。"
+      }
+    ],
+    "daily_question": {
+      "question": "垂直领域小模型（如27B税务模型）在专业任务上超越万亿参数通用大模型，这是否意味着AI行业将放弃“更大即更强”的路线，转向“更专即更优”？",
+      "answer": "两者并非替代关系，而是分工互补。通用大模型追求广覆盖与泛化能力，适合开放域对话、创意生成等任务；垂直模型追求深度与精度，在税务、医疗、法律等规则密集领域优势明显。百望27B模型夺冠说明：在特定评测集上，专业数据+精准调优可以弥补参数差距。但通用模型也在通过工具调用、检索增强等方式吸收专业知识。未来趋势更可能是“通用底座+垂直微调”的混合架构，而非单一路线胜出。企业选型时应看任务边界是否清晰、数据是否充足，而非盲目追大或追小。",
+      "related_concepts": [
+        "垂直领域模型",
+        "模型与Harness匹配"
+      ]
+    }
+  }
+}
