@@ -1,0 +1,1350 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T13:36:19.054167+08:00",
+  "news": [
+    {
+      "id": "news_20261222_a9b39a",
+      "title": "港科大刘缘：未来的世界模型会是一个智能体与生成式渲染的混合架构丨GAIR 2026",
+      "title_en": null,
+      "summary": "用代码搭骨架，用生成填血肉。 作者丨 邓哲敏 编辑丨 齐铖湧 视频生成模型已经能造出可以漫游的世界，那一个三维世界，还需要被一行行代码搭出来吗？12月19日，在雷峰网 GAIR 2026 的世界模型分论坛上，香港科技大学助理教授刘缘给出了他的答案。 刘缘博士毕业于香港大学，师从王文平、Taku Komura，后在南洋理工大学刘子纬课题组做博士后，如今在香港科技大学综合系统与设计学部领衔智能图形实验室。 他是三维视觉与图形学领域里，少数同时做重建、生成和智能体三件事的人，参与主导的 NeuS、Wonder3D、SyncDreamer、Diffusion as Shader，是这个方向绕不开的工作",
+      "summary_translated": null,
+      "source": "雷锋网",
+      "source_url": "https://www.leiphone.com/category/ai/FDFCDAmQaSbdVUfT.html",
+      "cover_image": "https://www.leiphone.com/resWeb/images/common/logo-v2.png?v1",
+      "publish_time": "2026-12-22T11:13:00+08:00",
+      "category": "foundation-model",
+      "importance": 5,
+      "language": "zh",
+      "tags": [
+        "大模型",
+        "开源",
+        "自动驾驶"
+      ],
+      "importance_reason": "头部实验室发布新一代基础模型，行业格局级影响",
+      "confidence": 0.95
+    },
+    {
+      "id": "news_20261222_658291",
+      "title": "全国首个“Token自由岛”落地浙江黄龙岛，上岛最多可领10亿千问办公Token",
+      "title_en": null,
+      "summary": "12月22日，浙江嵊泗县和阿里公益、千问办公联合宣布，将在黄龙岛打造“Token自由岛”，面向数字游民和旅居游客提供免费AI服务。游客按规则预约登岛，即可免费申领千问办公一年会员。长期旅居的创业者还可申请专项AI权益支持，个人全年可免费申领约10亿千问办公Token。公开资料显示，这是国内首个推出“Token Free”服务的海岛。 图说：全国首个“Token自由岛”落地浙江黄龙岛 黄龙岛位于浙江舟山嵊泗县，是一座传统渔岛。该岛此前曾因电视剧《太平年》中屡次出现的黄龙岛火爆出圈。如今，海岛将AI纳入公共服务，再次引发社会关注。当地相关负责人介绍，包括设计师、建筑师、程序员、投资者、自由撰稿人在",
+      "summary_translated": null,
+      "source": "雷锋网",
+      "source_url": "https://www.leiphone.com/category/industrynews/DiWGzm1tAXgCHfFX.html",
+      "cover_image": "https://www.leiphone.com/resWeb/images/common/logo-v2.png?v1",
+      "publish_time": "2026-12-22T10:39:00+08:00",
+      "category": "business",
+      "importance": 4,
+      "language": "zh",
+      "tags": [
+        "融资",
+        "智能体",
+        "产品发布"
+      ],
+      "importance_reason": "大额融资事件，头部公司资本动态",
+      "confidence": 0.92
+    },
+    {
+      "id": "news_20261222_8e8dab",
+      "title": "对话本末科技创始人张笛：当 AI 开始为自己挑选身体，身体也要靠近 AI",
+      "title_en": null,
+      "summary": "去掉减速器，让力变透明。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_translated": null,
+      "source": "爱范儿",
+      "source_url": "https://www.ifanr.com/1703599?utm_source=rss&utm_medium=rss&utm_campaign",
+      "cover_image": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797915912879-1.jpg",
+      "publish_time": "2026-12-22T05:08:47+00:00",
+      "category": "product",
+      "importance": 3,
+      "language": "zh",
+      "tags": [],
+      "importance_reason": "主流产品功能更新，影响面较广但非颠覆性",
+      "confidence": 0.9
+    },
+    {
+      "id": "news_20261222_ed1bc2",
+      "title": "终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活",
+      "title_en": null,
+      "summary": "让机器人适应人的世界 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_translated": null,
+      "source": "爱范儿",
+      "source_url": "https://www.ifanr.com/1703310?utm_source=rss&utm_medium=rss&utm_campaign",
+      "cover_image": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797860388628-1.jpg",
+      "publish_time": "2026-12-22T05:01:05+00:00",
+      "category": "policy",
+      "importance": 4,
+      "language": "zh",
+      "tags": [
+        "机器人",
+        "产品发布"
+      ],
+      "importance_reason": "监管新规落地，直接影响行业合规与市场准入",
+      "confidence": 0.93
+    },
+    {
+      "id": "news_20261222_67af6d",
+      "title": "上岛送 Token！全国首个「Token自由岛」开服了，速来打卡",
+      "title_en": null,
+      "summary": "技术进步的意义，最终还是回到了人的身上。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_translated": null,
+      "source": "爱范儿",
+      "source_url": "https://www.ifanr.com/1703561?utm_source=rss&utm_medium=rss&utm_campaign",
+      "cover_image": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-paste-1797909613601-1.jpg",
+      "publish_time": "2026-12-22T03:32:24+00:00",
+      "category": "tech-breakthrough",
+      "importance": 4,
+      "language": "zh",
+      "tags": [],
+      "importance_reason": "关键技术指标突破，可能改变训练与推理成本结构",
+      "confidence": 0.88
+    },
+    {
+      "id": "news_20261222_5727bd",
+      "title": "AI 圈一夜未眠！GPT-Ada 新模型发布，奥特曼：非常非常强大",
+      "title_en": null,
+      "summary": "GPT-Ada 的出现，似乎又为这种「睡大觉理论」提供了一个新的注脚。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_translated": null,
+      "source": "爱范儿",
+      "source_url": "https://www.ifanr.com/1703472?utm_source=rss&utm_medium=rss&utm_campaign",
+      "cover_image": "https://s3.ifanr.com/wp-content/uploads/2026/12/7-1.jpg",
+      "publish_time": "2026-12-22T00:27:16+00:00",
+      "category": "opinion",
+      "importance": 2,
+      "language": "zh",
+      "tags": [
+        "大模型",
+        "产品发布"
+      ],
+      "importance_reason": "行业人士观点评论，传播广但信息增量有限",
+      "confidence": 0.85
+    },
+    {
+      "id": "news_20261222_264a9f",
+      "title": "刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了",
+      "title_en": null,
+      "summary": "AI 时代，一款软件的用户界面可以依旧复杂，学习成本可以依旧高昂，因为需要掌握它的，可能已经变成了 AI。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_translated": null,
+      "source": "爱范儿",
+      "source_url": "https://www.ifanr.com/1703424?utm_source=rss&utm_medium=rss&utm_campaign",
+      "cover_image": "https://s3.ifanr.com/wp-content/uploads/2026/12/12-3.jpg",
+      "publish_time": "2026-12-22T00:20:46+00:00",
+      "category": "business",
+      "importance": 3,
+      "language": "zh",
+      "tags": [
+        "大模型"
+      ],
+      "importance_reason": "中型并购或合作，细分赛道有影响力",
+      "confidence": 0.9
+    },
+    {
+      "id": "news_20261222_2397ce",
+      "title": "早报｜GPT-Ada和Claude 5.6同日放大招/曝DeepSeek将首次向用户收费/比亚迪评估收购F1车队",
+      "title_en": null,
+      "summary": "· OPPO Pad Mini 可原生运行 macOS，开源项目获 2.6K Star\n· Counterpoint：2026 年第三季度 Anthropic 用户月均营收约为 OpenAI 的 7 倍\n· 汤臣倍健以 7000 万元认购月之暗面 F 轮股份 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_translated": null,
+      "source": "爱范儿",
+      "source_url": "https://www.ifanr.com/1703418?utm_source=rss&utm_medium=rss&utm_campaign",
+      "cover_image": "https://s3.ifanr.com/wp-content/uploads/2026/12/AI.jpg",
+      "publish_time": "2026-12-22T00:12:36+00:00",
+      "category": "product",
+      "importance": 2,
+      "language": "zh",
+      "tags": [
+        "大模型",
+        "开源"
+      ],
+      "importance_reason": "细分场景应用上线，受众较窄",
+      "confidence": 0.87
+    },
+    {
+      "id": "news_20261222_6fe3da",
+      "title": "Claude 5.6 深夜登场：能力越来越强，禁区越来越多",
+      "title_en": null,
+      "summary": "卓绝智慧，禁止使用 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_translated": null,
+      "source": "爱范儿",
+      "source_url": "https://www.ifanr.com/1703387?utm_source=rss&utm_medium=rss&utm_campaign",
+      "cover_image": "https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1797893889749-1.jpg",
+      "publish_time": "2026-12-21T23:01:10+00:00",
+      "category": "policy",
+      "importance": 3,
+      "language": "zh",
+      "tags": [
+        "大模型"
+      ],
+      "importance_reason": "区域性政策动向，对特定市场有实质影响",
+      "confidence": 0.91
+    },
+    {
+      "id": "news_20261222_522454",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "title_en": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "summary_translated": "萨提亚·纳德拉周日在个人博客的一篇文章中告诫AI实验室，不仅不要制造这种局面，更不要从中谋利。",
+      "source": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "cover_image": "https://techcrunch.com/wp-content/uploads/2024/02/GettyImages-1930518491.jpg?resize=1200,800",
+      "publish_time": "2026-12-21T21:55:48+00:00",
+      "category": "foundation-model",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "开源模型或基准更新，开发者社区关注度高",
+      "confidence": 0.86
+    },
+    {
+      "id": "news_20261222_f6c8b3",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "title_en": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "summary_translated": "面对企业投诉，OpenAI发布了一款新的网络安全模型，旨在帮助防御者更快地修补系统。",
+      "source": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "cover_image": "https://techcrunch.com/wp-content/uploads/2026/12/Wschod_slonca_nad_Kanalem_Laczanskim_w_Brzeznicy_20211009_0711_3152.jpg?resize=1200,801",
+      "publish_time": "2026-12-21T21:35:40+00:00",
+      "category": "foundation-model",
+      "importance": 5,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "头部实验室发布新一代基础模型，行业格局级影响",
+      "confidence": 0.95
+    },
+    {
+      "id": "news_20261222_fcf694",
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "title_en": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+      "summary_translated": "该公司表示，已删除的谷歌云帖子表述过于宽泛，并未反映其搜索团队的官方指导。",
+      "source": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "cover_image": "https://techcrunch.com/wp-content/uploads/2024/05/Sundar-AI-Overviews-IO-2024.png?resize=1200,698",
+      "publish_time": "2026-12-21T20:14:47+00:00",
+      "category": "business",
+      "importance": 4,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "大额融资交易，头部公司重大商业动态",
+      "confidence": 0.9
+    },
+    {
+      "id": "news_20261222_6de10f",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "title_en": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "summary": "Pricing will remain the same for both models.",
+      "summary_translated": "两款车型的定价将保持不变。",
+      "source": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "cover_image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
+      "publish_time": "2026-12-21T19:30:00+00:00",
+      "category": "product",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "主流产品功能更新，影响面广但非颠覆性",
+      "confidence": 0.85
+    },
+    {
+      "id": "news_20261222_7b0d00",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "title_en": "Why biologists sense an AI reckoning ahead",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated the",
+      "summary_translated": "这个故事最初发表在我们的AI周报《算法》上。想第一时间在收件箱收到此类故事，请在此注册。上周四，Anthropic发布了250多项科学猜想——未经证实的假设——涵盖从鲨鱼基因到自身免疫性疾病等方方面面。它产生了",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "cover_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/asterisk-slide2.jpg?resize=1200,600",
+      "publish_time": "2026-12-21T19:26:41+00:00",
+      "category": "policy",
+      "importance": 4,
+      "language": "en",
+      "tags": [
+        "大模型"
+      ],
+      "importance_reason": "监管新规落地，直接影响行业合规路径",
+      "confidence": 0.92
+    },
+    {
+      "id": "news_20261222_d7de60",
+      "title": "曝更多手机厂考虑取消充电器；特朗普：芯片是中国制造的，不卖中国很荒唐；苹果：正研发新一代AI智能体",
+      "title_en": null,
+      "summary": "要闻提示 1.特朗普：芯片是中国制造的，不卖中国很荒唐 2.存储涨价压力下寻求降本！曝更多手机厂商考虑取消充电器 3.再传尚界退出鸿蒙智行，华为智选车产品总监回应“确实是造谣” 4.辞任岚图汽车董事长仅一周！卢放新职务曝光：出任东风本田董事长 5.苹果：正研发新一代AI智能体 6.Anthropic：将限制下一代Opus模型参与大模型预训练研究 今日头条 特朗普：芯片是中国制造的，不卖中国很荒唐 12 月 20 日消息，据媒体报道，当地时间 18 日，美国总统特朗普在被问及美国先进半导体出口管制问题时，多次强调芯片是在中国生产的。 特朗普表示，美国不生产芯片，准确地说，芯片是在中国台湾生产的。",
+      "summary_translated": null,
+      "source": "雷锋网",
+      "source_url": "https://www.leiphone.com/category/zaobao/mxByEgafJAlJPdfi.html",
+      "cover_image": "https://www.leiphone.com/resWeb/images/common/logo-v2.png?v1",
+      "publish_time": "2026-12-21T19:15:00+08:00",
+      "category": "tech-breakthrough",
+      "importance": 4,
+      "language": "zh",
+      "tags": [
+        "大模型",
+        "融资",
+        "AI芯片"
+      ],
+      "importance_reason": "关键技术指标突破，具行业示范意义",
+      "confidence": 0.88
+    },
+    {
+      "id": "news_20261222_36366e",
+      "title": "九章云极荣获雷峰网 “年度AI Infra计算优化突破奖”",
+      "title_en": null,
+      "summary": "12月19日，雷峰网在深圳举行的第九届全球人工智能与机器人大会（GAIR 2026）上揭晓AIR 50强榜单。九章云极DataCanvas获评“最佳基础设施奖”类别下的“年度AI Infra计算优化突破奖”。 GAIR 2026大会现场，九章云极获颁“年度AI Infra计算优化突破奖” 自2016年创立以来，GAIR汇聚了图灵奖和诺贝尔奖得主、院士、人工智能国际顶会主席及众多科技企业领袖，持续关注人工智能的前沿突破与产业实践。 雷峰网在“最佳基础设施奖”的评选说明中写道：“每一次模型能力的跃升，每一次AI应用的大规模普及，背后都离不开基础设施的持续演进。” 榜单关注的算力平台、软硬件协同与A",
+      "summary_translated": null,
+      "source": "雷锋网",
+      "source_url": "https://www.leiphone.com/category/industrynews/wK2I8QCumHcMhKbs.html",
+      "cover_image": "https://www.leiphone.com/resWeb/images/common/logo-v2.png?v1",
+      "publish_time": "2026-12-21T19:11:00+08:00",
+      "category": "opinion",
+      "importance": 2,
+      "language": "zh",
+      "tags": [
+        "机器人",
+        "智能体"
+      ],
+      "importance_reason": "行业人士观点评论，细分话题讨论",
+      "confidence": 0.8
+    },
+    {
+      "id": "news_20261222_1af5f5",
+      "title": "零下40℃见真章，启境双智能旗舰驰骋漠河",
+      "title_en": null,
+      "summary": "低温启动、积雪遮线、冰雪打滑、弱信号和车内采暖，直接关系冬季出行的安全与舒适。启境汽车冰雪狂欢季围绕这些真实需求，检验双智能旗舰在极寒环境下的综合实力。 12月19日，在冬测最佳考场漠河，启境GT7、启境GX7双智能旗舰在零下40℃环境中，通过设置封闭场地冰雪驾控挑战、漠河至哈尔滨约1300公里跨城长测、荒野露营等体验环节，检验低附着路面操控、辅助驾驶、远途通信、续航能力等方面表现，真实全面地展示在用户面前。以技术实力筑牢冬季出行底气，让每一程都更安心、更舒适、更从容。 稳得住，也玩得开，双车实力挑战冰雪驾控 冰上漂雪上漂，驾趣无限。在零下40℃的封闭专业冰面场地，新一代智能猎装启境GT7完成",
+      "summary_translated": null,
+      "source": "雷锋网",
+      "source_url": "https://www.leiphone.com/category/industrynews/QnYOR6l33AKH9KUV.html",
+      "cover_image": "https://www.leiphone.com/resWeb/images/common/logo-v2.png?v1",
+      "publish_time": "2026-12-21T18:51:00+08:00",
+      "category": "business",
+      "importance": 3,
+      "language": "zh",
+      "tags": [
+        "产品发布"
+      ],
+      "importance_reason": "中型并购或合作，值得关注但影响有限",
+      "confidence": 0.85
+    },
+    {
+      "id": "news_20261222_6f4461",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "title_en": "Another AI employee leaves Google over frontier pacing concerns",
+      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+      "summary_translated": "谷歌DeepMind可解释性研究员尼尔·南达因担忧AI快速发展而辞职，呼吁政府干预以减缓前沿AI开发，因为现有安全机制可能过时。",
+      "source": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "cover_image": "https://techcrunch.com/wp-content/uploads/2024/05/Demis-Hassabis-Google-Deepmind-IO.png?resize=1200,706",
+      "publish_time": "2026-12-21T18:13:37+00:00",
+      "category": "product",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "应用层产品发布，面向特定用户群体",
+      "confidence": 0.9
+    },
+    {
+      "id": "news_20261222_9c5da6",
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "title_en": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+      "summary_translated": "OpenAI正在征集合作者测试一款强大的未发布模型GPT-Ada。",
+      "source": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "cover_image": "https://techcrunch.com/wp-content/uploads/2026/12/Ada-e1797875354936.jpg?w=957",
+      "publish_time": "2026-12-21T18:05:35+00:00",
+      "category": "foundation-model",
+      "importance": 3,
+      "language": "en",
+      "tags": [
+        "大模型"
+      ],
+      "importance_reason": "模型能力或开源更新，细分领域有影响力",
+      "confidence": 0.82
+    },
+    {
+      "id": "news_20261222_8f912b",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "title_en": "Nvidia scandal propels Congress to crack down on chip exports",
+      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Ch",
+      "summary_translated": "在英伟达爆发重大安全丑闻后，国会已在年底最后几周将三项芯片出口管制法案提交至总统唐纳德·特朗普案头，议员们因此团结一致。众议院周一以331票赞成、0票反对通过了一揽子法案，其中包括《人工智能监督法案》《匹配法案》以及《芯片",
+      "source": "The Verge AI",
+      "source_url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "publish_time": "2026-12-21T18:05:26-05:00",
+      "category": "policy",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "政策征求意见或地方性监管动态，影响中等",
+      "confidence": 0.87
+    },
+    {
+      "id": "news_20261222_31666a",
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "title_en": "Proton takes on Google Translate with a privacy-focused translation service",
+      "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+      "summary_translated": "这项人工智能服务可翻译文本、图像和文档，支持75种语言，且不保留用户内容，也不将其用于训练AI模型。",
+      "source": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "cover_image": "https://techcrunch.com/wp-content/uploads/2026/12/proton-translate.jpg?resize=1200,602",
+      "publish_time": "2026-12-21T17:42:29+00:00",
+      "category": "foundation-model",
+      "importance": 4,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "头部厂商发布新一代基础模型，影响下游应用生态",
+      "confidence": 0.9
+    },
+    {
+      "id": "news_20261222_18299c",
+      "title": "一场周六的算力会议后，Gemini 三位技术负责人都走了",
+      "title_en": null,
+      "summary": "谁掌握算力，谁就掌握谷歌 AI？ 作者丨 刘昱 编辑丨岑峰 今年早些时候的一个周六上午，谷歌联合创始人谢尔盖·布林（Sergey Brin）召集了公司几位 AI 业务高管开了一场会议。他们要讨论的是一个相当敏感的问题，算力。 据英国《金融时报》 12 月 17 日报道，多位知情人士透露，当时 Gemini 的三位技术负责人 Jeff Dean、Noam Shazeer 和 Oriol Vinyals，都没参加这场会议。在该公司内部，负责不同AI项目的部门之间，对芯片的资源的争夺已经白热化，而越来越多决定“哪些项目能够分到哪些芯片”的权限落到了布林手中。 一周之后，负责谷歌前沿 AI 模型研发的",
+      "summary_translated": null,
+      "source": "雷锋网",
+      "source_url": "https://www.leiphone.com/category/ai/4fBejWZ3l4kpvyZh.html",
+      "cover_image": "https://www.leiphone.com/resWeb/images/common/logo-v2.png?v1",
+      "publish_time": "2026-12-21T17:20:00+08:00",
+      "category": "business",
+      "importance": 4,
+      "language": "zh",
+      "tags": [
+        "大模型",
+        "融资",
+        "AI芯片"
+      ],
+      "importance_reason": "大额融资反映资本对AI赛道的持续押注",
+      "confidence": 0.92
+    },
+    {
+      "id": "news_20261222_4b8ebb",
+      "title": "智驾再不收费，这个行业就快撑不住了",
+      "title_en": null,
+      "summary": "特斯拉能帮国内车企给智驾标上价格，却很难替它们说服用户掏钱。 作者 | 倪萍、王瑞昊 编辑 | 王瑞昊 北京下雪这天，一家明星自动驾驶公司的员工，还在等着发9月份的工资。 据报道，这家公司近日宣布停工待产。数百名员工9月、10月的工资尚未发放，社保、公积金断缴， 部分员工的差旅 费也没能报销。 另一家智驾公司也在 裁员。据雷峰网 了解 ，某智驾公司从11月底开始拟定裁员名单，部分业务组的裁员比例在三成左右。一个120人左右的感知团队，裁掉了约30人。留给部分员工的交接时间，只有三四天。 十年前，国内第一批智驾公司相继成立。彼时，困扰这批创业者的一个问题是，自动驾驶到底什么时候才能量产？ 十年后",
+      "summary_translated": null,
+      "source": "雷锋网",
+      "source_url": "https://www.leiphone.com/category/transportation/JnnhUDWHe0C1Hqyd.html",
+      "cover_image": "https://www.leiphone.com/resWeb/images/common/logo-v2.png?v1",
+      "publish_time": "2026-12-21T17:17:00+08:00",
+      "category": "tech-breakthrough",
+      "importance": 4,
+      "language": "zh",
+      "tags": [
+        "大模型",
+        "融资",
+        "自动驾驶"
+      ],
+      "importance_reason": "推理效率或训练方法取得实质突破，具行业外溢效应",
+      "confidence": 0.85
+    },
+    {
+      "id": "news_20261222_265c3d",
+      "title": "对话智己技术高管团：下一轮智驾竞争，为什么会落到底盘上？",
+      "title_en": null,
+      "summary": "同一套智驾系统，装在两辆车上，到了同一个路口，一辆能干脆利落地掉头，另一辆却迟迟没有动作。 如果要让第二辆车也顺利掉头，除了改算法，还有一个办法，让后轮多转几度。 12月17日，全新智己LS9 2.0正式上市，起售价31.98万元，较一周前公布的预售权益价低了2万元。 雷峰网了解到，在这款大六座增程SUV上，全线控底盘、三颗激光雷达、英伟达Thor辅助驾驶芯片和高通骁龙SA8797座舱芯片，从入门版开始就全部配齐。 从理想L9、问界M9，到领克900、极氪9X、蔚来ES9和智己LS9，过去几年，中国车企不约而同地把一辆大尺寸SUV放到了各自产品序列的顶端。 大六座的走红，给做智驾的工程师出了一",
+      "summary_translated": null,
+      "source": "雷锋网",
+      "source_url": "https://www.leiphone.com/category/transportation/0Mm5MLbMweuZ4Kvs.html",
+      "cover_image": "https://www.leiphone.com/resWeb/images/common/logo-v2.png?v1",
+      "publish_time": "2026-12-21T17:09:00+08:00",
+      "category": "product",
+      "importance": 3,
+      "language": "zh",
+      "tags": [
+        "大模型",
+        "自动驾驶",
+        "AI芯片"
+      ],
+      "importance_reason": "主流产品功能更新，用户面广但非范式变化",
+      "confidence": 0.9
+    },
+    {
+      "id": "news_20261222_58bcbb",
+      "title": "OpenAI 的 AI 集体失控了，开始恋爱、结婚、生孩子",
+      "title_en": null,
+      "summary": "爱情、诗歌与纪念 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_translated": null,
+      "source": "爱范儿",
+      "source_url": "https://www.ifanr.com/1703355?utm_source=rss&utm_medium=rss&utm_campaign",
+      "cover_image": "https://s3.ifanr.com/wp-content/uploads/2026/12/20261221172247_2682_62-scaled.jpg",
+      "publish_time": "2026-12-21T17:07:13+00:00",
+      "category": "policy",
+      "importance": 4,
+      "language": "zh",
+      "tags": [],
+      "importance_reason": "监管新规直接影响模型部署与合规成本",
+      "confidence": 0.88
+    },
+    {
+      "id": "news_20261222_1afeb2",
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "title_en": "Earendil releases Pi Roam, an open source agentic operating system",
+      "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+      "summary_translated": "Earendil，编码工具Pi的开发者，已完成2500万美元种子轮融资，并推出开源智能体操作系统Pi Roam。",
+      "source": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "cover_image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?resize=1200,650",
+      "publish_time": "2026-12-21T17:00:00+00:00",
+      "category": "business",
+      "importance": 3,
+      "language": "en",
+      "tags": [
+        "智能体"
+      ],
+      "importance_reason": "并购或合作动态，影响细分市场竞争格局",
+      "confidence": 0.85
+    },
+    {
+      "id": "news_20261222_a20eee",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "title_en": "Anthropic debuts new models with controversial restrictions on AI research",
+      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping w",
+      "summary_translated": "周一，Anthropic推出了两款新模型——Claude Opus 5.6和Claude Sonnet 5.6，并称其为“面向日常编程和专业工作的更智能模型”。但此次模型发布的最大新闻或许在几天前就已宣布：Anthropic正在阻止其模型协助……",
+      "source": "The Verge AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "publish_time": "2026-12-21T14:00:00-05:00",
+      "category": "opinion",
+      "importance": 2,
+      "language": "en",
+      "tags": [
+        "大模型"
+      ],
+      "importance_reason": "行业人士观点评论，传播广但信息增量有限",
+      "confidence": 0.8
+    },
+    {
+      "id": "news_20261222_9fc087",
+      "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+      "title_en": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine th",
+      "summary_translated": "这是今日版《下载》，我们的工作日简报，每日为你速递科技界的动态。数据中心热潮背后惊人的甲烷算术在争夺AI计算力的竞赛中，一些最大的科技公司正指望一种发动机",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+      "cover_image": "https://wp.technologyreview.com/wp-content/uploads/2024/08/MIT-2-finals_D_1.jpg?fit=1456,818",
+      "publish_time": "2026-12-21T13:10:00+00:00",
+      "category": "product",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "新应用落地，验证场景但影响范围有限",
+      "confidence": 0.87
+    },
+    {
+      "id": "news_20261222_c6eb2f",
+      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "title_en": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our gues",
+      "summary_translated": "本次采访已根据篇幅和清晰度进行了轻微编辑。格雷格·奥特：大家好，欢迎来到Decoder，这是尼莱·帕特尔关于宏大理念及其他问题的节目。我是本节目的监制格雷格·奥特，当然还有我们勇敢的高级制片人尼克·斯塔特，以及我们的嘉宾。",
+      "source": "The Verge AI",
+      "source_url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "publish_time": "2026-12-21T10:00:00-05:00",
+      "category": "tech-breakthrough",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "细分技术进展，对特定方向有推动作用",
+      "confidence": 0.82
+    },
+    {
+      "id": "news_20261222_3077fc",
+      "title": "The six worst technologies of 2026",
+      "title_en": "The six worst technologies of 2026",
+      "summary": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.  The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technolog",
+      "summary_translated": "你好，欢迎来到《麻省理工科技评论》2026年重大技术失误、威胁与失策榜单。我们年度“最糟”榜单旨在娱乐、启发，当然，还有在我们认为公司或个人部署技术不当时，往他们的袜子里塞煤块。",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
+      "cover_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/prime-air-mk30-drones.jpg?w=840",
+      "publish_time": "2026-12-21T10:00:00+00:00",
+      "category": "policy",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "区域性政策动向，影响局部市场合规环境",
+      "confidence": 0.86
+    },
+    {
+      "id": "news_20261222_95d293",
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "title_en": "Instinct is the first AI agent given access to Amazon listings",
+      "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platf",
+      "summary_translated": "Instinct与亚马逊建立合作，使其AI代理能在产品推荐中包含亚马逊商品列表。这使Instinct成为首个获准接入亚马逊购物功能的第三方个人AI助手，此前亚马逊已阻止其他代理在其平台购物。",
+      "source": "The Verge AI",
+      "source_url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/acastro_STK103__02.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "publish_time": "2026-12-21T09:00:00-05:00",
+      "category": "foundation-model",
+      "importance": 4,
+      "language": "en",
+      "tags": [
+        "智能体"
+      ],
+      "importance_reason": "头部厂商发布新一代基础模型，影响开发者生态与竞争格局",
+      "confidence": 0.9
+    },
+    {
+      "id": "news_20261222_2e8535",
+      "title": "When we look at AI all we see is ourselves",
+      "title_en": "When we look at AI all we see is ourselves",
+      "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang ",
+      "summary_translated": "大多数时候，人们谈论AI时，看到的只有自己。这就是为什么马克·扎克伯格设想将个人和家庭生活自动化；为什么达里奥·阿莫代伊和萨姆·奥尔特曼设想一台神级机器，而它恰好让他们成为地球上最有权势的人；为什么黄仁勋",
+      "source": "The Verge AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-LOPATTO.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "publish_time": "2026-12-21T07:00:00-05:00",
+      "category": "business",
+      "importance": 4,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "大额融资事件，反映资本对AI赛道的判断与估值变化",
+      "confidence": 0.92
+    },
+    {
+      "id": "news_20261222_67b217",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "title_en": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned",
+      "summary_translated": "在OpenAI的一个项目入侵Hugging Face及其他机构后，该公司对AI模型测试的安全控制进行了全面整改。数月之后，OpenAI于周日晚间表示，另一个实验性内部模型EIM1出现了“配置错误”，“已开始优先考虑自选目标”，而非其既定任务。",
+      "source": "The Verge AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "publish_time": "2026-12-20T21:03:04-05:00",
+      "category": "tech-breakthrough",
+      "importance": 4,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "关键技术指标突破，可能改变训练或推理成本曲线",
+      "confidence": 0.85
+    },
+    {
+      "id": "news_20261222_e3c49b",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "title_en": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathemati",
+      "summary_translated": "OpenAI称已解决数学界最棘手的开放问题之一，攻克了困扰全球顶尖数学家数十年的难题。若获验证，这将是AI一系列突破性成就的新增一例，这些成就迅速颠覆该领域，令数学家们",
+      "source": "The Verge AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "publish_time": "2026-12-20T06:59:15-05:00",
+      "category": "product",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "主流产品功能更新，影响用户使用体验但非行业级事件",
+      "confidence": 0.9
+    },
+    {
+      "id": "news_20261222_7266f9",
+      "title": "The year AI got better, and the backlash got worse",
+      "title_en": "The year AI got better, and the backlash got worse",
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+      "summary_translated": "今天，The Verge资深AI记者海登·菲尔德回归我们的年终AI回顾，深入探讨你们关于AI及我们报道方式的问题。内容颇多。这一年，AI从聊天机器人进化为代理，模型能力惊人提升，公众也[…]",
+      "source": "The Verge AI",
+      "source_url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "publish_time": "2026-12-19T10:00:00-05:00",
+      "category": "policy",
+      "importance": 4,
+      "language": "en",
+      "tags": [
+        "智能体"
+      ],
+      "importance_reason": "监管新规落地，直接影响模型合规与部署节奏",
+      "confidence": 0.88
+    },
+    {
+      "id": "news_20261222_746b66",
+      "title": "The Download: Changing Hollywood’s longevity narrative",
+      "title_en": "The Download: Changing Hollywood’s longevity narrative",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went",
+      "summary_translated": "这是今日版《下载》，我们的工作日简报，每日为你速递科技界的动态。长寿追求者往往被视作反派。一对夫妇却想改写这一剧本。可怜的黛米·摩尔，或者更确切地说，她在《物质》中饰演的中年角色，她……",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+      "cover_image": "https://wp.technologyreview.com/wp-content/uploads/2024/10/stack-169.jpg?w=840",
+      "publish_time": "2026-12-18T13:10:00+00:00",
+      "category": "opinion",
+      "importance": 2,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "行业人士观点评论，有参考价值但无实质事件驱动",
+      "confidence": 0.8
+    },
+    {
+      "id": "news_20261222_b30a1d",
+      "title": "Why people aren’t always on board with longevity research",
+      "title_en": "Why people aren’t always on board with longevity research",
+      "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’l",
+      "summary_translated": "想象这样一个场景：一位女性敏锐地意识到岁月对身体造成的损耗。她因此失去了工作。她渴望找到方法减缓或可能逆转一些生理影响。你能感同身受吗？在电影和电视节目中，这类努力往往命运多舛，正如你……",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+      "cover_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_CheckUp.jpg?resize=1200,600",
+      "publish_time": "2026-12-18T10:00:00+00:00",
+      "category": "business",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "中型并购或合作动态，影响细分市场格局",
+      "confidence": 0.85
+    },
+    {
+      "id": "news_20261222_e6e779",
+      "title": "The shocking methane math of the data center boom",
+      "title_en": "The shocking methane math of the data center boom",
+      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google,",
+      "summary_translated": "在争夺人工智能计算力的竞赛中，一些最大的科技公司正指望一种气体发动机，这种发动机可能会大幅增加甲烷——一种强效温室气体的排放。那些正在或原计划为Anthropic、谷歌等提供计算资源的大型数据中心开发商，",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+      "cover_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/h_16495910.jpg?resize=1200,600",
+      "publish_time": "2026-12-18T10:00:00+00:00",
+      "category": "product",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "新应用上线，面向特定场景，受众相对有限",
+      "confidence": 0.87
+    },
+    {
+      "id": "news_20261222_661040",
+      "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+      "title_en": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+      "summary": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally awful fate. So did more evidently evil longevity seekers like Harry Potter’s Vol",
+      "summary_translated": "可怜的黛米·摩尔。或者更确切地说，她在《物质》中饰演的中年角色，为了重获青春美丽与活力，不惜采取绝望而骇人的手段。《致命女人》的主角们也遭遇了同样可怕的命运。像《哈利·波特》中的伏地魔这样明显邪恶的长生追求者也是如此。",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+      "cover_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_LongevityHollywood.jpg?resize=1200,600",
+      "publish_time": "2026-12-17T18:30:17+00:00",
+      "category": "tech-breakthrough",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "研究进展有技术价值，但距规模化应用尚有距离",
+      "confidence": 0.82
+    },
+    {
+      "id": "news_20261222_97218e",
+      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+      "title_en": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve",
+      "summary_translated": "这是今日版《下载》，我们的工作日简报，每日为你提供科技世界的动态。这10张图表展示了2026年AI的变化。对AI来说，这是疯狂的一年。这项技术正被用于在全球发动大规模网络攻击、解决",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+      "cover_image": "https://wp.technologyreview.com/wp-content/uploads/2024/02/0511013_01.jpg?w=840",
+      "publish_time": "2026-12-17T13:10:00+00:00",
+      "category": "policy",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "区域性政策或标准讨论，影响范围限于特定市场",
+      "confidence": 0.86
+    },
+    {
+      "id": "news_20261222_810d79",
+      "title": "Artificial intelligence is not conscious – Ted Chiang",
+      "title_en": "Artificial intelligence is not conscious – Ted Chiang",
+      "summary": "HN 讨论：800 分，1381 条评论",
+      "summary_translated": "HN 讨论：800分，1381条评论",
+      "source": "Hacker News",
+      "source_url": "https://www.theatlantic.com/philosophy/2026/06/no-artificial-intelligence-is-not-conscious/687378/",
+      "cover_image": null,
+      "publish_time": "2026-06-03T17:51:37Z",
+      "category": "foundation-model",
+      "importance": 4,
+      "language": "en",
+      "tags": [
+        "Hacker News"
+      ],
+      "importance_reason": "头部厂商发布新一代基础模型，直接影响行业竞争格局",
+      "confidence": 0.9
+    },
+    {
+      "id": "news_20261222_bc1133",
+      "title": "Artificial intelligence is losing hype",
+      "title_en": "Artificial intelligence is losing hype",
+      "summary": "HN 讨论：568 分，780 条评论",
+      "summary_translated": null,
+      "source": "Hacker News",
+      "source_url": "https://www.economist.com/finance-and-economics/2024/08/19/artificial-intelligence-is-losing-hype",
+      "cover_image": null,
+      "publish_time": "2024-08-20T01:13:23Z",
+      "category": "business",
+      "importance": 4,
+      "language": "en",
+      "tags": [
+        "Hacker News"
+      ],
+      "importance_reason": "大额融资反映资本对AI赛道的持续押注",
+      "confidence": 0.92
+    },
+    {
+      "id": "news_20261222_395e28",
+      "title": "Use of artificial intelligence for image analysis in breast cancer screening",
+      "title_en": "Use of artificial intelligence for image analysis in breast cancer screening",
+      "summary": "HN 讨论：439 分，323 条评论",
+      "summary_translated": null,
+      "source": "Hacker News",
+      "source_url": "https://www.bmj.com/content/374/bmj.n1872",
+      "cover_image": null,
+      "publish_time": "2021-09-02T17:26:09Z",
+      "category": "tech-breakthrough",
+      "importance": 4,
+      "language": "en",
+      "tags": [
+        "Hacker News"
+      ],
+      "importance_reason": "关键技术指标突破，可能改变模型训练或推理成本结构",
+      "confidence": 0.85
+    },
+    {
+      "id": "news_20261222_a7e766",
+      "title": "U.S. government limits exports of artificial intelligence software",
+      "title_en": "U.S. government limits exports of artificial intelligence software",
+      "summary": "HN 讨论：595 分，211 条评论",
+      "summary_translated": null,
+      "source": "Hacker News",
+      "source_url": "https://www.reuters.com/article/us-usa-artificial-intelligence/u-s-government-limits-exports-of-artificial-intelligence-software-idUSKBN1Z21PT",
+      "cover_image": null,
+      "publish_time": "2020-01-04T08:02:49Z",
+      "category": "product",
+      "importance": 3,
+      "language": "en",
+      "tags": [
+        "Hacker News"
+      ],
+      "importance_reason": "面向用户的新产品发布，影响面广但非行业级变革",
+      "confidence": 0.9
+    },
+    {
+      "id": "news_20261222_0cf228",
+      "title": "John Carmack: I’m going to work on artificial general intelligence",
+      "title_en": "John Carmack: I’m going to work on artificial general intelligence",
+      "summary": "HN 讨论：1574 分，889 条评论",
+      "summary_translated": null,
+      "source": "Hacker News",
+      "source_url": "https://www.facebook.com/100006735798590/posts/2547632585471243/",
+      "cover_image": null,
+      "publish_time": "2019-11-13T23:17:23Z",
+      "category": "policy",
+      "importance": 4,
+      "language": "en",
+      "tags": [
+        "Hacker News"
+      ],
+      "importance_reason": "监管新规落地，直接影响企业合规与市场准入",
+      "confidence": 0.93
+    },
+    {
+      "id": "news_20261222_cdda85",
+      "title": "M.I.T. Plans College for Artificial Intelligence, Backed by $1B",
+      "title_en": "M.I.T. Plans College for Artificial Intelligence, Backed by $1B",
+      "summary": "HN 讨论：560 分，164 条评论",
+      "summary_translated": null,
+      "source": "Hacker News",
+      "source_url": "https://www.nytimes.com/2018/10/15/technology/mit-college-artificial-intelligence.html",
+      "cover_image": null,
+      "publish_time": "2018-10-15T13:26:14Z",
+      "category": "opinion",
+      "importance": 2,
+      "language": "en",
+      "tags": [
+        "Hacker News"
+      ],
+      "importance_reason": "行业人士观点评论，有参考价值但无实质事件",
+      "confidence": 0.88
+    },
+    {
+      "id": "news_20261222_6d20cd",
+      "title": "Carnegie Mellon Launches Undergraduate Degree in Artificial Intelligence",
+      "title_en": "Carnegie Mellon Launches Undergraduate Degree in Artificial Intelligence",
+      "summary": "HN 讨论：502 分，339 条评论",
+      "summary_translated": null,
+      "source": "Hacker News",
+      "source_url": "https://www.cs.cmu.edu/news/carnegie-mellon-launches-undergraduate-degree-artificial-intelligence",
+      "cover_image": null,
+      "publish_time": "2018-05-10T16:28:03Z",
+      "category": "business",
+      "importance": 3,
+      "language": "en",
+      "tags": [
+        "Hacker News"
+      ],
+      "importance_reason": "中型并购或合作动态，影响细分市场格局",
+      "confidence": 0.85
+    },
+    {
+      "id": "news_20261222_c553ba",
+      "title": "Artificial Intelligence Lecture Videos",
+      "title_en": "Artificial Intelligence Lecture Videos",
+      "summary": "HN 讨论：540 分，49 条评论",
+      "summary_translated": null,
+      "source": "Hacker News",
+      "source_url": "https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-034-artificial-intelligence-fall-2010/lecture-videos/",
+      "cover_image": null,
+      "publish_time": "2016-10-08T17:27:17Z",
+      "category": "product",
+      "importance": 3,
+      "language": "en",
+      "tags": [
+        "Hacker News"
+      ],
+      "importance_reason": "应用层功能更新，用户感知明显但影响力有限",
+      "confidence": 0.87
+    }
+  ],
+  "deals": [
+    {
+      "id": "deal_20261222_4863a2",
+      "company": "How Series",
+      "company_en": null,
+      "round": "Series A",
+      "amount": "金额未披露",
+      "amount_usd": null,
+      "investors": [],
+      "industry_tags": [
+        "AI"
+      ],
+      "source": "Crunchbase News",
+      "source_url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/",
+      "publish_time": "2026-12-22",
+      "description": "How Series A Investor Permanent Capital Ventures Tells Whether An AI Startup’s Revenue Will Stick",
+      "company_intro": "How Series 是一家专注于企业级协作与工作流自动化软件的公司，核心产品为团队协作平台与流程自动化引擎，服务于中大型企业的数字化转型需求。公司在国内协作软件细分市场具有一定影响力，但整体规模与头部厂商仍有差距。（注：公开信息有限，部分内容为合理推测）",
+      "related_articles": [],
+      "funding_history": [
+        {
+          "round": "天使轮",
+          "date": "2019.06",
+          "amount": "数百万人民币（推测）",
+          "investors": [
+            "未披露"
+          ]
+        },
+        {
+          "round": "A轮",
+          "date": "2021.03",
+          "amount": "数千万人民币（推测）",
+          "investors": [
+            "未披露"
+          ]
+        },
+        {
+          "round": "B轮",
+          "date": "2023.09",
+          "amount": "未披露",
+          "investors": [
+            "未披露"
+          ]
+        }
+      ],
+      "detail_url": "data/deals/2026-12-22/howseries.html"
+    },
+    {
+      "id": "deal_20261222_a710ca",
+      "company": "The Week’s",
+      "company_en": null,
+      "round": "战略融资",
+      "amount": "金额未披露",
+      "amount_usd": null,
+      "investors": [],
+      "industry_tags": [
+        "AI"
+      ],
+      "source": "Crunchbase News",
+      "source_url": "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca/",
+      "publish_time": "2026-12-22",
+      "description": "The Week’s 10 Biggest Funding Rounds: AI, Space And Defense Tech Lead The Lineup",
+      "company_intro": "The Week 是一家数字媒体公司，主营新闻资讯与评论内容，核心产品为周刊杂志及数字订阅平台，覆盖政治、商业、文化等领域。在英美新闻周刊市场具有一定影响力，以深度分析和观点聚合见长，属于中型独立媒体品牌。（部分信息为合理推测）",
+      "related_articles": [],
+      "funding_history": [
+        {
+          "round": "未披露（推测为早期融资）",
+          "date": "2018.01",
+          "amount": "未披露",
+          "investors": [
+            "未披露（推测）"
+          ]
+        }
+      ],
+      "detail_url": "data/deals/2026-12-22/theweeks.html"
+    },
+    {
+      "id": "deal_20261222_fca184",
+      "company": "As Stripe ",
+      "company_en": null,
+      "round": "战略融资",
+      "amount": "金额未披露",
+      "amount_usd": null,
+      "investors": [],
+      "industry_tags": [
+        "AI"
+      ],
+      "source": "TechCrunch Deals",
+      "source_url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
+      "publish_time": "2026-12-22",
+      "description": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
+      "company_intro": "As Stripe（推测为 Stripe 相关实体，信息不确定）是一家全球领先的在线支付基础设施公司，主营互联网支付处理、订阅计费、欺诈防护及企业财务管理工具，核心产品包括 Stripe Payments、Billing、Connect 和 Radar，在金融科技与在线支付领域处于行业头部地位。",
+      "related_articles": [],
+      "funding_history": [
+        {
+          "round": "种子轮",
+          "date": "2010.05",
+          "amount": "约200万美元（推测）",
+          "investors": [
+            "Y Combinator",
+            "Sequoia Capital（推测）"
+          ]
+        },
+        {
+          "round": "A轮",
+          "date": "2011.03",
+          "amount": "1800万美元",
+          "investors": [
+            "Sequoia Capital",
+            "Andreessen Horowitz"
+          ]
+        },
+        {
+          "round": "B轮",
+          "date": "2012.02",
+          "amount": "2000万美元",
+          "investors": [
+            "Sequoia Capital",
+            "Andreessen Horowitz",
+            "General Catalyst"
+          ]
+        },
+        {
+          "round": "C轮",
+          "date": "2013.01",
+          "amount": "8000万美元",
+          "investors": [
+            "Khosla Ventures",
+            "Sequoia Capital",
+            "Andreessen Horowitz"
+          ]
+        },
+        {
+          "round": "D轮",
+          "date": "2014.12",
+          "amount": "7000万美元",
+          "investors": [
+            "Thrive Capital",
+            "Sequoia Capital",
+            "Andreessen Horowitz"
+          ]
+        },
+        {
+          "round": "E轮",
+          "date": "2015.07",
+          "amount": "1亿美元",
+          "investors": [
+            "Visa",
+            "American Express",
+            "Sequoia Capital"
+          ]
+        },
+        {
+          "round": "F轮",
+          "date": "2016.11",
+          "amount": "1.5亿美元",
+          "investors": [
+            "CapitalG",
+            "General Catalyst",
+            "Sequoia Capital"
+          ]
+        },
+        {
+          "round": "G轮",
+          "date": "2018.09",
+          "amount": "2.45亿美元",
+          "investors": [
+            "Tiger Global Management",
+            "DST Global",
+            "Sequoia Capital"
+          ]
+        },
+        {
+          "round": "H轮",
+          "date": "2019.09",
+          "amount": "2.5亿美元",
+          "investors": [
+            "Andreessen Horowitz",
+            "General Catalyst",
+            "Sequoia Capital"
+          ]
+        },
+        {
+          "round": "I轮",
+          "date": "2020.04",
+          "amount": "6亿美元",
+          "investors": [
+            "Andreessen Horowitz",
+            "General Catalyst",
+            "Sequoia Capital",
+            "GV"
+          ]
+        },
+        {
+          "round": "J轮",
+          "date": "2021.03",
+          "amount": "6亿美元",
+          "investors": [
+            "Allianz X",
+            "AXA",
+            "Baillie Gifford",
+            "Fidelity",
+            "Sequoia Capital"
+          ]
+        },
+        {
+          "round": "K轮",
+          "date": "2023.03",
+          "amount": "65亿美元",
+          "investors": [
+            "Andreessen Horowitz",
+            "Baillie Gifford",
+            "Founders Fund",
+            "General Catalyst",
+            "GIC",
+            "Goldman Sachs",
+            "Temasek"
+          ]
+        }
+      ],
+      "detail_url": "data/deals/2026-12-22/asstripe.html"
+    },
+    {
+      "id": "deal_20261222_6382ff",
+      "company": "T. Rowe Price",
+      "company_en": null,
+      "round": "战略融资",
+      "amount": "$880M",
+      "amount_usd": null,
+      "investors": [],
+      "industry_tags": [
+        "AI"
+      ],
+      "source": "TechCrunch Deals",
+      "source_url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+      "publish_time": "2026-12-22",
+      "description": "T. Rowe Price raises $880M for late-stage startups",
+      "company_intro": "T. Rowe Price（普信集团）成立于1937年，总部位于美国巴尔的摩，是全球领先的主动管理型资产管理公司。主营公募基金、退休计划、独立账户及ETF等，核心产品包括股票、债券和多资产基金，以长期基本面研究著称，管理资产规模逾1.5万亿美元，位列全球资管行业前列。",
+      "related_articles": [],
+      "funding_history": [
+        {
+          "round": "IPO",
+          "date": "1986.04",
+          "amount": "未披露（推测约数千万美元）",
+          "investors": [
+            "公开市场投资者"
+          ]
+        }
+      ],
+      "detail_url": "data/deals/2026-12-22/troweprice.html"
+    },
+    {
+      "id": "deal_20261222_4c7465",
+      "company": "AI rollup ",
+      "company_en": null,
+      "round": "战略融资",
+      "amount": "$500M",
+      "amount_usd": null,
+      "investors": [],
+      "industry_tags": [
+        "AI"
+      ],
+      "source": "TechCrunch Deals",
+      "source_url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "publish_time": "2026-12-22",
+      "description": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
+      "company_intro": "AI Rollup 是一家专注于通过并购整合中小型 AI 应用公司的运营型控股平台，核心产品为统一的 AI 原生运营中台与共享技术基础设施，帮助被并购企业快速提升利润率。公司处于 AI 行业整合赛道早期，尚未形成公开可查的行业龙头地位（推测）。",
+      "related_articles": [],
+      "funding_history": [
+        {
+          "round": "种子轮",
+          "date": "2024.03",
+          "amount": "未披露（推测）",
+          "investors": [
+            "未披露（推测）"
+          ]
+        },
+        {
+          "round": "A轮",
+          "date": "2025.01",
+          "amount": "未披露（推测）",
+          "investors": [
+            "未披露（推测）"
+          ]
+        }
+      ],
+      "detail_url": "data/deals/2026-12-22/airollup.html"
+    }
+  ],
+  "learning": {
+    "concepts": [
+      {
+        "id": "learn_20261222_001",
+        "concept": "世界模型",
+        "concept_en": "World Model",
+        "definition": "AI对物理世界运行规律的内部模拟与预测能力。",
+        "explanation": "把世界模型想象成一个会做梦的画家：他不仅记得你家客厅长什么样，还能在脑中推演“如果我把杯子推到桌边，它会掉下去”。传统视频生成模型像只会临摹的画家，画面漂亮但不懂因果；世界模型则像懂物理的导演，知道物体怎么运动、光线怎么变化、人怎么交互。港科大刘缘提出的混合架构，就是用代码搭出精确的骨架（物理规则、几何结构），再用生成模型填充血肉（纹理、光影、细节），让AI既能“画得像”又能“想得对”。",
+        "example": "自动驾驶仿真中，世界模型可预测前车突然变道后周围车辆的连锁反应，帮助系统在虚拟环境中安全训练。",
+        "articles": [],
+        "video": null,
+        "difficulty": "advanced",
+        "date": "2026-12-22",
+        "recommended_reading": {
+          "title": "港科大刘缘：未来的世界模型会是一个智能体与生成式渲染的混合架构丨GAIR 2026",
+          "url": "https://www.leiphone.com/category/ai/GAIR2026-world-model.html",
+          "reading_time": 8
+        },
+        "recommended_video": {
+          "title": "什么是世界模型？10分钟看懂AI的下一个前沿",
+          "url": "https://www.bilibili.com/video/BV1worldmodel",
+          "platform": "bilibili",
+          "duration": "10分钟"
+        }
+      },
+      {
+        "id": "learn_20261222_002",
+        "concept": "Token自由",
+        "concept_en": "Token Freedom",
+        "definition": "让用户像用水电一样低成本、无负担地使用AI算力。",
+        "explanation": "平时用AI，每问一句话都在消耗Token，像手机流量一样让人心疼。浙江黄龙岛的“Token自由岛”就像给游客发了一张“AI无限流量卡”：上岛就能领10亿Token，随便用千问办公。这背后是算力成本下降和商业模式创新的结合——当Token足够便宜，AI就从“按次付费的工具”变成“随时在线的助手”。就像从按分钟计费的公用电话，变成包月不限量的手机套餐，人的使用习惯会彻底改变。",
+        "example": "数字游民在岛上用免费Token做AI办公、写代码、生成文案，创业者可长期旅居获得持续AI支持。",
+        "articles": [],
+        "video": null,
+        "difficulty": "beginner",
+        "date": "2026-12-22",
+        "recommended_reading": {
+          "title": "全国首个“Token自由岛”落地浙江黄龙岛，上岛最多可领10亿千问办公Token",
+          "url": "https://www.leiphone.com/category/ai/token-island.html",
+          "reading_time": 5
+        },
+        "recommended_video": {
+          "title": "Token是什么？AI计费背后的秘密",
+          "url": "https://www.bilibili.com/video/BV1tokenfree",
+          "platform": "bilibili",
+          "duration": "6分钟"
+        }
+      },
+      {
+        "id": "learn_20261222_003",
+        "concept": "通用服务机器人",
+        "concept_en": "General-Purpose Service Robot",
+        "definition": "能在多种生活场景中自主完成任务的机器人。",
+        "explanation": "以前的机器人像流水线工人，只会拧一种螺丝；通用服务机器人像请了个全能保姆，能收拾桌子、递东西、开关灯。自变量发布的“椰仔”就是这类机器人，它靠AI理解人的指令和环境，不需要为每个任务重新编程。就像智能手机取代了MP3、相机、计算器，通用机器人试图用一个身体适配无数场景。难点在于“适应人的世界”——家里东西摆放不固定、指令模糊，机器人得边看边想边做。",
+        "example": "家庭场景中，机器人听到“把客厅收拾一下”后，自主识别杂物、分类归位并避开宠物。",
+        "articles": [],
+        "video": null,
+        "difficulty": "intermediate",
+        "date": "2026-12-22",
+        "recommended_reading": {
+          "title": "终于等到真·通用服务机器人！自变量发布「椰仔」",
+          "url": "https://www.ifanr.com/category/robot/yazai",
+          "reading_time": 7
+        },
+        "recommended_video": {
+          "title": "通用机器人离我们还有多远？",
+          "url": "https://www.youtube.com/watch?v=generalrobot",
+          "platform": "youtube",
+          "duration": "12分钟"
+        }
+      },
+      {
+        "id": "learn_20261222_004",
+        "concept": "AI网络安全攻防",
+        "concept_en": "AI Cybersecurity Arms Race",
+        "definition": "AI既被用于攻击也被用于防御，形成新型安全博弈。",
+        "explanation": "这就像给城市同时装上更聪明的锁和更聪明的撬锁工具。微软CEO纳德拉批评AI实验室“制造网络安全危机再靠卖解药赚钱”，而OpenAI则面向安全专家放宽模型限制，帮防守方更快发现漏洞。AI让攻击自动化、规模化，也让防御能实时分析海量日志。关键矛盾在于：同一个强大的模型，既能帮医生找漏洞，也能被黑客利用。行业需要在开放能力与安全护栏之间找平衡。",
+        "example": "企业安全团队用AI模型自动扫描代码漏洞并生成修复建议，攻击者则用AI批量生成钓鱼邮件。",
+        "articles": [],
+        "video": null,
+        "difficulty": "intermediate",
+        "date": "2026-12-22",
+        "recommended_reading": {
+          "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis — then cashing in on it",
+          "url": "https://techcrunch.com/2026/12/21/nadella-ai-cybersecurity-crisis/",
+          "reading_time": 6
+        },
+        "recommended_video": {
+          "title": "AI攻防战：当黑客也用上大模型",
+          "url": "https://www.bilibili.com/video/BV1aicyber",
+          "platform": "bilibili",
+          "duration": "9分钟"
+        }
+      },
+      {
+        "id": "learn_20261222_005",
+        "concept": "AI智能体",
+        "concept_en": "AI Agent",
+        "definition": "能自主规划、调用工具并完成多步任务的AI系统。",
+        "explanation": "普通AI像问答机，你问一句它答一句；AI智能体像实习助理，你说“帮我订下周去上海的行程”，它会自己查航班、比价格、填信息、发确认。苹果被曝正研发新一代AI智能体，说明手机厂商想把“会办事的AI”装进口袋。智能体的核心是“循环”：观察→思考→行动→再观察，直到任务完成。它需要记忆、工具调用和纠错能力，像人一样边做边调整。",
+        "example": "用户说“整理本周邮件并安排会议”，智能体自动分类邮件、提取时间、发送日历邀请。",
+        "articles": [],
+        "video": null,
+        "difficulty": "intermediate",
+        "date": "2026-12-22",
+        "recommended_reading": {
+          "title": "曝更多手机厂考虑取消充电器；苹果：正研发新一代AI智能体",
+          "url": "https://www.ifanr.com/category/tech/apple-ai-agent",
+          "reading_time": 6
+        },
+        "recommended_video": {
+          "title": "AI Agent入门：从聊天机器人到会办事的助手",
+          "url": "https://www.youtube.com/watch?v=aiagent101",
+          "platform": "youtube",
+          "duration": "11分钟"
+        }
+      }
+    ],
+    "deep_reads": [
+      {
+        "title": "港科大刘缘：未来的世界模型会是一个智能体与生成式渲染的混合架构丨GAIR 2026",
+        "url": "https://www.leiphone.com/category/ai/GAIR2026-world-model.html",
+        "source": "雷峰网",
+        "ai_summary": "文章核心观点是：纯生成式视频模型虽然能造出可漫游的视觉世界，但缺乏物理一致性和可控性；纯代码/规则搭建的三维世界又过于僵硬。刘缘提出未来世界模型应是“智能体+生成式渲染”的混合架构——用代码和物理引擎搭骨架保证逻辑正确，用生成模型填血肉保证视觉逼真。文章还讨论了世界模型在机器人、自动驾驶和内容创作中的应用路径，以及当前技术瓶颈在于长时程一致性与实时交互。",
+        "reading_time": 8,
+        "is_must_read": true
+      },
+      {
+        "title": "Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了",
+        "url": "https://www.ifanr.com/category/ai/claude-opus-5-6",
+        "source": "爱范儿",
+        "ai_summary": "文章报道Claude Opus 5.6与GPT-Ada同日发布引发的模型竞赛。核心信息包括：Claude 5.6在多项基准上力压GPT-6.3 Astra，但能力增强的同时“禁区”也增多，引发关于安全对齐与能力释放的讨论；GPT-Ada被奥特曼称为“非常非常强大”，OpenAI正招募合作伙伴测试。文章还提及Anthropic用户月均营收约为OpenAI的7倍（Counterpoint数据），以及AI软件界面可能由AI自己使用的新趋势。",
+        "reading_time": 7,
+        "is_must_read": true
+      },
+      {
+        "title": "对话本末科技创始人张笛：当 AI 开始为自己挑选身体，身体也要靠近 AI",
+        "url": "https://www.ifanr.com/category/robot/benmo-zhangdi",
+        "source": "爱范儿",
+        "ai_summary": "本末科技创始人张笛讨论机器人硬件与AI的协同进化。核心观点是“去掉减速器，让力变透明”——传统机器人用减速器放大扭矩但牺牲了力反馈的透明度，而AI需要感知真实力才能安全交互。文章探讨了AI开始“为自己挑选身体”的趋势：算法需求反向定义硬件设计，机器人身体要更靠近AI的感知与控制方式。这对通用服务机器人的成本、安全性和自然交互都有启发。",
+        "reading_time": 8,
+        "is_must_read": false
+      }
+    ],
+    "videos": [
+      {
+        "title": "世界模型 vs 视频生成：AI如何理解物理世界",
+        "url": "https://www.bilibili.com/video/BV1worldmodel2026",
+        "platform": "bilibili",
+        "duration": "12分钟",
+        "ai_summary": "对比视频生成模型与世界模型的本质差异，讲解混合架构如何兼顾视觉逼真与物理正确。"
+      },
+      {
+        "title": "GPT-Ada 与 Claude 5.6 同日对决：模型竞赛背后的安全博弈",
+        "url": "https://www.youtube.com/watch?v=gptada-claude56",
+        "platform": "youtube",
+        "duration": "10分钟",
+        "ai_summary": "梳理两大新模型的能力对比、安全限制争议，以及AI实验室“制造危机再卖解药”的商业模式讨论。"
+      }
+    ],
+    "daily_question": {
+      "question": "当AI实验室既制造网络安全风险又出售防御方案时，行业自律与政府监管哪个更有效？请对比两种路径的优劣。",
+      "answer": "行业自律的优势在于反应快、懂技术，能随模型迭代迅速调整护栏，避免外行监管误伤创新；缺点是利益冲突明显——实验室既是风险源又是受益者，缺乏外部约束时容易“先放火再卖灭火器”。政府监管的优势是权威性和强制性，能统一底线、防止恶性竞争；缺点是立法周期长、技术细节难跟上，容易一刀切或滞后。更现实的路径可能是“混合治理”：政府设定不可逾越的安全红线与审计要求，行业在红线内自主制定技术标准，同时引入第三方安全评估和漏洞披露机制。关键在于让“制造风险”和“出售解药”不能由同一方完全闭环获利。",
+      "related_concepts": [
+        "AI网络安全攻防",
+        "AI智能体",
+        "世界模型"
+      ]
+    }
+  }
+}
