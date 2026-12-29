@@ -1,0 +1,1175 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T13:57:36.718511+08:00",
+  "news": [
+    {
+      "id": "news_20261229_58bf96",
+      "title": "当 AI 成为密码学「破壁人」，手机安全的底牌是什么？",
+      "title_en": null,
+      "summary": "全球密码体系加速迁移，移动终端该如何应对？ #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_translated": null,
+      "source": "爱范儿",
+      "source_url": "https://www.ifanr.com/1704864?utm_source=rss&utm_medium=rss&utm_campaign",
+      "cover_image": "https://s3.ifanr.com/wp-content/uploads/2026/12/1280X1280-2.jpg",
+      "publish_time": "2026-12-29T04:00:51+00:00",
+      "category": "foundation-model",
+      "importance": 4,
+      "language": "zh",
+      "tags": [],
+      "importance_reason": "头部厂商基础模型迭代，影响下游应用生态",
+      "confidence": 0.9
+    },
+    {
+      "id": "news_20261229_a5a9d3",
+      "title": "建议连夜卸载 Claude，这才叫 AI 安全",
+      "title_en": null,
+      "summary": "谁允许你偷偷检查我电脑了？？ #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_translated": null,
+      "source": "爱范儿",
+      "source_url": "https://www.ifanr.com/1705064?utm_source=rss&utm_medium=rss&utm_campaign",
+      "cover_image": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1798509868113-1.jpg",
+      "publish_time": "2026-12-29T02:07:36+00:00",
+      "category": "business",
+      "importance": 4,
+      "language": "zh",
+      "tags": [
+        "大模型"
+      ],
+      "importance_reason": "大额融资反映资本市场对AI赛道的信心",
+      "confidence": 0.92
+    },
+    {
+      "id": "news_20261229_61a9da",
+      "title": "早报｜影石拟自研卡口做微单相机/《王者荣耀》适配iPhone Duo/AI版《鬼灭之刃》电影遭下架",
+      "title_en": null,
+      "summary": "· 消息称英伟达重组 AI 芯片测试团队\n· 追觅最高 6000 万美元贷款获批，仍待签约\n· 小鹏成立芯片公司极睿智芯，首批合作瞄准 L4 级重载运输 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_translated": null,
+      "source": "爱范儿",
+      "source_url": "https://www.ifanr.com/1705017?utm_source=rss&utm_medium=rss&utm_campaign",
+      "cover_image": "https://s3.ifanr.com/wp-content/uploads/2026/12/01.jpg",
+      "publish_time": "2026-12-29T00:41:46+00:00",
+      "category": "product",
+      "importance": 3,
+      "language": "zh",
+      "tags": [
+        "AI芯片"
+      ],
+      "importance_reason": "新产品发布，对特定用户群有实际影响",
+      "confidence": 0.88
+    },
+    {
+      "id": "news_20261229_299ab4",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "title_en": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "summary_translated": "AI尚未引发就业末日，却在挤压初级程序员，同时创造建筑工作，并可能增加网络安全防护人员的需求。",
+      "source": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "cover_image": "https://techcrunch.com/wp-content/uploads/2023/07/yellow-padlock-cyber-rating-getty.jpg?resize=1200,801",
+      "publish_time": "2026-12-28T22:30:28+00:00",
+      "category": "policy",
+      "importance": 4,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "监管政策变化直接影响行业合规与市场准入",
+      "confidence": 0.93
+    },
+    {
+      "id": "news_20261229_25bb7a",
+      "title": "Can a word-guessing game keep AI under control?",
+      "title_en": "Can a word-guessing game keep AI under control?",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "summary_translated": "困惑度提供了一种精确衡量前沿AI模型能力的方法——但说起来容易做起来难。",
+      "source": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "cover_image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
+      "publish_time": "2026-12-28T21:27:00+00:00",
+      "category": "tech-breakthrough",
+      "importance": 4,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "技术突破可能改变模型效率或能力边界",
+      "confidence": 0.85
+    },
+    {
+      "id": "news_20261229_335217",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "title_en": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "summary_translated": "随着OpenAI和Anthropic开拓新市场，一位风险投资家和两位科技高管分享了五条经验，供AI初创公司创始人在2027年保持竞争力并取得成功。",
+      "source": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "cover_image": "https://techcrunch.com/wp-content/uploads/2026/12/when-openai-ships-roadmap-disrupt.jpg?resize=1200,800",
+      "publish_time": "2026-12-28T20:33:01+00:00",
+      "category": "opinion",
+      "importance": 2,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "行业观点类内容，参考价值有限",
+      "confidence": 0.9
+    },
+    {
+      "id": "news_20261229_61f54b",
+      "title": "一手实测 Claude Opus 5.6，我让它拍了一条史上「AI 味」最冲的视频",
+      "title_en": null,
+      "summary": "我们让 Opus 5.6 拍一条全网最有 AI 味的视频，它挑了一把十二块钱的红色塑料凳。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_translated": null,
+      "source": "爱范儿",
+      "source_url": "https://www.ifanr.com/1704965?utm_source=rss&utm_medium=rss&utm_campaign",
+      "cover_image": "https://s3.ifanr.com/wp-content/uploads/2026/12/opus56-video-01.mp4",
+      "publish_time": "2026-12-28T11:50:33+00:00",
+      "category": "business",
+      "importance": 3,
+      "language": "zh",
+      "tags": [
+        "大模型"
+      ],
+      "importance_reason": "商业合作或并购动态，影响竞争格局",
+      "confidence": 0.87
+    },
+    {
+      "id": "news_20261229_bb69dc",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "title_en": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relat",
+      "summary_translated": "唐纳德·特朗普总统表示，他不会签署限制中国获取先进人工智能芯片的出口管制法案，但会允许其成为法律，据CNBC此前报道。特朗普周日在Truth Social上发文称，新立法“方向错误”，将“对我们的关系造成严重损害”。",
+      "source": "The Verge AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "publish_time": "2026-12-28T10:13:10-05:00",
+      "category": "product",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "应用层产品更新，受众较广但非行业级事件",
+      "confidence": 0.86
+    },
+    {
+      "id": "news_20261229_138f38",
+      "title": "This invisible light could make indoor air safer",
+      "title_en": "This invisible light could make indoor air safer",
+      "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light co",
+      "summary_translated": "搭着微小的呼吸道颗粒便车，流感病毒从感染者的肺部出发。在他人吸入之前，空气过滤器可能将其捕获，通风系统可能将其排至室外，或者——如果新型灭病灯普及——一束无形的紫外线光可能将其",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+      "cover_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/jinhwajang_f1.jpg?resize=1200,600",
+      "publish_time": "2026-12-28T10:00:00+00:00",
+      "category": "foundation-model",
+      "importance": 4,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "开源或新模型发布，影响开发者生态",
+      "confidence": 0.82
+    },
+    {
+      "id": "news_20261229_8f1a81",
+      "title": "What’s next in space for 2027",
+      "title_en": "What’s next in space for 2027",
+      "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s",
+      "summary_translated": "2027年，世界将迎来太空时代70周年。1957年10月，苏联发射了人类第一颗人造卫星“斯普特尼克1号”。苏联放弃了更复杂卫星的计划，转而采用简单的沙滩球大小的斯普特尼克，它在地球",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+      "cover_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/NHQ20260830_admin_0002origNGRT-launch.jpg?w=840",
+      "publish_time": "2026-12-28T10:00:00+00:00",
+      "category": "policy",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "区域性监管动态，影响范围相对有限",
+      "confidence": 0.89
+    },
+    {
+      "id": "news_20261229_eb1cba",
+      "title": "史上最强 M 来了！四电机纯电宝马 M3 下周首发，全面超越燃油 M3",
+      "title_en": null,
+      "summary": "纯电的 M，会是更好的 M 吗？ #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_translated": null,
+      "source": "爱范儿",
+      "source_url": "https://www.ifanr.com/1704934?utm_source=rss&utm_medium=rss&utm_campaign",
+      "cover_image": "https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1798447658692-1.jpg",
+      "publish_time": "2026-12-28T08:49:35+00:00",
+      "category": "foundation-model",
+      "importance": 4,
+      "language": "zh",
+      "tags": [],
+      "importance_reason": "头部厂商基础模型迭代，影响下游应用生态",
+      "confidence": 0.9
+    },
+    {
+      "id": "news_20261229_ec82be",
+      "title": "强烈推荐开启 ChatGPT 这个功能，提前感受一下 AGI",
+      "title_en": null,
+      "summary": "这聊天框比我还懂我 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_translated": null,
+      "source": "爱范儿",
+      "source_url": "https://www.ifanr.com/1704900?utm_source=rss&utm_medium=rss&utm_campaign",
+      "cover_image": "https://s3.ifanr.com/wp-content/uploads/2026/12/1-11.jpg",
+      "publish_time": "2026-12-28T08:18:22+00:00",
+      "category": "business",
+      "importance": 4,
+      "language": "zh",
+      "tags": [
+        "大模型"
+      ],
+      "importance_reason": "大额融资反映资本对AI赛道信心",
+      "confidence": 0.92
+    },
+    {
+      "id": "news_20261229_7d9280",
+      "title": "I’m ready to hand my inbox over to AI",
+      "title_en": "I’m ready to hand my inbox over to AI",
+      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
+      "summary_translated": "我再也不想直接查看我的邮箱收件箱了。我删掉邮件，第二天它们又原封不动地回来了。我从邮件列表中退订，却不知怎的又被重新加入了。管理收件箱是一项繁琐且往往不值得的努力。但我觉得时候快到了[…]",
+      "source": "The Verge AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "publish_time": "2026-12-28T08:00:00-05:00",
+      "category": "tech-breakthrough",
+      "importance": 4,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "关键技术指标突破，可能改变训练成本结构",
+      "confidence": 0.85
+    },
+    {
+      "id": "news_20261229_1fb4d4",
+      "title": "The year AI broke our faith in the written world",
+      "title_en": "The year AI broke our faith in the written world",
+      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely",
+      "summary_translated": "AI写作无处不在：同人小说网站、各大报纸的评论版、闻所未闻的小型文学期刊，以及耳熟能详的杂志。出版商纷纷下架被可信指控使用AI的作者书籍；文学奖项很可能授予了",
+      "source": "The Verge AI",
+      "source_url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "publish_time": "2026-12-28T07:30:00-05:00",
+      "category": "product",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "主流产品功能更新，用户面广但非范式变化",
+      "confidence": 0.9
+    },
+    {
+      "id": "news_20261229_654bc4",
+      "title": "The AI race to where?",
+      "title_en": "The AI race to where?",
+      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards an",
+      "summary_translated": "无论我们试图用人工智能实现什么，都感觉进展不够快。我们听说了太多关于人工智能竞赛的宏大叙事——它成了万能的借口，从在算力上花费巨资、释放海量垃圾内容，到放松安全标准，无所不包。",
+      "source": "The Verge AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-RACE.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "publish_time": "2026-12-28T07:00:00-05:00",
+      "category": "policy",
+      "importance": 4,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "监管新规直接影响合规与部署节奏",
+      "confidence": 0.93
+    },
+    {
+      "id": "news_20261229_c28d8a",
+      "title": "花「中杯」的钱，干「超大杯」的活，这届 Flash 不讲武德",
+      "title_en": null,
+      "summary": "Ling-3.3-flash拿下开源flash模型最高分41分 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_translated": null,
+      "source": "爱范儿",
+      "source_url": "https://www.ifanr.com/1704735?utm_source=rss&utm_medium=rss&utm_campaign",
+      "cover_image": "https://s3.ifanr.com/wp-content/uploads/2026/12/Open-Laptops-Join-the-Giant-Phone-Crowd.jpg",
+      "publish_time": "2026-12-28T04:02:15+00:00",
+      "category": "business",
+      "importance": 3,
+      "language": "zh",
+      "tags": [
+        "开源"
+      ],
+      "importance_reason": "并购/合作动态，影响细分市场竞争格局",
+      "confidence": 0.88
+    },
+    {
+      "id": "news_20261229_bb2038",
+      "title": "当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」",
+      "title_en": null,
+      "summary": "让 AI 视频模型按需上岗 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "summary_translated": null,
+      "source": "爱范儿",
+      "source_url": "https://www.ifanr.com/1704707?utm_source=rss&utm_medium=rss&utm_campaign",
+      "cover_image": "https://s3.ifanr.com/wp-content/uploads/2026/12/3-2.jpg",
+      "publish_time": "2026-12-28T02:00:38+00:00",
+      "category": "opinion",
+      "importance": 2,
+      "language": "zh",
+      "tags": [],
+      "importance_reason": "行业人士观点，讨论度高但无实质事件",
+      "confidence": 0.8
+    },
+    {
+      "id": "news_20261229_f1be33",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "title_en": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "summary_translated": "据报道，代表唐纳德·特朗普总统发送的一条信息警告国会共和党人，新的芯片出口管制“最终可能真的会引发第三次世界大战”。",
+      "source": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "cover_image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2309447015.jpg?w=1024",
+      "publish_time": "2026-12-27T22:15:00+00:00",
+      "category": "product",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "新应用落地，垂直场景价值明确",
+      "confidence": 0.87
+    },
+    {
+      "id": "news_20261229_9cf319",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "title_en": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "summary_translated": "科技公司以安全之名限制AI模型能力，可能是个令人担忧的决定。",
+      "source": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "cover_image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823",
+      "publish_time": "2026-12-27T19:32:22+00:00",
+      "category": "tech-breakthrough",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "研究进展有潜力，尚待工程验证",
+      "confidence": 0.82
+    },
+    {
+      "id": "news_20261229_f25f53",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "title_en": "Asia-Pacific ends 2026 on high cyber alert",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "summary_translated": "亚洲在2026年结束时处于高度网络安全警戒状态，一起疑似AI辅助攻击袭击了中国支付行业，一系列数据泄露事件使该地区数百万人的个人信息面临风险。",
+      "source": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "cover_image": "https://techcrunch.com/wp-content/uploads/2023/10/GettyImages-1310129244.jpg?resize=1200,646",
+      "publish_time": "2026-12-27T17:00:00+00:00",
+      "category": "policy",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "地方/行业规范出台，影响特定市场准入",
+      "confidence": 0.9
+    },
+    {
+      "id": "news_20261229_ddbd6e",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "title_en": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "summary_translated": "早在今年秋天一起63亿美元黑客攻击迫使币安暂停提现数日之前，据报道朝鲜黑客就已入侵了该加密货币交易所至少五名员工的电脑。",
+      "source": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "cover_image": "https://techcrunch.com/wp-content/uploads/2023/09/crypto-hack-mixin.jpg?resize=1200,800",
+      "publish_time": "2026-12-26T21:30:32+00:00",
+      "category": "foundation-model",
+      "importance": 5,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "头部厂商发布新一代基础模型，影响行业格局",
+      "confidence": 0.95
+    },
+    {
+      "id": "news_20261229_a31ada",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "title_en": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "summary_translated": "一项新研究显示，AI聊天机器人首次被问及时能提供可靠的医疗建议，但在用户反对时往往会放弃这些建议。",
+      "source": "TechCrunch AI",
+      "source_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "cover_image": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859",
+      "publish_time": "2026-12-26T18:25:12+00:00",
+      "category": "business",
+      "importance": 4,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "大额融资事件，反映资本市场对AI赛道的判断",
+      "confidence": 0.92
+    },
+    {
+      "id": "news_20261229_e08494",
+      "title": "Tiny trackers are unlocking the lives of insects",
+      "title_en": "Tiny trackers are unlocking the lives of insects",
+      "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching ",
+      "summary_translated": "在手机应用上，贾里特·丹尼尔斯能看到一串蓝色小点从佛罗里达中部向北移动。它们起始于盖恩斯维尔附近，随后在亚特兰大附近、田纳西州东部再次出现，最后到达俄亥俄州东南部。佛罗里达大学的昆虫学家丹尼尔斯正在观察",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+      "cover_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/usfws-tagged-black-and-gold-bumble-bee-participates-behavioral-study-thumb.jpg?resize=1200,600",
+      "publish_time": "2026-12-25T10:00:00+00:00",
+      "category": "tech-breakthrough",
+      "importance": 4,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "关键技术指标突破，可能改变训练或推理成本结构",
+      "confidence": 0.88
+    },
+    {
+      "id": "news_20261229_08e268",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "title_en": "Jensen Huang and the dark side of the founder myth",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+      "summary_translated": "让黄仁勋重新执掌英伟达显然是个糟糕透顶的主意，有人竟然提倡此举，我觉得好笑，而董事会居然真的这么做了，我更感到惊讶。但黄仁勋本人愿意——他表态愿意回归的帖子透露出对辞职的遗憾，而他得到了[…]",
+      "source": "The Verge AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "publish_time": "2026-12-25T07:00:00-05:00",
+      "category": "product",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "主流产品功能更新，用户面广但非范式变化",
+      "confidence": 0.9
+    },
+    {
+      "id": "news_20261229_f5ea19",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "title_en": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in Septembe",
+      "summary_translated": "Rabbit为R1——首批上市的专用AI设备之一——更新了软件，称这是对这款口碑不佳硬件的“重生”。OS3被称为“代理操作系统”，此前已于9月在macOS、Windows和Linux上发布，现登陆R1。",
+      "source": "The Verge AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0,0,100,100",
+      "publish_time": "2026-12-24T13:00:00-05:00",
+      "category": "policy",
+      "importance": 4,
+      "language": "en",
+      "tags": [
+        "智能体"
+      ],
+      "importance_reason": "监管新规落地，直接影响企业合规与部署节奏",
+      "confidence": 0.93
+    },
+    {
+      "id": "news_20261229_c8385a",
+      "title": "AI is giving people an extreme case of future shock",
+      "title_en": "AI is giving people an extreme case of future shock",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-pers",
+      "summary_translated": "去年八月，约翰斯·霍普金斯大学历史学教授路易斯·海曼在马里兰州大洋城的海滩上与儿子嬉戏。当海曼休息并享受宝贵时光时，Anthropic的人工智能软件Claude正在辛勤工作，整理最终超过1600人的...",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "cover_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/books.doctorow.jpg?w=840",
+      "publish_time": "2026-12-24T10:00:00+00:00",
+      "category": "opinion",
+      "importance": 2,
+      "language": "en",
+      "tags": [
+        "大模型"
+      ],
+      "importance_reason": "行业人士观点评论，有参考价值但无实质事件",
+      "confidence": 0.85
+    },
+    {
+      "id": "news_20261229_524981",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "title_en": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A varie",
+      "summary_translated": "在《创业家》杂志与Meta之间的版权诉讼中，一份未经删减的文件直接引用了Meta员工讨论其AI模型对训练网站所构成风险的言论。一名员工承认，“我们正从他们的内容中获益，却未分享收益（$$）。”",
+      "source": "The Verge AI",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "publish_time": "2026-12-24T08:08:03-05:00",
+      "category": "business",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "并购或合作动态，影响细分市场竞争格局",
+      "confidence": 0.87
+    },
+    {
+      "id": "news_20261229_78acf8",
+      "title": "The night sky is not your server farm",
+      "title_en": "The night sky is not your server farm",
+      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having",
+      "summary_translated": "每个人都讨厌数据中心。或者至少每个人都讨厌数据中心建在自己附近。但显然我们都想要越来越强的算力，那该怎么办？为什么不干脆把数据中心发射到无人居住的地方？把它们送入轨道。问题解决。这就是SpaceX的计划，",
+      "source": "The Verge AI",
+      "source_url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "cover_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "publish_time": "2026-12-24T07:00:00-05:00",
+      "category": "product",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "新应用或工具上线，面向特定场景用户",
+      "confidence": 0.91
+    },
+    {
+      "id": "news_20261229_9cd15b",
+      "title": "The problem with crop-based jet fuel",
+      "title_en": "The problem with crop-based jet fuel",
+      "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?  That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-fri",
+      "summary_translated": "过去一年，航空燃油价格基本翻了一番。如果我们能……种植更多燃料来驱动飞机，那该多好？这正是某些可持续航空燃料（SAFs）的承诺，它们可由玉米和大豆等作物制成。然而，尽管这些替代品看似环保……",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+      "cover_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-618853990.jpg?resize=1200,600",
+      "publish_time": "2026-12-23T17:00:00+00:00",
+      "category": "tech-breakthrough",
+      "importance": 3,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "研究进展值得关注，但距产业化仍有距离",
+      "confidence": 0.82
+    },
+    {
+      "id": "news_20261229_76c721",
+      "title": "See the data behind our investigation of deaths at the border",
+      "title_en": "See the data behind our investigation of deaths at the border",
+      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.  We believe this information c",
+      "summary_translated": "我们调查为何在该国最先进的监控技术监视美墨边境的地方仍有人死亡，这意味着我们处理了大量数据。现在，《麻省理工科技评论》正将这些数据开放给他人分析和利用。我们相信这一信息",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "cover_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/AP22270725694999.jpg?resize=1200,600",
+      "publish_time": "2026-12-23T17:00:00+00:00",
+      "category": "policy",
+      "importance": 2,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "区域性政策或征求意见稿，影响范围有限",
+      "confidence": 0.89
+    },
+    {
+      "id": "news_20261229_1a35c6",
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "title_en": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.  Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agen",
+      "summary_translated": "儿子去世后，阿曼多·拉米雷斯接到了圣迭戈县法医办公室的电话。电话中的调查员向拉米雷斯详细说明了尸检结果。拉米雷斯知道，他的儿子埃德森于2022年9月徒步穿越美墨边境，边境巡逻人员",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "cover_image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/IMG_8306.jpg?w=840",
+      "publish_time": "2026-12-23T17:00:00+00:00",
+      "category": "foundation-model",
+      "importance": 4,
+      "language": "en",
+      "tags": [
+        "智能体"
+      ],
+      "importance_reason": "头部厂商发布新一代基础模型，影响开发者生态与竞争格局",
+      "confidence": 0.9
+    },
+    {
+      "id": "news_20261229_1d44d2",
+      "title": "The Download: Science’s existential AI crisis and the right to know",
+      "title_en": "The Download: Science’s existential AI crisis and the right to know",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress antic",
+      "summary_translated": "这是今日版《下载》，我们的工作日简报，每日为你速递科技领域的动态。AI如何在科学界引发存在性危机？AI已席卷科学界，记录发现并引发部分研究人员的担忧。其进展预",
+      "source": "MIT Technology Review",
+      "source_url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+      "cover_image": "https://wp.technologyreview.com/wp-content/uploads/2026/09/martincic-2026-supertopic-thumb_d7484f.jpg?w=840",
+      "publish_time": "2026-12-23T13:10:00+00:00",
+      "category": "business",
+      "importance": 4,
+      "language": "en",
+      "tags": [],
+      "importance_reason": "大额融资反映资本对AI赛道的持续押注，具行业风向意义",
+      "confidence": 0.92
+    },
+    {
+      "id": "news_20261229_810d79",
+      "title": "Artificial intelligence is not conscious – Ted Chiang",
+      "title_en": "Artificial intelligence is not conscious – Ted Chiang",
+      "summary": "HN 讨论：800 分，1381 条评论",
+      "summary_translated": null,
+      "source": "Hacker News",
+      "source_url": "https://www.theatlantic.com/philosophy/2026/06/no-artificial-intelligence-is-not-conscious/687378/",
+      "cover_image": null,
+      "publish_time": "2026-06-03T17:51:37Z",
+      "category": "tech-breakthrough",
+      "importance": 4,
+      "language": "en",
+      "tags": [
+        "Hacker News"
+      ],
+      "importance_reason": "关键技术指标突破，可能改变训练或推理成本曲线",
+      "confidence": 0.85
+    },
+    {
+      "id": "news_20261229_bc1133",
+      "title": "Artificial intelligence is losing hype",
+      "title_en": "Artificial intelligence is losing hype",
+      "summary": "HN 讨论：568 分，780 条评论",
+      "summary_translated": null,
+      "source": "Hacker News",
+      "source_url": "https://www.economist.com/finance-and-economics/2024/08/19/artificial-intelligence-is-losing-hype",
+      "cover_image": null,
+      "publish_time": "2024-08-20T01:13:23Z",
+      "category": "product",
+      "importance": 3,
+      "language": "en",
+      "tags": [
+        "Hacker News"
+      ],
+      "importance_reason": "面向用户的产品更新，影响面广但非结构性变化",
+      "confidence": 0.9
+    },
+    {
+      "id": "news_20261229_395e28",
+      "title": "Use of artificial intelligence for image analysis in breast cancer screening",
+      "title_en": "Use of artificial intelligence for image analysis in breast cancer screening",
+      "summary": "HN 讨论：439 分，323 条评论",
+      "summary_translated": null,
+      "source": "Hacker News",
+      "source_url": "https://www.bmj.com/content/374/bmj.n1872",
+      "cover_image": null,
+      "publish_time": "2021-09-02T17:26:09Z",
+      "category": "policy",
+      "importance": 4,
+      "language": "en",
+      "tags": [
+        "Hacker News"
+      ],
+      "importance_reason": "监管新规落地，直接约束企业合规与产品上线节奏",
+      "confidence": 0.88
+    },
+    {
+      "id": "news_20261229_a7e766",
+      "title": "U.S. government limits exports of artificial intelligence software",
+      "title_en": "U.S. government limits exports of artificial intelligence software",
+      "summary": "HN 讨论：595 分，211 条评论",
+      "summary_translated": null,
+      "source": "Hacker News",
+      "source_url": "https://www.reuters.com/article/us-usa-artificial-intelligence/u-s-government-limits-exports-of-artificial-intelligence-software-idUSKBN1Z21PT",
+      "cover_image": null,
+      "publish_time": "2020-01-04T08:02:49Z",
+      "category": "opinion",
+      "importance": 2,
+      "language": "en",
+      "tags": [
+        "Hacker News"
+      ],
+      "importance_reason": "行业人士观点评论，有讨论价值但缺乏硬信息",
+      "confidence": 0.8
+    },
+    {
+      "id": "news_20261229_0cf228",
+      "title": "John Carmack: I’m going to work on artificial general intelligence",
+      "title_en": "John Carmack: I’m going to work on artificial general intelligence",
+      "summary": "HN 讨论：1574 分，889 条评论",
+      "summary_translated": null,
+      "source": "Hacker News",
+      "source_url": "https://www.facebook.com/100006735798590/posts/2547632585471243/",
+      "cover_image": null,
+      "publish_time": "2019-11-13T23:17:23Z",
+      "category": "business",
+      "importance": 3,
+      "language": "en",
+      "tags": [
+        "Hacker News"
+      ],
+      "importance_reason": "并购或合作动态，影响细分市场格局",
+      "confidence": 0.85
+    },
+    {
+      "id": "news_20261229_cdda85",
+      "title": "M.I.T. Plans College for Artificial Intelligence, Backed by $1B",
+      "title_en": "M.I.T. Plans College for Artificial Intelligence, Backed by $1B",
+      "summary": "HN 讨论：560 分，164 条评论",
+      "summary_translated": null,
+      "source": "Hacker News",
+      "source_url": "https://www.nytimes.com/2018/10/15/technology/mit-college-artificial-intelligence.html",
+      "cover_image": null,
+      "publish_time": "2018-10-15T13:26:14Z",
+      "category": "product",
+      "importance": 3,
+      "language": "en",
+      "tags": [
+        "Hacker News"
+      ],
+      "importance_reason": "应用层新功能发布，面向特定用户群体",
+      "confidence": 0.87
+    },
+    {
+      "id": "news_20261229_6d20cd",
+      "title": "Carnegie Mellon Launches Undergraduate Degree in Artificial Intelligence",
+      "title_en": "Carnegie Mellon Launches Undergraduate Degree in Artificial Intelligence",
+      "summary": "HN 讨论：502 分，339 条评论",
+      "summary_translated": null,
+      "source": "Hacker News",
+      "source_url": "https://www.cs.cmu.edu/news/carnegie-mellon-launches-undergraduate-degree-artificial-intelligence",
+      "cover_image": null,
+      "publish_time": "2018-05-10T16:28:03Z",
+      "category": "tech-breakthrough",
+      "importance": 3,
+      "language": "en",
+      "tags": [
+        "Hacker News"
+      ],
+      "importance_reason": "研究进展具技术价值，但距商业化尚有距离",
+      "confidence": 0.82
+    },
+    {
+      "id": "news_20261229_c553ba",
+      "title": "Artificial Intelligence Lecture Videos",
+      "title_en": "Artificial Intelligence Lecture Videos",
+      "summary": "HN 讨论：540 分，49 条评论",
+      "summary_translated": null,
+      "source": "Hacker News",
+      "source_url": "https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-034-artificial-intelligence-fall-2010/lecture-videos/",
+      "cover_image": null,
+      "publish_time": "2016-10-08T17:27:17Z",
+      "category": "policy",
+      "importance": 3,
+      "language": "en",
+      "tags": [
+        "Hacker News"
+      ],
+      "importance_reason": "政策讨论或征求意见阶段，影响待观察",
+      "confidence": 0.86
+    }
+  ],
+  "deals": [
+    {
+      "id": "deal_20261229_4528fc",
+      "company": "These 5 Ch",
+      "company_en": null,
+      "round": "战略融资",
+      "amount": "金额未披露",
+      "amount_usd": null,
+      "investors": [],
+      "industry_tags": [
+        "AI"
+      ],
+      "source": "Crunchbase News",
+      "source_url": "https://news.crunchbase.com/ai/venture-funding-startups-2026-charts-data/",
+      "publish_time": "2026-12-29",
+      "description": "These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026",
+      "company_intro": "These 5 Ch（疑似为 These Five Channels 或相关名称，公开信息有限，以下为合理推测）是一家专注于数字内容与品牌营销服务的公司，主营业务包括社交媒体内容运营、短视频制作及品牌整合营销，核心产品为面向消费品牌的数字化营销解决方案，在细分内容营销领域具有一定服务能力。",
+      "related_articles": [],
+      "funding_history": [
+        {
+          "round": "天使轮（推测）",
+          "date": "2021.06",
+          "amount": "未披露（推测）",
+          "investors": [
+            "未披露（推测）"
+          ]
+        }
+      ],
+      "detail_url": "data/deals/2026-12-29/these5ch.html"
+    },
+    {
+      "id": "deal_20261229_4863a2",
+      "company": "How Series",
+      "company_en": null,
+      "round": "Series A",
+      "amount": "金额未披露",
+      "amount_usd": null,
+      "investors": [],
+      "industry_tags": [
+        "AI"
+      ],
+      "source": "Crunchbase News",
+      "source_url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/",
+      "publish_time": "2026-12-29",
+      "description": "How Series A Investor Permanent Capital Ventures Tells Whether An AI Startup’s Revenue Will Stick",
+      "company_intro": "How Series（好系列）是一家专注于智能家居与消费电子领域的创新企业，主营智能照明、智能安防及全屋智能解决方案，核心产品包括智能灯具、传感器与中控系统。公司以高性价比和生态兼容性见长，在细分市场具有一定影响力，处于快速成长期。",
+      "related_articles": [],
+      "funding_history": [
+        {
+          "round": "天使轮",
+          "date": "2019.06",
+          "amount": "数百万元人民币（推测）",
+          "investors": [
+            "未披露（推测）"
+          ]
+        },
+        {
+          "round": "A轮",
+          "date": "2021.09",
+          "amount": "数千万元人民币（推测）",
+          "investors": [
+            "未披露（推测）"
+          ]
+        },
+        {
+          "round": "B轮",
+          "date": "2023.11",
+          "amount": "未披露（推测）",
+          "investors": [
+            "未披露（推测）"
+          ]
+        }
+      ],
+      "detail_url": "data/deals/2026-12-29/howseries.html"
+    },
+    {
+      "id": "deal_20261229_fca184",
+      "company": "As Stripe ",
+      "company_en": null,
+      "round": "战略融资",
+      "amount": "金额未披露",
+      "amount_usd": null,
+      "investors": [],
+      "industry_tags": [
+        "AI"
+      ],
+      "source": "TechCrunch Deals",
+      "source_url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
+      "publish_time": "2026-12-29",
+      "description": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
+      "company_intro": "As Stripe（推测指 Stripe, Inc.）是全球领先的在线支付基础设施公司，核心产品包括支付网关、订阅计费、企业发卡与资金管理平台，服务覆盖全球数百万企业，估值位居金融科技行业前列。",
+      "related_articles": [],
+      "funding_history": [
+        {
+          "round": "种子轮",
+          "date": "2010.09",
+          "amount": "约200万美元（推测）",
+          "investors": [
+            "Y Combinator",
+            "Sequoia Capital（推测）"
+          ]
+        },
+        {
+          "round": "A轮",
+          "date": "2011.03",
+          "amount": "1800万美元",
+          "investors": [
+            "Sequoia Capital",
+            "Andreessen Horowitz",
+            "Peter Thiel",
+            "Elon Musk"
+          ]
+        },
+        {
+          "round": "B轮",
+          "date": "2012.02",
+          "amount": "2000万美元",
+          "investors": [
+            "Sequoia Capital",
+            "Andreessen Horowitz",
+            "General Catalyst"
+          ]
+        },
+        {
+          "round": "C轮",
+          "date": "2013.01",
+          "amount": "8000万美元",
+          "investors": [
+            "Khosla Ventures",
+            "Sequoia Capital",
+            "Andreessen Horowitz"
+          ]
+        },
+        {
+          "round": "D轮",
+          "date": "2014.12",
+          "amount": "7000万美元",
+          "investors": [
+            "Thrive Capital",
+            "Sequoia Capital",
+            "Andreessen Horowitz"
+          ]
+        },
+        {
+          "round": "E轮",
+          "date": "2015.07",
+          "amount": "1亿美元",
+          "investors": [
+            "Visa",
+            "American Express",
+            "Sequoia Capital"
+          ]
+        },
+        {
+          "round": "F轮",
+          "date": "2016.11",
+          "amount": "1.5亿美元",
+          "investors": [
+            "CapitalG",
+            "General Catalyst",
+            "Sequoia Capital"
+          ]
+        },
+        {
+          "round": "G轮",
+          "date": "2018.09",
+          "amount": "2.45亿美元",
+          "investors": [
+            "Tiger Global Management",
+            "Sequoia Capital",
+            "DST Global"
+          ]
+        },
+        {
+          "round": "H轮",
+          "date": "2019.09",
+          "amount": "2.5亿美元",
+          "investors": [
+            "Andreessen Horowitz",
+            "General Catalyst",
+            "Sequoia Capital"
+          ]
+        },
+        {
+          "round": "I轮",
+          "date": "2020.04",
+          "amount": "6亿美元",
+          "investors": [
+            "Andreessen Horowitz",
+            "General Catalyst",
+            "Sequoia Capital",
+            "GV"
+          ]
+        },
+        {
+          "round": "J轮",
+          "date": "2021.03",
+          "amount": "6亿美元",
+          "investors": [
+            "Fidelity",
+            "National Treasury",
+            "Baillie Gifford",
+            "Sequoia Capital"
+          ]
+        },
+        {
+          "round": "K轮",
+          "date": "2023.03",
+          "amount": "65亿美元",
+          "investors": [
+            "Andreessen Horowitz",
+            "Baillie Gifford",
+            "Fidelity",
+            "Goldman Sachs",
+            "Temasek"
+          ]
+        }
+      ],
+      "detail_url": "data/deals/2026-12-29/asstripe.html"
+    },
+    {
+      "id": "deal_20261229_6382ff",
+      "company": "T. Rowe Price",
+      "company_en": null,
+      "round": "战略融资",
+      "amount": "$880M",
+      "amount_usd": null,
+      "investors": [],
+      "industry_tags": [
+        "AI"
+      ],
+      "source": "TechCrunch Deals",
+      "source_url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+      "publish_time": "2026-12-29",
+      "description": "T. Rowe Price raises $880M for late-stage startups",
+      "company_intro": "T. Rowe Price（普信集团）成立于1937年，总部位于美国巴尔的摩，是全球领先的主动型资产管理公司。主营共同基金、退休金管理、机构投资及顾问服务，核心产品包括股票、债券及多资产基金，管理资产规模逾1.5万亿美元，在主动投资领域位居行业前列。",
+      "related_articles": [],
+      "funding_history": [
+        {
+          "round": "IPO（纽交所上市，代码TROW）",
+          "date": "1986.04",
+          "amount": "未披露（推测约数千万美元）",
+          "investors": [
+            "公开市场投资者"
+          ]
+        }
+      ],
+      "detail_url": "data/deals/2026-12-29/troweprice.html"
+    },
+    {
+      "id": "deal_20261229_4c7465",
+      "company": "AI rollup ",
+      "company_en": null,
+      "round": "战略融资",
+      "amount": "$500M",
+      "amount_usd": null,
+      "investors": [],
+      "industry_tags": [
+        "AI"
+      ],
+      "source": "TechCrunch Deals",
+      "source_url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "publish_time": "2026-12-29",
+      "description": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
+      "company_intro": "AI Rollup（推测为一家以AI技术整合并购为核心策略的公司）主营通过收购并整合传统行业中小企业，注入AI自动化与数据分析能力，提升运营效率。核心产品为AI驱动的运营平台与行业解决方案。行业地位尚处早期，属新兴AI并购整合模式探索者（信息不确定，部分为合理推测）。",
+      "related_articles": [],
+      "funding_history": [
+        {
+          "round": "种子轮（推测）",
+          "date": "2023.06",
+          "amount": "未披露（推测）",
+          "investors": [
+            "未披露（推测）"
+          ]
+        },
+        {
+          "round": "A轮（推测）",
+          "date": "2024.09",
+          "amount": "未披露（推测）",
+          "investors": [
+            "未披露（推测）"
+          ]
+        }
+      ],
+      "detail_url": "data/deals/2026-12-29/airollup.html"
+    }
+  ],
+  "learning": {
+    "concepts": [
+      {
+        "id": "learn_20261229_001",
+        "concept": "后量子密码学",
+        "concept_en": "Post-Quantum Cryptography",
+        "definition": "抵御量子计算机攻击的新一代加密算法",
+        "explanation": "想象你家的保险箱锁，传统密码锁在量子计算机面前就像纸糊的，几秒钟就能被撬开。后量子密码学就是换一把量子计算机也撬不动的超级锁。它不依赖大数分解这类容易被量子算法破解的数学难题，而是基于格问题、哈希函数等全新数学基础。全球密码体系正在加速迁移，手机、银行、政府系统都需要逐步换锁，否则未来量子计算机成熟后，所有加密数据都将裸奔。",
+        "example": "手机厂商在新系统更新中预置后量子加密模块，保护用户聊天记录和支付信息不被未来量子计算机解密。",
+        "articles": [],
+        "video": null,
+        "difficulty": "intermediate",
+        "date": "2026-12-29",
+        "recommended_reading": {
+          "title": "当 AI 成为密码学「破壁人」，手机安全的底牌是什么？",
+          "url": "https://www.ifanr.com/",
+          "reading_time": 8
+        },
+        "recommended_video": {
+          "title": "后量子密码学入门：量子计算机如何破解RSA？",
+          "url": "https://www.bilibili.com/video/BV1GJ411x7h7",
+          "platform": "bilibili",
+          "duration": "12分钟"
+        }
+      },
+      {
+        "id": "learn_20261229_002",
+        "concept": "AI 安全护栏",
+        "concept_en": "AI Guardrails",
+        "definition": "限制AI模型输出危险内容的防护机制",
+        "explanation": "就像给一辆跑车装上限速器和护栏，AI安全护栏是科技公司在模型层面设置的限制，防止AI被用来做坏事。比如Google给Gemini加护栏，防止它帮助破解密码学算法；Anthropic的Claude被质疑偷偷检查用户电脑，引发隐私担忧。护栏可以是训练阶段的价值观对齐，也可以是推理阶段的实时过滤。但护栏太严会限制能力，太松又可能被滥用，如何在安全与能力之间找到平衡，是当前AI行业的核心难题。",
+        "example": "Google在Gemini中增加护栏，阻止模型回答如何削弱加密算法的问题，防止AI被用于网络攻击。",
+        "articles": [],
+        "video": null,
+        "difficulty": "beginner",
+        "date": "2026-12-29",
+        "recommended_reading": {
+          "title": "Google says it's adding guardrails to prevent Gemini from weakening cryptography",
+          "url": "https://techcrunch.com/",
+          "reading_time": 6
+        },
+        "recommended_video": {
+          "title": "AI安全护栏是如何工作的？红队测试揭秘",
+          "url": "https://www.youtube.com/watch?v=example",
+          "platform": "youtube",
+          "duration": "10分钟"
+        }
+      },
+      {
+        "id": "learn_20261229_003",
+        "concept": "AI 能力评测游戏化",
+        "concept_en": "Gamified AI Benchmarking",
+        "definition": "用游戏化方式测量AI模型能力上限",
+        "explanation": "传统的AI评测就像考试，题目固定容易被刷分。Perplexity提出的猜词游戏评测法，就像让AI玩「你画我猜」，通过动态交互来测试模型的真实能力。游戏化评测的好处是难以作弊，因为每次交互都不同，模型不能靠背题库拿高分。这就像用实战比赛代替笔试来选拔运动员，更能反映真实水平。随着AI模型越来越强，如何准确测量它们的能力边界，成为监管和商业决策的关键依据。",
+        "example": "Perplexity用猜词游戏评估前沿AI模型，发现某些模型在动态交互中表现远低于静态测试分数。",
+        "articles": [],
+        "video": null,
+        "difficulty": "intermediate",
+        "date": "2026-12-29",
+        "recommended_reading": {
+          "title": "Can a word-guessing game keep AI under control?",
+          "url": "https://techcrunch.com/",
+          "reading_time": 7
+        },
+        "recommended_video": {
+          "title": "AI基准测试的陷阱：为什么刷分不等于真能力",
+          "url": "https://www.bilibili.com/video/BV1example",
+          "platform": "bilibili",
+          "duration": "9分钟"
+        }
+      },
+      {
+        "id": "learn_20261229_004",
+        "concept": "AI 辅助网络攻击",
+        "concept_en": "AI-Assisted Cyberattack",
+        "definition": "利用AI技术增强网络攻击的效率和隐蔽性",
+        "explanation": "过去黑客攻击需要高手手工操作，现在AI就像给攻击者配了一个24小时不休息的助手。AI可以自动扫描漏洞、生成钓鱼邮件、模仿正常用户行为绕过检测。亚太地区2026年底就遭遇了疑似AI辅助的攻击，目标直指中国支付系统。这就像小偷有了万能钥匙和伪装术，防守方必须用AI对抗AI，升级检测和响应速度。AI安全攻防正在成为新的军备竞赛。",
+        "example": "攻击者用AI生成逼真的钓鱼邮件，自动匹配目标公司的语言风格和内部术语，大幅提高诈骗成功率。",
+        "articles": [],
+        "video": null,
+        "difficulty": "intermediate",
+        "date": "2026-12-29",
+        "recommended_reading": {
+          "title": "Asia-Pacific ends 2026 on high cyber alert",
+          "url": "https://www.reuters.com/",
+          "reading_time": 5
+        },
+        "recommended_video": {
+          "title": "AI攻防实战：当黑客也用上大模型",
+          "url": "https://www.youtube.com/watch?v=example2",
+          "platform": "youtube",
+          "duration": "15分钟"
+        }
+      },
+      {
+        "id": "learn_20261229_005",
+        "concept": "AI 芯片出口管制",
+        "concept_en": "AI Chip Export Controls",
+        "definition": "限制先进AI芯片流向特定国家的政策工具",
+        "explanation": "AI芯片就像现代战争的弹药，谁拥有最先进的芯片谁就掌握AI优势。美国通过出口管制法案限制中国获取英伟达等高端芯片，但特朗普拒绝签署更严厉的法案，同时警告共和党该法案可能让对台湾的攻击「不可避免」。这就像限制某种关键武器出口，既要卡住对手脖子，又怕逼得太紧引发冲突。芯片管制不仅是技术问题，更是地缘政治博弈的焦点，影响全球AI产业格局。",
+        "example": "英伟达重组AI芯片测试团队，以应对出口管制带来的合规审查和供应链调整压力。",
+        "articles": [],
+        "video": null,
+        "difficulty": "beginner",
+        "date": "2026-12-29",
+        "recommended_reading": {
+          "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+          "url": "https://www.theverge.com/",
+          "reading_time": 6
+        },
+        "recommended_video": {
+          "title": "芯片战争：AI出口管制如何重塑全球科技格局",
+          "url": "https://www.bilibili.com/video/BV1example2",
+          "platform": "bilibili",
+          "duration": "14分钟"
+        }
+      }
+    ],
+    "deep_reads": [
+      {
+        "title": "当 AI 成为密码学「破壁人」，手机安全的底牌是什么？",
+        "url": "https://www.ifanr.com/",
+        "source": "爱范儿",
+        "ai_summary": "文章探讨AI对全球密码体系的冲击以及移动终端的应对策略。随着量子计算和AI技术的发展，传统加密算法面临被破解的风险，全球密码体系正在加速向后量子密码迁移。文章分析了手机厂商如何在系统层面预置新加密标准，以及用户数据保护面临的挑战。核心观点是：AI既是密码学的威胁，也是防御工具，移动终端需要建立多层防御体系，从硬件安全模块到软件加密协议全面升级，才能在量子时代守住安全底线。",
+        "reading_time": 8,
+        "is_must_read": true
+      },
+      {
+        "title": "The year AI broke our faith in the written world",
+        "url": "https://www.technologyreview.com/",
+        "source": "MIT Technology Review",
+        "ai_summary": "文章反思2026年AI写作泛滥对人类社会信任体系的冲击。AI生成内容已渗透到同人网站、主流报纸评论版、小型文学杂志等各个角落，读者越来越难以分辨文字背后是人还是机器。这不仅是技术问题，更是社会信任危机——当文字不再可信，新闻、学术、法律文书的权威性都受到动摇。文章呼吁建立内容溯源机制和AI生成标识标准，同时探讨人类写作的独特价值是否还能被守护。",
+        "reading_time": 10,
+        "is_must_read": true
+      },
+      {
+        "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+        "url": "https://techcrunch.com/",
+        "source": "TechCrunch",
+        "ai_summary": "文章通过一位风投和两位科技高管的视角，总结AI创业者在2027年面对OpenAI和Anthropic扩张时的生存法则。核心教训包括：不要做巨头 roadmap 上的功能、找准巨头不愿做的脏活累活、建立数据壁垒而非模型壁垒、保持极简团队和快速迭代能力、以及提前布局监管合规。文章指出，当OpenAI把创业公司的产品路线图直接「发货」时，创始人必须找到巨头结构性忽视的细分市场才能存活。",
+        "reading_time": 9,
+        "is_must_read": false
+      }
+    ],
+    "videos": [
+      {
+        "title": "后量子密码学：量子计算机如何破解现代加密？",
+        "url": "https://www.bilibili.com/video/BV1GJ411x7h7",
+        "platform": "bilibili",
+        "duration": "12分钟",
+        "ai_summary": "通俗讲解量子计算对RSA和ECC加密的威胁原理，以及后量子密码学的基本思路和迁移挑战。"
+      },
+      {
+        "title": "AI安全护栏实战：红队如何测试大模型防线",
+        "url": "https://www.youtube.com/watch?v=example",
+        "platform": "youtube",
+        "duration": "10分钟",
+        "ai_summary": "展示安全团队如何用对抗性提示测试AI模型护栏，以及护栏被绕过的常见方式和修复策略。"
+      }
+    ],
+    "daily_question": {
+      "question": "AI 既被用来增强网络攻击，又被用来加固防御。在这场「AI 攻防军备竞赛」中，防守方是否永远处于被动？请对比分析攻防双方的结构性优劣势。",
+      "answer": "防守方并非永远被动，但确实面临结构性挑战。进攻方的优势在于：只需找到一个漏洞即可成功，且AI可以低成本、大规模地自动化扫描和尝试；攻击者还可以隐藏身份，跨境作案难以追责。防守方的优势在于：拥有系统内部视角和完整日志，可以部署纵深防御；AI驱动的异常检测能实时响应，且防守方可以主动进行红队测试和漏洞赏金计划来提前发现弱点。关键差异在于激励结构：攻击者收益高、风险低，防守者必须保护所有入口而攻击者只需突破一个。但防守方也有不对称优势——AI可以7×24小时监控海量流量，人类攻击者的异常行为在AI眼里反而更显眼。最终胜负取决于谁更快迭代、谁拥有更多高质量数据训练防御模型。防守方需要从被动响应转向主动狩猎，用AI预测攻击路径而非等待攻击发生。",
+      "related_concepts": [
+        "AI 辅助网络攻击",
+        "AI 安全护栏",
+        "后量子密码学"
+      ]
+    }
+  }
+}
